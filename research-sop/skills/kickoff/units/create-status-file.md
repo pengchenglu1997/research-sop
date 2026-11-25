@@ -18,3 +18,6 @@ Job: RESEARCH_STATUS.md from the template with the profile, checklist, gate log 
    `<plugin>/rules/reference-library.md` §5, seeded with the rows of researcher profile §Own
    papers that share data or a question with this study and with the collaborators' work
    named in the interview.
+2. **Check the open questions parse.** Run `python "<plugin>/scripts/check_status.py" --questions --project .` on the
+   written file. A `bad date` row is corrected now: its "Needed by" cell takes a date (YYYY-MM-DD) or "none". If the
+   script could not run, the report says so.

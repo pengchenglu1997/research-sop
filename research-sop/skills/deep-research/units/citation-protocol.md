@@ -19,6 +19,17 @@ rule 1; `<plugin>/rules/literature-protocol.md` §4):
 - a work that cannot be opened is marked COULD NOT OPEN and stays citation-level, whatever its
   abstract suggests.
 
+Quotes are checked by script before the report is called done. Saving the text is part
+of opening a work: when its PDF is openly available, save it under the project's `Reference/`
+(`<plugin>/rules/reference-library.md`) with the shell (`curl -sL -o <file.pdf> <url>`), or take the PDF path the fetch
+tool reports, before any quote is taken from it; the script reads PDF and text files directly. A page with no PDF, or a
+refused download, is the only case of a text that could not be saved. Every verbatim quote of the report goes, with its source key, into a quotes file beside the report:
+`python "<plugin>/scripts/verify_quotes.py" --text <key>=<file> ... --quotes <quotes.json> --all`.
+A NOT_FOUND quote is corrected from the text or deleted with the claim it carries; PARTS or WINDOW is read by eye
+and corrected. A work whose text could not be saved, or was saved only in part, keeps its quotes marked
+"not script-checked" in the report, where they stand; a reader agent's own assurance is not this check, and a file
+written from a reader agent's answer is not the source's text. The delivery note gives the script's count line.
+
 Every sub-agent prompt that returns works or findings carries the same three lines and rule 1's
 sub-agent clause.
 

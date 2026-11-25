@@ -2,11 +2,18 @@
 
 Job: The shape a review is delivered in, and the rev2 variant.
 
+Before the first finding is written, every file of the route's row is read, the rule files included
+(`<plugin>/rules/writing.md`, `readability.md`, `prose-positive.md`); a request about one part of the draft ("does it
+overclaim") does not shorten the row. The Coverage line lists, against the row, each file not read and each script
+not run or failed, with the reason; the checks it carries are "not done", never passed. `check_numbers.py` needs
+`--index`: without a results index it is listed as not run.
+
 A review delivers ranked findings, each with a severity; it does not rewrite the text under review. Each finding quotes the text; which findings are acted on follows `<plugin>/rules/decision-rights.md` D-EDITPLAN.
 
 ```
 ### Summary
 - Findings: CRITICAL <n>, MAJOR <n>, MINOR <n>
+- Coverage: <"every file of the row read, every script run" | not read: <file>, <reason>; not run: <script>, <reason>>
 - The three repairs that matter most: <repair 1>; <repair 2>; <repair 3>
 - Venue bar (last 24 months, <n> calibration papers, DOIs listed):
 | Axis | Calibration papers | This manuscript | Gap |

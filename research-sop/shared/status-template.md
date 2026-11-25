@@ -97,7 +97,9 @@ studies_run_here: {{kit studies run from the project (venue calibration, tech in
 
 <!-- The questions about the project only the researcher can answer, one row each, so the
 next session neither re-asks nor forgets. Who writes a row, who reads it and when it is
-listed again: <plugin>/rules/report.md, "Open questions". The default is in force from the
+listed again: <plugin>/rules/report.md, "Open questions". Needed by is a date (YYYY-MM-DD) or
+"none", never an event ("before the analysis plan"): write that step's planned date, and the
+event in the question. The default is in force from the
 day the row is opened; an answered row moves to the decision log with the answer. -->
 | Question | Default | Open since | Needed by | Answer goes to |
 |----------|---------|------------|-----------|----------------|

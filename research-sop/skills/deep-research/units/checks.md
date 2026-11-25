@@ -26,6 +26,9 @@ Failure: important work is missing, or a source is not verified.
 A finding attributed to a work rests on a verbatim sentence, with page or section, from its opened
 text (`citation-protocol.md`, "Support"); one that rests on a title or abstract fails.
 
+- Was `verify_quotes.py` run on every quote (`citation-protocol.md`, "Support"), and is each quote it could not cover
+  marked "not script-checked" in the text? A check not run fails this section, and the survey is a draft.
+
 Redo: run a focused search with `search.md`, check the results with `citation-protocol.md`, and update the affected sections. Do not restart the survey. Repeat until no check fails.
 
 ## Map (MAJOR)
