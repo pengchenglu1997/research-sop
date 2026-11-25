@@ -1,0 +1,63 @@
+# research-sop
+
+**可审计的 AI 辅助研究，面向计算社会科学。** AI 起草，脚本检查，你来决定。
+
+[English](README.md)
+
+![两个脚本抓出预先埋好的缺陷](docs/img/demo.gif)
+
+这是一个 Claude Code 插件：九个研究技能、一套写明的规则，以及二十多个小脚本。脚本只检查它能检查的东西：引文和原文是否一致、
+统计量能不能对上、稿子里的数字和结果文件是否一致。
+
+## 为什么做这个
+
+蛋白质结构可以和晶体对照，立场标签、模拟受访者或“用户在做什么”通常没有这样的真值。Baumann 等人复现了 21 项已发表研究的
+37 个标注任务，即使用最先进的模型，也有约 31% 的假设得出错误结论（arXiv:2509.08825，预印本）。所以助手不只要快，还要说明每个论断
+是拿什么核对的；没有可核对的，就停下来。
+
+## 两分钟试用（不需要 Claude）
+
+```
+git clone https://github.com/pengchenglu1997/research-sop
+cd research-sop
+pip install -r tools/requirements.txt
+python research-sop/scripts/check_stats.py examples/demo/draft.md
+python research-sop/scripts/verify_quotes.py --text src=examples/demo/source.txt --quotes examples/demo/quotes.json --all
+```
+
+## 安装
+
+需要 Claude Code、Python 3.10 以上和 git。在 Claude Code 里：
+
+```
+/plugin marketplace add pengchenglu1997/research-sop
+/plugin install research-sop@research-sop
+```
+
+然后运行一次 `python <插件目录>/scripts/init_home.py`，它建立你的数据目录，只写一行指针，不改设置，也不改 `CLAUDE.md`。先加 `--dry-run` 可以
+看它会做什么。再运行 `pip install pymupdf pypdf` 装脚本用到的包。之后在项目里用 `/research-sop:kickoff` 立项，用 `/research-sop:next` 看下一步。
+
+## 九个技能
+
+| 技能 | 什么时候用 |
+|---|---|
+| `kickoff` | 新项目：研究简报、项目档案、想法审查 |
+| `next` | 接着做：核对状态文件和磁盘上的实际情况 |
+| `gate` | 过门：每一项都标明是查验、声明，还是要你本人确认 |
+| `idea-evaluator` | 动手之前：谁在乎、致命缺陷、最接近的工作 |
+| `deep-research` | 文献综述：逐条核对引文，没打开的文献不能提供发现 |
+| `is-academic-writer` | 写作、审查、回复审稿人 |
+| `venue-review` | 模拟审稿，用会议已录用论文做校准 |
+| `retro` | 出错之后：把教训评级并写成规则修改 |
+| `sop` | 查看流程 |
+
+## 已经证明和没有证明的
+
+- 这是一个人的系统，来自一个领域。门槛是否比细心的人或不装插件的模型更能抓错，**没有测过**。
+- `examples/trial/` 里是埋了缺陷的试跑，失败的也写了。没有不装插件的对照，只能说明流程能跑通。
+- 规则是请模型遵守的，只有脚本真正强制执行。
+
+## 许可证
+
+MIT（`LICENSE`），`THIRD_PARTY_NOTICES.md` 另有说明的除外。早先来自 HKUSTDial/Supervisor-Skills 的文字已删除并改写，
+来源和核对办法见 `research-sop/PROVENANCE.md`。没有经过律师审查。

@@ -1,0 +1,11 @@
+# Private researcher data never travels (private/README.md is the one tracked file there).
+private/*
+!private/README.md
+
+# Machine-local and built files.
+*.bak*
+*.log
+*.pdf
+**/__pycache__/
+.DS_Store
+Thumbs.db

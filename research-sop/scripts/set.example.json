@@ -1,0 +1,14 @@
+{
+ "_comment": "Example calibration manifest for calib_measure.py and verify_quotes.py (--manifest). One entry per calibration paper, keyed as in the workflow args. Keys, file names and notes are invented placeholders for a fictional CHI project; a real set has six to nine papers (calibration-study.md). Relative paths resolve against the directory the script runs from (the project root), then against this file's folder. 'pdf' gives the page, caption and exhibit measures; 'text' (optional) replaces the PDF's text layer for the sentence and section measures and must keep blank lines between paragraphs. 'template' (optional) fixes the heading profile: aaai, acm, springer or generic. 'note' and 'excluded_axes' are copied to the output for the calibration workflows.",
+ "lee2025": {
+  "pdf": "Reference/Lee2025_librarian-chat-interviews_CHI.pdf",
+  "text": "Reference/.text/Lee2025_librarian-chat-interviews_CHI.txt",
+  "note": "An interview study close to the planned design.",
+  "template": "acm"
+ },
+ "okafor2026": {
+  "pdf": "Reference/Okafor2026_chat-log-analysis_CHI.pdf",
+  "note": "A mixed-methods log study.",
+  "excluded_axes": ["human-subject recruitment"]
+ }
+}

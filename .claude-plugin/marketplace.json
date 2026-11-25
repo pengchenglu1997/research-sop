@@ -1,0 +1,16 @@
+{
+  "name": "research-sop",
+  "description": "Claude Code plugins for rigorous, auditable AI-assisted research. One plugin, research-sop: decision rights, verification gates, citation checks, venue-calibrated review and literature surveys, built for computational social science and information-systems work.",
+  "owner": {
+    "name": "Pengcheng Lu"
+  },
+  "plugins": [
+    {
+      "name": "research-sop",
+      "source": "./research-sop",
+      "description": "A research working system with auditable gates for computational social science, information systems and digital-humanities projects: the SOP and its gates (kickoff, next, gate, retro, sop), academic writing and audits, idea evaluation, simulated peer review and venue calibration, and survey-grade literature research with citation verification.",
+      "category": "research",
+      "keywords": ["research", "computational-social-science", "sop", "citation-verification", "peer-review", "information-systems", "digital-humanities"]
+    }
+  ]
+}

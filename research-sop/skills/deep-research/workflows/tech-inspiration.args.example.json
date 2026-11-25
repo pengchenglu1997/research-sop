@@ -1,0 +1,39 @@
+{
+  "_comment": "Fictional example: a CHI project on how conversational assistants explain their recommendations, run in discover mode. Every project fact comes from these args or from the profile files they name; paths under outputs/ and Reference/ are project-relative. Dates and lines are invented placeholders. For the read and synthesize modes see README.md (mode, reading_list, ranks, cards_index).",
+  "dry_run": true,
+  "mode": "discover",
+  "session_date": "2026-11-03",
+  "out_dir": "outputs/literature/tech-inspiration-2026-11-03",
+  "researcher_file": "<research-home>/researcher.md",
+  "project_profile_file": "RESEARCH_STATUS.md",
+  "phenomenon": "how conversational assistants explain the recommendations they give, and how users read those explanations",
+  "why": "the design so far draws only on HCI papers; the team wants to know how the labs that ship assistants measure explanation quality, log real use and report variance",
+  "lines": [
+    { "key": "explain_lab", "desc": "a lab study of explanation styles for assistant recommendations (CHI, in design)" },
+    { "key": "field_log", "desc": "a field deployment logging how users act on explained recommendations" }
+  ],
+  "themes": [
+    "model-report eval methodology",
+    "data curation and knowledge storage",
+    "evaluation science and harness sensitivity",
+    "measurement of real-world use and social effects",
+    "industry recommender diversity and feedback loops",
+    "talks and essays"
+  ],
+  "layers": [
+    { "key": "measure", "desc": "how explanation quality is measured" },
+    { "key": "use", "desc": "how explained recommendations are used" }
+  ],
+  "already_in_library": "auto",
+  "inspiration_index": "<research-home>/inspiration-index.md",
+  "library_readme": "Reference/README.md",
+  "must_check": {
+    "talks-essays": ["the assistant-design keynote the team cited in its brief (confirm the year and find a transcript)"]
+  },
+  "regional_quota": { "group": "labs outside North America", "min": 2, "theme": "talks and essays" },
+  "core_size": { "min": 20, "max": 30 },
+  "min_per_theme": 3,
+  "max_gaps": 3,
+  "search_budget": 40,
+  "target_per_stream": "10-14"
+}

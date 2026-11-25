@@ -1,0 +1,69 @@
+{
+  "_comment": "Fictional example for a CHI interview study before its first draft: two calibration papers, no own draft yet (own = []). Paper keys, paths, dates and CFP text are invented placeholders; replace them with the real fetched CFP clauses and the project's own files. A real study reads six to nine papers (calibration-study.md).",
+  "dry_run": true,
+  "home_root": "<research-home>",
+  "out_dir": "outputs/reviews/chi-calibration-2026-10-05",
+  "venue": {
+    "name": "CHI",
+    "long_name": "ACM CHI Conference on Human Factors in Computing Systems",
+    "cfp_url": "https://example.org/chi/call-for-papers",
+    "fetched": "2026-10-05",
+    "cfp_text": "PLACEHOLDER: paste the fetched clauses on length (what counts toward it), required statements and anonymization here, verbatim and in quotation marks."
+  },
+  "papers": [
+    {
+      "key": "lee2025",
+      "txt": "Reference/.text/Lee2025_librarian-chat-interviews_CHI.txt",
+      "pdf": "Reference/Lee2025_librarian-chat-interviews_CHI.pdf",
+      "note": "An interview study close to the planned design."
+    },
+    {
+      "key": "okafor2026",
+      "txt": "Reference/.text/Okafor2026_chat-log-analysis_CHI.txt",
+      "pdf": "Reference/Okafor2026_chat-log-analysis_CHI.pdf",
+      "note": "A mixed-methods log study; it has no appendix.",
+      "excluded_axes": [
+        "appendix structure"
+      ]
+    }
+  ],
+  "own": [],
+  "metrics_file": "outputs/reviews/chi-calibration-2026-10-05/calib_metrics.json",
+  "aspects": [
+    {
+      "key": "title_abstract",
+      "title": "Title and abstract",
+      "scope": "Title form and length; abstract length and sentence length; move order; where the stake, the first finding and the first number or participant count appear; how the abstract ends.",
+      "skill_files": [
+        "<plugin>/skills/is-academic-writer/units/readability.md",
+        "<plugin>/skills/is-academic-writer/units/section-title-abstract.md"
+      ]
+    },
+    {
+      "key": "findings_exhibits",
+      "title": "Findings presentation and exhibits",
+      "scope": "How findings are organized (by theme, by research question); whether headings state findings; how participant quotes are introduced and attributed; how counts and prevalence are reported; figure and table use; caption style.",
+      "skill_files": [
+        "<plugin>/skills/is-academic-writer/units/section-results.md",
+        "<plugin>/skills/is-academic-writer/units/exhibit-design.md",
+        "<plugin>/skills/is-academic-writer/units/figure-rules.md"
+      ]
+    },
+    {
+      "key": "methods_transparency",
+      "title": "Methods, positionality and transparency",
+      "scope": "Recruitment and sampling; interview protocol; analysis procedure and codebook; intercoder agreement or its alternative; positionality statements; ethics approval and consent; what is released.",
+      "skill_files": [
+        "<plugin>/skills/is-academic-writer/units/section-methods.md",
+        "<plugin>/skills/is-academic-writer/units/venue-statements.md"
+      ]
+    }
+  ],
+  "lens_files": [
+    "<plugin>/skills/is-academic-writer/units/readability.md",
+    "<plugin>/skills/is-academic-writer/units/section-introduction.md",
+    "<plugin>/skills/is-academic-writer/units/section-results.md",
+    "<plugin>/skills/is-academic-writer/units/section-discussion-conclusion.md",
+    "<plugin>/skills/is-academic-writer/units/section-title-abstract.md"
+  ]
+}

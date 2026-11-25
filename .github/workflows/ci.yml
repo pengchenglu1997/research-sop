@@ -1,0 +1,35 @@
+name: ci
+on: [push, pull_request]
+jobs:
+  test:
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-latest, windows-latest]
+    runs-on: ${{ matrix.os }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+      - name: Git identity for the release tests
+        run: |
+          git config --global user.name ci
+          git config --global user.email ci@example.invalid
+      - run: pip install -r tools/requirements.txt pytest
+      - name: Lint the plugin text
+        run: python tools/check_portability.py
+      - name: Rule and route checks
+        run: |
+          python tools/check_rules.py
+          python tools/build_routes.py --check
+      - name: Tests
+        run: python -m pytest tools/tests -q
+      - name: Demo defects are caught
+        shell: bash
+        run: |
+          if python research-sop/scripts/check_stats.py examples/demo/draft.md; then exit 1; fi
+          if python research-sop/scripts/verify_quotes.py --text src=examples/demo/source.txt --quotes examples/demo/quotes.json; then exit 1; fi

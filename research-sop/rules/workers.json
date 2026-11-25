@@ -1,0 +1,18 @@
+{
+  "about": "The worker table of rules/workers.md as data. Workflows and scripts/isolated_run.py read their defaults from this file; tools/tests/test_workers.py asserts that workers.md, this file and the workflows agree.",
+  "classes": {
+    "script": { "worker": "script", "model": null },
+    "fetch": { "worker": "agent", "model": "haiku" },
+    "extract": { "worker": "agent", "model": "sonnet" },
+    "judge": { "worker": "agent", "model": "opus" },
+    "own-work": { "worker": "headless", "model": "opus" }
+  },
+  "forbidden_models": ["fable"],
+  "headless": { "default_class": "own-work", "packet_tools": ["Read", "Grep", "Glob"] },
+  "workflows": {
+    "writing-calibration": { "read": "extract", "quotes": "fetch", "synth": "judge", "verify": "judge", "critic": "judge" },
+    "design-topic-calibration": { "read": "extract", "quotes": "fetch", "synth": "judge", "verify": "judge", "critic": "judge" },
+    "verify-amendments": { "fidelity": "judge", "consistency": "judge", "numbers": "extract", "resolution": "judge", "sweep": "judge" },
+    "tech-inspiration": { "discover": "extract", "verify": "extract", "select": "judge", "gapfill": "extract", "finalize": "judge", "read": "extract", "read_anchor": "judge", "quotes": "fetch", "synth": "judge", "report": "judge", "report_check": "fetch", "overclaim": "judge" }
+  }
+}

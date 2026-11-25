@@ -1,0 +1,2 @@
+We find that annotation with language models can flip the conclusions of published studies when the labels
+are used as variables in downstream regressions. Human annotations provide crucial protection against false positives.

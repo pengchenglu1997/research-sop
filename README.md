@@ -1,0 +1,159 @@
+# research-sop
+
+**Auditable AI-assisted research for computational social science.**
+AI drafts. Scripts check. You decide.
+
+[中文说明](README.zh-CN.md)
+
+![Two scripts catching planted defects](docs/img/demo.gif)
+
+![claude code plugin](https://img.shields.io/badge/Claude%20Code-plugin-orange) ![status: 0.x, single-lab](https://img.shields.io/badge/status-0.x%20single--lab-lightgrey)
+
+A Claude Code plugin of nine research skills, a written rule set they all obey, and 20+ small
+scripts that check what a script *can* check: quotes against their source text, reported
+statistics against their own numbers, every number in a draft against the results file.
+Built for work where the measuring instrument is a language model or a platform record, and
+where there is no ground truth to fall back on.
+
+## Why this exists
+
+Computational social science has no AlphaFold. A protein structure can be checked against a
+crystal; a stance label, a simulated respondent or a claim about "what users do" usually
+cannot. Two preprints show the gap: replicating 37 annotation tasks from
+21 published studies, Baumann et al. found wrong conclusions in about 31% of hypotheses even
+with state-of-the-art models (arXiv:2509.08825, abstract); and on General Social Survey items,
+participants' two-week test-retest agreement was 79.5%, against 72.8% for the best simulation of
+them (Park et al., arXiv:2411.10109v4, abstract).
+
+So an AI research assistant for this field cannot just be faster. It has to show, for each
+claim, what it was checked against, and stop when nothing was. This repository is that
+discipline written down as rules a model must follow and scripts that do not trust the model.
+
+## Try it in two minutes (no Claude session needed)
+
+Two planted defects in `examples/demo/`: a p-value that does not match its own t statistic,
+and a quote that is not in its source.
+
+```
+git clone https://github.com/pengchenglu1997/research-sop
+cd research-sop
+pip install -r tools/requirements.txt
+python research-sop/scripts/check_stats.py examples/demo/draft.md
+python research-sop/scripts/verify_quotes.py --text src=examples/demo/source.txt --quotes examples/demo/quotes.json --all
+```
+
+```
+1 file(s), 1 statistic(s) read: inconsistent 1
+examples/demo/draft.md:3  [inconsistent] t  t(28) = 2.10 ... p = .001 | reported p = .001 | recomputed p = .0449 | no rounding of the printed statistic gives the printed p
+[FOUND] src (1): Human annotations provide crucial protection against false positives.
+[NOT_FOUND] src (2): LLM annotation is always safe to use without validation.
+      0/4 six-word windows; longest run 1/9 words
+2 quotes: FOUND 1, LOOSE 0, PARTS 0, WINDOW 0, NOT_FOUND 1; not verbatim 1
+```
+
+Both exit non-zero, so they work as CI gates on a manuscript repository. A related check,
+`check_stats.py --grim 3.50 25`, tells you whether a mean of 3.50 from 25 one-item responses
+is even attainable (it is not: the nearest attainable means are 3.48 and 3.52).
+
+## Install as a Claude Code plugin
+
+Needs the Claude Code CLI, Python 3.10+ and git. Two steps inside Claude Code, one in a shell:
+
+```
+/plugin marketplace add pengchenglu1997/research-sop
+/plugin install research-sop@research-sop
+```
+
+Then create your data folder once. The plugin tells you the exact command the first time you
+use a skill (`check_install.py` prints it); it looks like this:
+
+```
+python <plugin folder>/scripts/init_home.py --dry-run     # shows what it would create
+python <plugin folder>/scripts/init_home.py
+```
+
+`init_home.py` makes a `research-home` folder (your profile, preferences, idea log, venue
+profiles and records; a git repository; never overwritten) and writes one pointer line,
+`~/.claude/research-home`. It touches nothing else: no settings, no `CLAUDE.md`. Install the
+Python helpers the scripts use with `pip install pymupdf pypdf`. Then, in a research project:
+
+```
+/research-sop:kickoff        # freeze a brief, record the idea audit, create RESEARCH_STATUS.md
+/research-sop:next           # where am I, what needs no decision from me, what does
+```
+
+**Optional hardening.** `python tools/install.py` (from a clone of this repository) also registers
+two guard hooks in `~/.claude/settings.json` and adds the red lines to `~/.claude/CLAUDE.md`,
+so every session carries them even when no skill is loaded. It saves a backup of each file
+first; read `--dry-run` before you run it.
+
+## What is in it
+
+| Skill | Use it when |
+|---|---|
+| `kickoff` | a new project: research brief, project profile, idea audit as the first gate |
+| `next` | resuming: reconciles the status file with what is actually on disk and routes you |
+| `gate` | "can we freeze this?": tagged phase and stage gates (data delivery, instrument freeze, analysis freeze, pre-submission), each item marked `[inspection]`, `[attestation]` or `[user-attest]` |
+| `idea-evaluator` | before building: who cares, fatal flaws, venue fit, closest prior work; a "grill" mode for finding the angle |
+| `deep-research` | a literature survey: each citation is checked and graded, and a work that was not opened may not supply a finding |
+| `is-academic-writer` | drafting and auditing prose, claims calibrated against the evidence, response letters |
+| `venue-review` | simulated peer review, and a calibration study that measures a venue's accepted papers before you write |
+| `retro` | after a failure: grades the lesson and drafts the rule change (applied in a source checkout; otherwise kept in your data folder) |
+| `sop` | read-only view of the process |
+
+Under them: `rules/red-lines.md` (ten things the assistant never does, such as presenting an
+unopened paper's title as evidence), `rules/decision-rights.md` (what the assistant may do
+alone and when it must stop for you), and `rules/workers.md` (which job goes to a script, a
+small model, or a large one, and why).
+
+## For computational social science
+
+| Your situation | What the kit gives you |
+|---|---|
+| An LLM labels your text data | `rules/instrument-calibration.md`: a human gold set, an "exam the exam" step, a cheapest-model pilot, iteration against gold before a freeze, a stimulus-leak audit, and a calibration report the paper can cite |
+| The model is the thing you measure | the same file, section 8, and a rule that a comparison must be a real comparison |
+| Platform or archive data | `rules/identification-and-access.md`: record what access you had, and what each access tier lets you claim |
+| A claim about a population from a convenience source | the idea audit's flaw catalogue (F1-F10) and the gate that stops a claim the design cannot carry |
+| Numbers in the draft | `check_numbers.py` (draft against results file), `check_stats.py` (recomputed p, GRIM), `number_sentences.py` |
+| Citations | `verify_quotes.py` and `cite_keys.py`; the rule that a title or DOI licenses nothing without the opened text |
+| Pre-registration and forking paths | `rules/preregistration.md`, and the framework and analysis freeze gates |
+| A venue with its own norms (ICWSM, CHI, CSCW, FAccT, JASIST ...) | `venue-review` calibrate mode: measure the venue's accepted papers, then write to them |
+
+## What we have and have not shown
+
+Read this before you rely on it.
+
+- It is one researcher's system, developed over one field, with rules added
+  after specific failures. Whether the gates catch defects better than a careful person, or
+  than a bare model session, **has not been measured here**.
+- **Trial runs** with planted defects, failures included, are in `examples/trial/`. There was no run
+  without the plugin, so they show that it runs, not that it helps.
+- Before those, the only measurements were two small runs in `research-sop/rules/workers.md` (section 4): a
+  manuscript audit with eight known defects, and one paper's calibration cards. They decided
+  which model handles which job; they do not show that the kit improves integrity.
+- A rule here is a rule a model is asked to follow. Only the scripts enforce anything. Where a
+  check cannot be scripted, a gate item is tagged `[attestation]` or `[user-attest]` and says so.
+- Neighbouring projects do overlapping work and are worth a look: Academic Research Skills
+  (`imbad0202`), `researcher` (`sokolmarek`), `claude-academic-research` (`mronkko`),
+  Auto-claude-code-research-in-sleep (`wanshuiyin`). We have read their
+  READMEs, not their code, so we claim no novelty over them. The parts we would point to here
+  are the decision-rights rule, the worker-class table, the retro step that amends the rules, and
+  the instrument rules above.
+
+**Help wanted:** a seeded-defect evaluation (plant fabricated citations, unsupported numbers,
+overclaims and patched-downstream failures in public manuscripts; compare a bare session, this
+kit and a neighbour); a user in another field; platform-data ethics rules. Open an issue.
+
+## Licence and lineage
+
+MIT (`LICENSE`), except where `THIRD_PARTY_NOTICES.md` says otherwise. Earlier text from
+HKUSTDial/Supervisor-Skills was removed and rewritten; `research-sop/PROVENANCE.md` lists each source and how the
+removal was checked. No lawyer has reviewed it. Third-party
+modules the skills can optionally read are **not** shipped here (`research-sop/vendor/README.md`
+says why and what replaces each).
+
+If you use this for a paper, check your venue's AI-use policy: red line 4 forbids undisclosed AI
+prose where a venue requires disclosure, and red line 3 keeps the assistant's prose out of a
+manuscript until you have verified it sentence by sentence.
+
+Maintainer notes (layout, release, checks): `docs/maintaining.md`, `CONTRACT.md`.

@@ -1,0 +1,25 @@
+{
+  "_comment": "Fictional example: after a CHI calibration study, the approved amendments created a CHI venue profile and changed two skill files. Backups were copied into the project before editing. Paths under outputs/ are project-relative; paths and dates are invented placeholders. Add a recheck object {findings, deviations} to confirm the fixes after this first pass.",
+  "dry_run": true,
+  "venue": {
+    "name": "CHI",
+    "fetched": "2026-10-05",
+    "cfp_url": "https://example.org/chi/call-for-papers",
+    "fetch_note": "outputs/reviews/chi-calibration-2026-10-05/fetch-note.md",
+    "profile": "<research-home>/venues/chi.md"
+  },
+  "n_papers": 2,
+  "amendments": "outputs/reviews/chi-calibration-2026-10-05/amendments-approved.md",
+  "report": "outputs/reviews/chi-calibration-2026-10-05/report.md",
+  "digest": "outputs/reviews/chi-calibration-2026-10-05/digest-writing.txt",
+  "files": [
+    { "path": "<research-home>/venues/chi.md", "backup": null },
+    { "path": "<kit>/research-sop/skills/is-academic-writer/units/figure-rules.md", "backup": "outputs/reviews/chi-calibration-2026-10-05/backup/figure-rules.md" },
+    { "path": "<kit>/research-sop/skills/idea-evaluator/units/worth-doing-filters.md", "backup": "outputs/reviews/chi-calibration-2026-10-05/backup/worth-doing-filters.md" }
+  ],
+  "related": [
+    "<kit>/research-sop/skills/is-academic-writer/SKILL.md",
+    "<kit>/research-sop/skills/is-academic-writer/units/section-results.md"
+  ],
+  "own": []
+}

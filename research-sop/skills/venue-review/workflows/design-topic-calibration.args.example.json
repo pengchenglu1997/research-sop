@@ -1,0 +1,74 @@
+{
+  "_comment": "Fictional example for a new CHI project at Phase 0: two calibration papers, no own draft or design yet (own = []) and no writing digest, so the pass runs alone. Paper keys, paths, dates and CFP text are invented placeholders; replace them with the real fetched CFP clauses and the project's own files. A real study reads six to nine papers (calibration-study.md).",
+  "dry_run": true,
+  "home_root": "<research-home>",
+  "out_dir": "outputs/reviews/chi-calibration-2026-10-05",
+  "venue": {
+    "name": "CHI",
+    "long_name": "ACM CHI Conference on Human Factors in Computing Systems",
+    "cfp_url": "https://example.org/chi/call-for-papers",
+    "fetched": "2026-10-05",
+    "cfp_text": "PLACEHOLDER: paste the fetched scope, contribution-type and desk-reject clauses here, verbatim and in quotation marks, with the length rule."
+  },
+  "papers": [
+    {
+      "key": "lee2025",
+      "txt": "Reference/.text/Lee2025_librarian-chat-interviews_CHI.txt",
+      "note": "An interview study close to the planned design."
+    },
+    {
+      "key": "okafor2026",
+      "txt": "Reference/.text/Okafor2026_chat-log-analysis_CHI.txt",
+      "note": "A mixed-methods log study.",
+      "excluded_axes": [
+        "human-subject recruitment"
+      ]
+    }
+  ],
+  "own": [],
+  "context": {
+    "researcher_file": "<research-home>/researcher.md",
+    "project_profile_file": "./RESEARCH_STATUS.md"
+  },
+  "aspects": [
+    {
+      "key": "topic",
+      "title": "Topic selection and significance",
+      "scope": "What phenomena and settings accepted papers study; why now and why it matters; how the case or site is chosen and justified; how novelty is argued; scope breadth; which contribution type the paper claims; how it fits the venue's stated scope.",
+      "skill_files": [
+        "<plugin>/skills/idea-evaluator/SKILL.md",
+        "<plugin>/skills/idea-evaluator/units/ml-ruler.md",
+        "<plugin>/rules/idea-audit.md",
+        "<plugin>/shared/closest-work.md",
+        "<plugin>/skills/idea-evaluator/units/fit-analysis.md"
+      ]
+    },
+    {
+      "key": "design",
+      "title": "Study design and the venue's validity bar",
+      "scope": "Design families (interview, diary, log analysis, mixed); recruitment and sampling; N and saturation argument; what each finding is compared against; analysis procedure and intercoder agreement; human-subject approval; triangulation; threats acknowledged; cost. Establish the minimal design the venue accepts and the weaknesses that still got through.",
+      "skill_files": [
+        "<plugin>/shared/calibration-set.md",
+        "<plugin>/rules/idea-audit.md",
+        "<plugin>/rules/sop/phase-2.md (research design)",
+        "<plugin>/rules/sop/phase-3.md (data collection and measurement)",
+        "<plugin>/rules/sop/phase-4.md (analysis)"
+      ]
+    },
+    {
+      "key": "pipeline",
+      "title": "Implications for the pipeline",
+      "scope": "For each project named in the researcher and project profiles that this venue could serve: venue fit, the cheapest design change that buys the most reviewer credit, and what should wait. Respect the priority ladder and flag pivot-level items only.",
+      "skill_files": [
+        "<plugin>/skills/idea-evaluator/SKILL.md",
+        "<plugin>/skills/idea-evaluator/units/capacity.md",
+        "<plugin>/rules/sop/phase-0.md (choosing the problem and the question)",
+        "<plugin>/rules/sop/cross-cutting.md"
+      ]
+    }
+  ],
+  "lens_files": [
+    "<plugin>/skills/idea-evaluator/SKILL.md",
+    "<plugin>/shared/calibration-set.md"
+  ]
+}

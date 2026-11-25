@@ -1,0 +1,7 @@
+# glob | rule | substring | reason  (every row needs a reason)
+research-sop/scripts/scan_submission.py | drive_path | /home/<user>, /Users/<user> | the docstring lists the home-path patterns the scanner detects, not a path
+research-sop/scripts/digest_result.py | drive_path | Users/|/home/) | a regular expression that redacts home paths, not a path
+<home>/venues/post45/study-*/digest-writing.md | private_term | Em Nordling | a calibration paper's published Acknowledgments, quoted as venue evidence; the person is thanked there in public
+user-skills/*/README*.md | bare_path | python scripts/ | a user-level skill's own README, run from the skill's folder: its scripts are its own, not the plugin's
+user-skills/*/README*.md | drive_path | DRAWIO_PATH | an example of where a third-party desktop app is usually installed, not a path of this machine
+research-sop/skills/is-academic-writer/units/venue-statements.md | model_choice | July 2026 | a worked example of an AI-use disclosure sentence that names the model used, not a worker choice

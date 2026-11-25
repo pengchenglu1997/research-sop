@@ -1,0 +1,17 @@
+# Gate: Phase 5 exit (after the internal review; the draft-freeze stage gate runs before it)
+
+The rows of this phase exit; `common.md` in this folder says how they are graded and recorded.
+
+- [inspection] thinking template filled and the five consistency checks pass (`<plugin>/rules/spine-and-logic-chain.md`), including findings → societal stake (CRITICAL)
+- [inspection] the draft's headline traces to the brief's insight card or to a finding that passed the design-support check; a headline changed after the data were seen has a new card and a decision-log line; no pre- or post-hoc status label in the abstract, introduction, results openers, discussion or conclusion (`<plugin>/rules/insight-card.md`) (CRITICAL)
+- [inspection] contribution spine card on file (`outputs/spine-card-<date>.md`) before the spec-abstract: the belief corrected and its holder named with a source, a one-sentence takeaway, a roster job for every finding in the abstract and Introduction, and the reach (field 11) (`<plugin>/rules/spine-and-logic-chain.md` §0) (MAJOR; CRITICAL when field 11 is MISSING)
+- [inspection] the societal stake from the frozen brief appears in the draft opened (intro), reached (Discussion, from a named finding, hedged as the evidence allows), and closed (last paragraph), and is the same stake in all three (CRITICAL if absent, MAJOR if unreached or drifted)
+- [inspection] spec-abstract and contribution bullets on file, each contribution traced to a section and exhibit (CRITICAL)
+- [inspection] every number in the draft appears in `outputs/results_index.md` at the same value with Status FINDING (`<plugin>/rules/gauntlet-form.md` §2), via the Evidence Map, the slot-key table or the output of `check_numbers.py` (`<plugin>/rules/gauntlet-form.md` §3) (CRITICAL)
+- [attestation] separate citation pass run; no unresolved NOT_FOUND / OVERCLAIM (CRITICAL)
+- [inspection] `is-academic-writer` audit run; zero open CRITICAL, at most two MAJOR; a closure record on this version (from `is-academic-writer`, Closure) whose verdict is STOP_REVISING (MAJOR; CRITICAL while an audit CRITICAL is open)
+- [inspection] `venue-review` desk screen passed for the target venue, and a panel run on this draft version with its meta-review CRITICALs closed or answered (MAJOR; CRITICAL while a meta-review CRITICAL is neither closed nor answered; the panel record is in `outputs/reviews/`)
+- [user-attest] advisor and one collaborator reviewed; comments logged with responses (MAJOR)
+- [user-attest] every paragraph in the manuscript that the assistant drafted was verified sentence by sentence by the researcher (red line 3, `<plugin>/rules/red-lines.md`) (CRITICAL)
+- [inspection] change-propagation checklist run after the last change to a number, term, threshold, claim or stake (MAJOR)
+- [inspection] draft re-measured against the venue profile (abstract length, sentence ceilings, number density, caption budgets, listed norms) as SOP Phase 5 says (`<plugin>/rules/sop/phase-5.md`, the re-measure item: the same tools as the calibration set, the column of the running splitter). A breached ceiling or missed norm is MAJOR, an item marked "descriptive only" or "check" MINOR. When the profile's ceilings were measured by another splitter version than the one that measured the draft (the scripts print "not comparable"), the row is descriptive, never MAJOR, and the set is re-measured whole before the next gate. A venue still "uncalibrated" fails this row (`<plugin>/rules/venue-calibration.md`) (MAJOR)
