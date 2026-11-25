@@ -1,0 +1,6 @@
+# PDFs stay in the reference manager or in pdf/, never in git
+*.pdf
+pdf/
+.obsidian/workspace*.json
+.obsidian/cache
+.trash/

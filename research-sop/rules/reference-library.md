@@ -103,6 +103,10 @@ across projects: a git repository that is also an Obsidian vault, with a referen
 `~/.claude/library-root`; when that file is absent there is no library on this machine,
 and every step below is skipped and said so.
 
+A researcher who has none and wants one runs `python "<plugin>/scripts/init_library.py"`, which
+copies the empty template `<plugin>/shared/library-template/`, contract included. It is run on
+the researcher's request only, never as a step of other work.
+
 The kit knows one file of the library: `_system/CONTRACT.md` under that path. It states the
 library's layout, its property schema, the format of a quote row, the commands and the rules
 for a reader. Read it before the first read or write; this section names no folder, field

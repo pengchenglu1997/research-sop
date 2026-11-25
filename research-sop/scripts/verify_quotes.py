@@ -6,12 +6,12 @@ Usage:
   python verify_quotes.py (--text KEY=PATH ... | --manifest set.json) [--own KEY=PATH ...]
                           (--quotes quotes.json | --result result.json)
                           [--window-share 0.5] [--all] [--json out.json]
-  python verify_quotes.py --ledger LEDGER.md --pages PAGES.json [--dry-run]
+  python verify_quotes.py --ledger LEDGER.md (--pages PAGES.json | --pdf FILE.pdf) [--dry-run]
 
 Ledger mode reads the quote rows of a literature-library evidence ledger
 (`quote:: "..." · page:: <label> · pidx:: <n> · check:: <...>`; rows inside HTML comments are
 template examples and are left alone), checks each quote on its page and the next (PAGES.json
-is the list of the PDF's page texts, zero-based, as the library's wrapper extracts them), and
+is the list of the PDF's page texts, zero-based; --pdf reads them from the PDF with PyMuPDF), and
 rewrites its check:: field: "✅ verbatim <date>"; "❌ approximate (<level>) <date>" when the
 nearest match on those pages is not verbatim; "❌ wrong page, found at pidx <n> <date>" when the
 quote is verbatim on another page; "❌ not found <date>". It also writes quotes_checked
@@ -317,11 +317,27 @@ def check_ledger(text: str, pages: list[str], today: str, share: float = 0.5) ->
     return out, results
 
 
+def pdf_pages(path) -> list[str]:
+    """The PDF's page texts; a missing package, an unreadable file or no text layer ends the run with exit 2."""
+    try:
+        import pymupdf
+    except ImportError:
+        raise SystemExit("--pdf needs PyMuPDF: pip install pymupdf")
+    try:
+        with pymupdf.open(path) as doc:
+            pages = [p.get_text() for p in doc]
+    except Exception as exc:
+        raise SystemExit("--pdf %s: cannot read (%s)" % (path, exc))
+    if not any(p.strip() for p in pages):
+        raise SystemExit("--pdf %s: no text layer, so no quote can be checked" % path)
+    return pages
+
+
 def ledger_main(a) -> int:
     import datetime as dt
     try:
         text = Path(a.ledger).read_text(encoding="utf-8")
-        pages = read_json(a.pages, "--pages")
+        pages = pdf_pages(a.pdf) if a.pdf else read_json(a.pages, "--pages")
     except OSError as exc:
         print("ERROR: %s" % exc, file=sys.stderr)
         return 2
@@ -473,8 +489,9 @@ def main(argv=None) -> int:
     q = ap.add_mutually_exclusive_group()
     q.add_argument("--quotes", help="JSON list of {key, quote}")
     q.add_argument("--result", help="a calibration workflow's result JSON")
-    q.add_argument("--ledger", help="a literature-library evidence ledger (with --pages)")
+    q.add_argument("--ledger", help="a literature-library evidence ledger (with --pages or --pdf)")
     ap.add_argument("--pages", help="ledger mode: JSON list of the PDF's page texts, zero-based")
+    ap.add_argument("--pdf", help="ledger mode: the PDF itself, instead of --pages")
     ap.add_argument("--dry-run", action="store_true", help="ledger mode: print, write nothing")
     ap.add_argument("--window-share", type=float, default=0.5,
                     help="share of six-word windows that makes WINDOW (default 0.5)")
@@ -486,8 +503,8 @@ def main(argv=None) -> int:
     except Exception:
         pass
     if a.ledger:
-        if not a.pages:
-            ap.error("--ledger needs --pages")
+        if bool(a.pages) == bool(a.pdf):
+            ap.error("--ledger needs --pages or --pdf, one of them")
         return ledger_main(a)
     if not (a.quotes or a.result):
         ap.error("give --quotes, --result or --ledger")

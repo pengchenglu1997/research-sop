@@ -82,6 +82,10 @@ Python helpers the scripts use with `pip install pymupdf pypdf`. Then, in a rese
 /research-sop:next           # where am I, what needs no decision from me, what does
 ```
 
+**Optional: Zotero and Obsidian.** No MCP server is bundled. `docs/zotero-obsidian.md` shows how to
+connect a Zotero MCP server and how `init_library.py` makes a literature library you can open in
+Obsidian.
+
 **Optional hardening.** `python tools/install.py` (from a clone of this repository) also registers
 two guard hooks in `~/.claude/settings.json` and adds the red lines to `~/.claude/CLAUDE.md`,
 so every session carries them even when no skill is loaded. It saves a backup of each file

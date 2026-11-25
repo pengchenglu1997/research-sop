@@ -128,6 +128,8 @@ Release line differ from the CLAUDE.md block it loaded, and asks for a restart.
   with a load list of its own, a trigger phrase of a description that no route row carries,
   a shared file no file cites, or a locator heading the home template lacks (CONTRACT §1,
   "Routing has two layers"); `--list` prints the skill catalogue.
+- `python tools/check_version.py` fails when `research-sop/` changed since the commit that introduced
+  the current version: users' copies update only when the version does, and they follow main.
 - `python tools/check_sync.py` checks this machine: the pointer files and what they name, the
   release folder against its commit, the registered marketplace and installed record, the two
   blocks of the user CLAUDE.md (the pointer block naming the released version), the guard hooks

@@ -1,6 +1,13 @@
 # Changelog
 
-## 0.15.0 (unreleased)
+## 0.15.1
+
+- `init_library.py` and an empty library template; `verify_quotes.py --ledger` reads a PDF itself
+  (`--pdf`); `docs/zotero-obsidian.md`.
+- `tools/check_version.py`, run in CI: a changed plugin must have a new version. An installed
+  0.15.0 was told it was up to date although the plugin had changed.
+
+## 0.15.0
 
 - First public candidate: plugin-only setup (`scripts/init_home.py`), home template inside the plugin.
 - Third-party modules not shipped; project case histories removed from rule text.

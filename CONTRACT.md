@@ -18,7 +18,7 @@ Three roots, one kind of thing in each. The kit reads the two data roots; neithe
 | the literature library | (none) | the researcher's cross-project library (a git repository and Obsidian vault; its `_system/CONTRACT.md` is the one file the kit knows of it). Optional: absent means no library on this machine (`<plugin>/rules/reference-library.md` §6d) | one line in `~/.claude/library-root` | its own repository |
 
 **Delivery to users.** A user installs the plugin from the marketplace (`README.md`); Claude Code copies it to its
-plugin cache, and `scripts/init_home.py` makes the research-home. No release folder exists there, so `<plugin>` is
+plugin cache, and `scripts/init_home.py` makes the research-home (and `scripts/init_library.py`, when asked, a library). No release folder exists there, so `<plugin>` is
 taken from `${CLAUDE_PLUGIN_ROOT}` or the `plugin:` line of `scripts/check_install.py`.
 
 **Delivery to the maintainer** (the optional `tools/install.py` setup). A session never reads the kit checkout. `tools/release.py` exports a commit's

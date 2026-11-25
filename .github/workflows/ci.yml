@@ -9,6 +9,8 @@ jobs:
     runs-on: ${{ matrix.os }}
     steps:
       - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
@@ -22,6 +24,8 @@ jobs:
       - run: pip install -r tools/requirements.txt pytest
       - name: Lint the plugin text
         run: python tools/check_portability.py
+      - name: A changed plugin has a new version
+        run: python tools/check_version.py
       - name: Rule and route checks
         run: |
           python tools/check_rules.py

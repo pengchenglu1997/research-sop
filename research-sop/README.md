@@ -36,7 +36,7 @@ Where each fact and record lives is `rules/data-homes.md`; a fact no file holds,
 
 ## Install and enable
 
-Install the plugin from the marketplace, then run `scripts/init_home.py` once to create the research-home (the repository `README.md` gives the commands). Installed at user scope the plugin is on in every project. To have it only in research projects, disable it at user scope and enable it per project with `claude plugin enable research-sop@research-sop --scope local` (or `--scope project` to write the tracked `.claude/settings.json`, which reaches worktrees through git). The repository's `tools/install.py` is optional hardening: it also registers the guard hooks and the red-line block.
+Install the plugin from the marketplace (`/plugin install research-sop --marketplace pengchenglu1997/research-sop` in one step on a recent Claude Code), then run `scripts/init_home.py` once to create the research-home (the repository `README.md` gives the commands). Installed at user scope the plugin is on in every project. To have it only in research projects, disable it at user scope and enable it per project with `claude plugin enable research-sop@research-sop --scope local` (or `--scope project` to write the tracked `.claude/settings.json`, which reaches worktrees through git). The repository's `tools/install.py` is optional hardening: it also registers the guard hooks and the red-line block.
 
 ## Development
 
