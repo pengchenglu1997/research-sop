@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.15.3
+
+- Plugin icon (`.claude-plugin/icon.png`).
+
 ## 0.15.2
 
 - New rule file `rules/platform-data.md` (R-PLATFORM): terms read and recorded, minimal collection,
