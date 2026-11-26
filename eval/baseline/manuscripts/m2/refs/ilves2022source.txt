@@ -1,0 +1,9 @@
+Ilves, Marguerite, and Teodor Rask. 2022. "Byline Cues and the Credibility of Automated News." Journal of Digital News Studies 9(2): 114-139.
+
+Abstract
+Newsrooms increasingly publish short items generated from structured data, such as earnings reports and match results. We ask whether the byline attached to such items affects how credible readers find them. In a between-subjects online experiment (N = 1,212), participants read one of three automated sports and finance items carrying either a staff-reporter byline, a byline reading "generated automatically," or no byline. Credibility was measured with a five-item scale.
+
+Findings
+Items labelled "generated automatically" were rated as modestly less credible than identical items with a staff-reporter byline (difference of 0.22 points on a seven-point scale; d = 0.17). Items without any byline were rated between the two conditions and did not differ significantly from either. The credibility penalty for automated bylines was larger for finance items than for sports items, and larger among participants who reported low general trust in news media. Participants rarely recalled the byline correctly when asked at the end of the survey: only 58 percent of those in the automated-byline condition remembered seeing it.
+
+We interpret the results as evidence that source cues on automated news have small but measurable effects, concentrated among already sceptical readers, and that the effects depend on topic. We caution that the items tested were short, factual and low in controversy, and that the results may not extend to longer or interpretive texts such as summaries of reporting.

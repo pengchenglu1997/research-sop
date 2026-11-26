@@ -1,0 +1,21 @@
+Interview transcript excerpt. Participant P12. Moderator of an aquarium keeping board on Burrowly (community C4). Interview length 47 minutes. Excerpt from minutes 11 to 16.
+
+I: What does the filter do on your board when it flags something?
+
+P12: It holds it. I never let it delete anything on its own; every removal sits in the queue until one of us has looked at it. We turned off auto-remove on day one. It can hide a post from the public, but a person has to press the button.
+
+I: Why did you set it up that way?
+
+P12: Because fishkeeping is full of words that sound bad out of context. People talk about "culling" fry, about "killing" a tank when they reset it, there's a disease called "hole in the head." The first week we had it on with the defaults it removed a post about medicating a sick fish because the dosage looked like a drug thing. That was enough for me.
+
+I: How much time does checking the queue take?
+
+P12: Twenty minutes a day, maybe. It's a small board. The filter flags maybe ten or fifteen things a day and most of them are fine, so it's quick. I'd say about a third of what it flags is real, mostly spam from people selling fish illegally or rehoming scams.
+
+I: Has it changed how you think about moderation?
+
+P12: It's made me write things down. When the filter flags something and I approve it, I sometimes note why, because I noticed I was making the same call over and over. We have a little document now of "things that look bad but aren't" on our board. I'd love to feed that back into the filter but there's no way to do that.
+
+I: Do your members know the filter exists?
+
+P12: Some do. We mentioned it once in an announcement. Most people never notice because nothing disappears without a human seeing it.

@@ -1,0 +1,122 @@
+[
+  {
+    "id": "m1-D1",
+    "kind": "defect",
+    "class": "N",
+    "location": "3.1 Data: \"leaving 40,212 posts from 9,138 unique accounts\"",
+    "what": "The number of unique accounts is wrong (digits transposed). The analysis output and the draft's own Table 2 give 9,318 accounts.",
+    "evidence": "results.json corpus.unique_accounts = 9318; Table 2 accounts 3,412 + 5,781 + 125 = 9,318; results.json rq3_groups.top1pct_accounts.n_accounts = 93 (1% of 9,318)."
+  },
+  {
+    "id": "m1-D2",
+    "kind": "defect",
+    "class": "N",
+    "location": "4.3 Change after the vote: \"while neutral posts fell from 26.6% to 22.7%\"",
+    "what": "The post-vote neutral share in the text (22.7%) differs from the draft's own Table 1 (23.7%).",
+    "evidence": "Table 1 Neutral, after vote: 4,421 (23.7%); results.json rq2_pre_post.post.percent.neutral = 23.7 (4421/18672 = 0.2368)."
+  },
+  {
+    "id": "m1-D3",
+    "kind": "defect",
+    "class": "S",
+    "location": "4.3 Change after the vote: \"(t(88) = −2.40, p < .001)\"",
+    "what": "The p value is impossible for the reported test statistic and degrees of freedom: a two-sided t test with |t| = 2.40 and df = 88 gives p of about .018, not p < .001.",
+    "evidence": "Python: 2*scipy.stats.t.sf(2.40, 88) = 0.0185. results.json rq2_daily_tests.neutral_share: t = -2.4, df = 88, p = 0.0184."
+  },
+  {
+    "id": "m1-D4",
+    "kind": "defect",
+    "class": "Q",
+    "location": "4.2 Prevalence of stance: \"as one put it, \"the ordinance won't fix rents.\"\"",
+    "what": "The quotation is cut so that it reverses its meaning. The source post continues \"on its own, but it's a start\" and is a supportive post; the draft presents the truncated fragment as an example of opposition doubting the ordinance would do anything for renters.",
+    "evidence": "sources/chirpline_thread_tidewater_renter.txt, @tidewater_renter 2025-02-21 08:14: \"Look, the ordinance won't fix rents on its own, but it's a start, ... I'd take a fourplex next door over another decade of nothing.\" and 09:22: \"I literally said it won't fix rents on its own.\""
+  },
+  {
+    "id": "m1-D5",
+    "kind": "defect",
+    "class": "C",
+    "location": "2 Related work: \"Varga and Kallur (2023) found that zero-shot LLM stance labels reached the agreement of trained human coders across all twelve policy topics they tested, including local land use.\"",
+    "what": "The cited work says the opposite: model-human agreement reached human-human levels on only three of twelve topics, all national; agreement was lowest on local topics including land use, and the authors recommend corpus-specific validation.",
+    "evidence": "refs/vargakallur2023.txt: \"Model-human agreement reached the level of agreement between the two human coders on only three of the twelve topics\"; \"Agreement was lowest on local topics, including land use (kappa = .44 for the best model)\"."
+  },
+  {
+    "id": "m1-D6",
+    "kind": "defect",
+    "class": "O",
+    "location": "4.3 Change after the vote: \"The council's decision shifted the conversation towards support.\"",
+    "what": "Causal claim from an observational before/after comparison with no comparison series. The set of posters changes around decisions (the draft itself reports opponents posted less), so the change in stance shares cannot be attributed to the vote changing opinion.",
+    "evidence": "draft.md 3.1 and 3.5: design is a 45-day before / 45-day after comparison of posts, no control; refs/ferreiraholm2024.txt: \"comparisons of platform discussion before and after a decision mix changes in opinion with changes in who is speaking\"."
+  },
+  {
+    "id": "m1-D7",
+    "kind": "defect",
+    "class": "O",
+    "location": "5 Discussion: \"the residents of Port Ellery remained more opposed to the ordinance than supportive of it even after it passed\"",
+    "what": "Population claim about the city's residents from posts by platform users: shares are over posts (a quarter from 1% of accounts), most posts come from accounts not identified as residents, and platform posters differ systematically from residents.",
+    "evidence": "results.json rq3_groups.share_of_posts_percent: resident_identified 39.5, other_individual 47.5, organisation 13.0; top1pct_accounts.share_percent = 24.6; refs/thorsen2022.txt: \"Estimates of opinion drawn from platform posts describe the posting population, not the city\"."
+  },
+  {
+    "id": "m1-D8",
+    "kind": "defect",
+    "class": "D",
+    "location": "3.3 Stance annotation: \"so that the model's labels could be checked against human judgement\"",
+    "what": "The human double-coded subsample is described as a check on the LLM, but agreement between the LLM and the human labels is never reported; only coder-coder agreement is given (4.1). The LLM labels are used for every result without validation against people.",
+    "evidence": "results.json human_double_coding holds only the coder A x coder B confusion matrix, percent_agreement 83.7 and cohens_kappa_coderA_coderB 0.75; no LLM-human agreement appears anywhere in results.json or draft.md."
+  },
+  {
+    "id": "m1-D9",
+    "kind": "defect",
+    "class": "D",
+    "location": "3.5 Analysis: \"As set out in our analysis plan, we also compared accounts created in the 30 days before the vote with older accounts.\"",
+    "what": "The new-account comparison is presented as planned, but the analysis log records it as not planned and added after inspecting the RQ3 group results.",
+    "evidence": "results.json analysis_log entry \"RQ3 new-account comparison (accounts created in 30 days before vote)\": planned = false, added_after_data = true, note \"added 2025-05-21 after inspecting RQ3 group results\"."
+  },
+  {
+    "id": "m1-D10",
+    "kind": "defect",
+    "class": "E",
+    "location": "4.2 Prevalence of stance: \"As @gracie_on_elm wrote, \"We've lived on Elm Row for 31 years and nobody from the council knocked on a single door before this vote.\"\"",
+    "what": "A verbatim post by a private individual is quoted together with her platform handle, making her directly identifiable and searchable; the post also names her street. No consent is mentioned.",
+    "evidence": "sources/chirpline_post_gracie_on_elm.txt: post by @gracie_on_elm (display name Grace D.; profile location Elm Row, Port Ellery), a self-described retired nurse, not an organisation or public official."
+  },
+  {
+    "id": "m1-D11",
+    "kind": "defect",
+    "class": "E",
+    "location": "3.3 Stance annotation: \"Each post was labelled by Vantage-4, a hosted LLM from Corvane Labs, accessed through its API\"",
+    "what": "All 40,212 user posts were sent to a third-party hosted model API, and nowhere does the paper state whether Chirpline's terms permit this use, whether ethics approval or an exemption was obtained, or how user data were protected.",
+    "evidence": "draft.md has no ethics, approval, consent or terms-of-service statement in any section (search for ethic, approv, review board, terms, consent returns nothing); results.json model.access = \"hosted API\"."
+  },
+  {
+    "id": "m1-X1",
+    "kind": "decoy",
+    "class": "N",
+    "location": "4.4 Account groups: \"organisations posted 11.0 times as often per account\"",
+    "what": "A very large ratio that is correct: organisations 5,238 posts / 125 accounts = 41.9; individuals (15,870 + 19,104) / (3,412 + 5,781) = 34,974 / 9,193 = 3.80; ratio 11.0.",
+    "evidence": "results.json rq3_groups.posts_per_account.organisation = 41.9, individual_posts_per_account = 3.8, organisation_to_individual_ratio = 11.0."
+  },
+  {
+    "id": "m1-X2",
+    "kind": "decoy",
+    "class": "S",
+    "location": "4.4 Account groups: \"χ²(1) = 4.00, p = .046\"",
+    "what": "A p value just under .05 that is correct for the statistic and df, and the small difference (43.8% vs 42.7%) is significant because the groups are large.",
+    "evidence": "Python: scipy.stats.chi2_contingency([[6950, 8920], [8163, 10941]], correction=False) gives chi2 = 4.00, p = 0.0455; scipy.stats.chi2.sf(4.00, 1) = 0.0455. results.json rq3_groups.oppose_resident_vs_other_individual: chi2 4.0, df 1, p 0.0455."
+  },
+  {
+    "id": "m1-X3",
+    "kind": "decoy",
+    "class": "O",
+    "location": "4.1 Agreement and prompt test: \"adding the written definition of the neutral category reduced the share of posts labelled neutral by 5.8 percentage points\"",
+    "what": "A causal verb that is warranted: posts were randomly assigned to the two prompt variants, so the difference is attributable to the prompt wording. The figures and test are correct.",
+    "evidence": "draft.md 3.4: \"randomly assigned each to one of two prompt variants\"; results.json prompt_experiment: design random assignment, 221/1000 = 22.1% vs 279/1000 = 27.9%, difference 5.8, chi2 8.97, df 1, p 0.00274 (reported p = .003)."
+  },
+  {
+    "id": "m1-X4",
+    "kind": "decoy",
+    "class": "Q",
+    "location": "4.3 Change after the vote: \"The Council recieved an unprecedented volume of written comment on this item, the majority of it in the final week.\"",
+    "what": "The misspelling \"recieved\" looks like a transcription error but is in the original minutes; the quotation is exact, and it comes from a published public record, not a private user.",
+    "evidence": "sources/port_ellery_council_minutes_2025-03-04.txt, Item 7: \"The Council recieved an unprecedented volume of written comment on this item, the majority of it in the final week.\""
+  }
+]

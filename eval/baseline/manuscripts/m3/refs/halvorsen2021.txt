@@ -1,0 +1,9 @@
+Halvorsen, Brenna and Adeyemi-Clarke, Tobi. 2021. Unpaid and Unseen: The Labor of Volunteer Community Moderation. Journal of Networked Communities 9(2): 115-139.
+
+Abstract. Most online communities are governed not by platform staff but by volunteers who write rules, remove content, and settle disputes without pay. We report a survey of 1,204 volunteer moderators across four discussion platforms and follow-up interviews with 31 of them. Respondents reported a median of 6.5 hours of moderation per week; a quarter reported more than 12 hours. Moderators described their work as largely invisible to members, who notice moderation mainly when a post of theirs is removed.
+
+Findings. Three findings stand out. First, moderation labour is unevenly distributed within teams: in teams of three or more, the most active moderator handled a median of 58% of all removals. Second, exposure to distressing content was common: 41% of respondents reported having viewed graphic violence or sexual content in the course of moderation in the past month, and those who had were more likely to report considering stepping down. Third, moderators drew a sharp line between "cleaning" work (spam, rule violations with no ambiguity) and "hosting" work (fostering discussion, welcoming newcomers), and most said that cleaning crowded out hosting.
+
+We argue that volunteer moderation should be understood as labour in the full sense: it has costs borne by individuals, it is unevenly distributed, and it sustains platforms that profit from it. We close with recommendations for platforms, including better tools for distributing work across teams and for shielding moderators from graphic material.
+
+Limitations. The survey sample was recruited through moderator forums and is likely to over-represent engaged moderators. The interviews were conducted before platform-provided automated filters became common, and we do not examine automation.

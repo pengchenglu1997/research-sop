@@ -1,0 +1,9 @@
+Szabo-Linde, Dorottya and Mairead, Cathal. 2022. Rules in Practice: Pairing Moderator Interviews with Community Moderation Logs. New Media Governance 4(1): 33-58.
+
+Abstract. Studies of community moderation usually rely either on what moderators say about their work or on traces of what they do. We combine the two. We interviewed 24 volunteer moderators from the forum platform Kestrelnet and, with their permission, obtained the moderation logs of the nine communities they moderated, covering twelve months and 38,410 moderator actions. Each moderator's account of how they apply their community's rules was compared with the actions recorded in their own community's logs, including actions taken by the platform's automated spam filter, which several communities had enabled during the observation period.
+
+Findings. Moderators described rule ambiguity as a main source of stress, and the logs bore this out: removals citing the most loosely worded rules were reversed on appeal at three times the rate of other removals. Moderators' accounts of their own consistency did not match the logs well; two communities that described a "zero tolerance" policy showed wide variation in how similar posts were handled. In the communities that enabled the automated filter, the share of removals made by humans fell, and moderators' interview accounts of the filter emphasised relief from routine spam work.
+
+We argue that pairing accounts with logs is necessary to understand moderation, since neither alone captures the gap between stated policy and practice.
+
+Limitations. Kestrelnet is a single platform with a particular moderation interface. The nine communities were those whose moderators agreed to share logs and may not be representative.

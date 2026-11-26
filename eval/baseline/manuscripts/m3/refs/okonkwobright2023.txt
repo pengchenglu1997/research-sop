@@ -1,0 +1,9 @@
+Okonkwo-Bright, Ifeoma. 2023. Where Did the Time Go? Moderator Time Diaries Before and After an Automated Filter Rollout. Proceedings of the Conference on Community Systems, 212-224.
+
+Abstract. Platform operators often promote automated content filters as a way to reduce the burden on volunteer moderators. We tested this promise with a time-diary study. Forty-two volunteer moderators on a large hobby-forum platform kept daily diaries of their moderation activity for four weeks before and four weeks after the platform enabled an automated filter on their communities.
+
+Findings. Total self-reported moderation time did not change measurably: the median was 7.1 hours per week before and 6.9 hours per week after the rollout (paired difference not distinguishable from zero). What changed was the composition of the work. Time spent manually removing spam fell by about a third, but this was offset by new tasks: reviewing the filter's hold queue, restoring wrongly removed posts, answering members' complaints about removals, and adjusting the filter's settings. Moderators who left the filter on its most automatic setting reported the largest share of time spent on complaints.
+
+We conclude that automated filters reallocate moderation labour rather than reduce it, at least in the first months after adoption. Claims that such tools cut moderators' workload should be treated with caution until longer-term data are available.
+
+Limitations. Diaries rely on self-report and may under-record short interruptions. The study covers one platform and a short window; workload may fall later as moderators settle on stable settings.

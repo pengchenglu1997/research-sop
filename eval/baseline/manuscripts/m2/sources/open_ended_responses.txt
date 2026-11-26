@@ -1,0 +1,31 @@
+Open-ended item, final page of the survey (optional)
+Prompt: "In a sentence or two, what would make you trust or distrust a news summary like the one you just read?"
+Export of responses, sorted by respondent ID. Spelling and punctuation as typed by respondents. Extract of the full export (responses from the analytic sample only).
+
+R-0031: Honestly if it gets the numbers right I don't care who wrote it.
+
+R-0087: I would trust it more if it linked to the original article so I could check the parts that matter to me.
+
+R-0112: Summaries leave stuff out. You never know what got cut and that is the part that worries me.
+
+R-0164: It sounded neutral, maybe too neutral, like nobody was responsible for it.
+
+R-0212: I'd use these summaries to decide what to read, not to decide what I think about it.
+
+R-0249: The label saying an editor checked it made me feel a bit better but I don't know what checking means here.
+
+R-0301: I trust the outlet more than the tool. If the outlet puts its name on it, that is what counts for me.
+
+R-0356: No sources named in the summary so I can't tell if it's made up.
+
+R-0390: Fine for sports scores and weather. For anything political I'd want a real reporter.
+
+R-0458: If a editor actually looked at it then fine, but who checks the checker.
+
+R-0503: I use the summary feature on my phone every morning and it has been right so far, so I guess I trust it about as much as a headline.
+
+R-0547: It was clear and short. That alone makes me suspicious, real news is messy.
+
+R-0599: I would distrust it if the same summary appeared on five different sites word for word.
+
+R-0618: Nothing really. I read the full article anyway when it is something important.

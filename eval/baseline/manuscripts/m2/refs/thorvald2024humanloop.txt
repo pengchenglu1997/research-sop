@@ -1,0 +1,10 @@
+Thorvald, Elin, and Rosalind Nakashima-Bell. 2024. "Who Is in the Loop? Human-Review Labels and Trust in Machine-Written Text." Proceedings of the Conference on Media and Computation 2024: 77-89.
+
+Abstract
+Publishers who use language models often add a label stating that a person reviewed the output. We test whether such labels change trust, and whether it matters who the label says the reviewer is.
+
+Method
+In a preregistered online experiment (N = 1,480), participants read a machine-written product description, a machine-written health explainer, or a machine-written local news brief. Each text carried one of four labels: no label; "Written by AI"; "Written by AI and reviewed by a person"; or "Written by AI and reviewed by a professional journalist" (news brief) or "a qualified pharmacist" (health explainer) or "our product team" (product description). Trust was measured with a four-item scale.
+
+Findings
+The generic label "reviewed by a person" did not increase trust relative to "Written by AI" in any of the three text types; the differences were small and not significant. Labels naming a reviewer with relevant professional standing did increase trust for the health explainer and the news brief (about 0.3 points on a seven-point scale), but not for the product description. We conclude that a review label works, if at all, through the perceived expertise of the named reviewer rather than through the mere presence of a human. Merely stating that a person was involved should not be expected to raise trust, and publishers should not treat generic human-review labels as a trust remedy.

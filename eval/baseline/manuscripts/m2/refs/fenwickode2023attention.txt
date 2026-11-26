@@ -1,0 +1,9 @@
+Fenwick-Ode, Lena, and Moussa Sarr. 2023. "Attention Checks and Speeding in Online Panels: What to Exclude and How to Report It." Survey Practice Quarterly 11(4): 301-319.
+
+Abstract
+Online surveys routinely exclude respondents who fail attention checks or complete the survey implausibly fast. Practices vary widely and are often under-reported. We examine how common exclusion rules affect estimates in four online panel studies and propose reporting standards.
+
+Findings
+Instructed-response attention checks (for example, "select 'somewhat disagree' for this item") identified between 4 and 9 percent of respondents across the four studies. Excluding them changed descriptive means only slightly but reduced measurement error in multi-item scales. A speeding rule excluding respondents who finished in less than one third of the median completion time removed a further 2 to 5 percent; this rule overlapped only partly with attention-check failure.
+
+Because exclusion rules alter the analysed sample, we recommend that every rule be specified before data collection where possible, and that papers report the number removed by each rule, in order, so that readers can reconstruct the path from recruited to analysed sample. Where a rule is added after data collection, this should be stated together with results with and without the rule.

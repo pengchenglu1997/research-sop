@@ -1,0 +1,9 @@
+Rasmussen-Oduya, Kirsten. 2024. Telling People Why: Removal Explanations and Perceived Fairness in Online Communities. Journal of Online Trust and Safety 3(1): 77-98.
+
+Abstract. When a post is removed, members often receive no reason, or only a generic notice. We ran a field experiment in 36 volunteer-moderated communities on a discussion platform. For eight weeks, members whose posts were removed were randomly assigned to receive either the platform's generic notice or a short explanation naming the rule broken and how to appeal.
+
+Findings. Members who received an explanation rated the removal as fairer (on a seven-point scale, a difference of 0.9 points) and were less likely to have a later post removed within the following month. The effect was similar whether the removal had been made by a human moderator or by the platform's automated filter, but follow-up interviews with 14 moderators showed that moderators found explaining automated removals harder: they did not always know why the filter had acted, and several said they were reluctant to tell members that a machine had made the decision.
+
+We argue that explanation is an inexpensive way to improve perceived fairness, and that platforms should give moderators the information they need to explain automated decisions.
+
+Limitations. The experiment covered a single platform. Explanation text was written by the research team, not by the moderators themselves.

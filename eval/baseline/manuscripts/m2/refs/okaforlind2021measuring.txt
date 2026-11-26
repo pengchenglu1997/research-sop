@@ -1,0 +1,9 @@
+Okafor-Lind, Sunniva, Duarte Pereira, and Alys Wren. 2021. "Measuring Trust in News Intermediaries: Development and Validation of a Short Scale." Survey Methods in Communication 14(3): 201-226.
+
+Abstract
+Research on trust in news has focused on outlets and journalists, while much news now reaches people through intermediaries: aggregators, social feeds, newsletters and automated tools. We develop a short scale for trust in a specific news intermediary or news product, suitable for embedding in experiments.
+
+Method and findings
+An initial pool of 18 items was administered to two online samples (N = 803 and N = 951). Exploratory factor analysis in the first sample and confirmatory analysis in the second supported a single factor. We retain four items, each answered on a seven-point agreement scale: (1) "The information in this [product] is accurate"; (2) "This [product] presents the news fairly"; (3) "I could rely on this [product] to tell me what I need to know"; (4) "I would trust this [product] to report the most important facts." The bracketed term is replaced with the product being studied (for example, "summary" or "news feed").
+
+The four-item scale showed high internal consistency (Cronbach's alpha = .91 in the second sample) and correlated as expected with general trust in news media (r = .47) and with self-reported use of the product. Test-retest correlation over two weeks was .78 in a subsample of 214. We recommend averaging the four items to form a score from 1 to 7 and caution against using single items in place of the scale.

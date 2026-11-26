@@ -1,0 +1,9 @@
+Daskalov, Petar. 2020. "Crowd-Work Panels as Survey Samples: Data Quality and Representativeness." Methods for Online Social Research 5(2): 88-112.
+
+Abstract
+Crowd-work platforms are now a routine source of survey respondents in social science. This article reviews 46 studies that compared crowd-work samples with probability samples and reports a new comparison of three crowd-work panels with a national probability benchmark on 22 demographic and attitudinal measures.
+
+Findings
+Crowd-work samples are younger, more educated, more likely to be employed part-time, and markedly heavier users of the internet and of new digital tools than probability samples. On attitudinal measures related to technology, crowd-work respondents are consistently more favourable and more experienced; differences on technology adoption items averaged 14 percentage points. Political attitudes differ less, though crowd-work panels under-represent older conservatives.
+
+Within-sample experimental effects estimated on crowd-work panels often replicate in probability samples in direction, though not always in size. Descriptive estimates, by contrast, should not be generalized from crowd-work panels to the general population, particularly for topics related to technology use and attitudes towards technology. The author recommends that studies using such panels restrict descriptive claims to the sample, weight where benchmarks permit, and present experimental findings as evidence about the effect in the panel population.

@@ -1,0 +1,21 @@
+Interview transcript excerpt. Participant P05. Moderator of a tabletop games board on Burrowly (community C2). Interview length 44 minutes. Excerpt from minutes 14 to 19.
+
+I: How did you set the filter up when you first turned it on?
+
+P05: Badly, I'd say. We just switched it on and left everything where Burrowly had it. There's a sensitivity slider, one to ten, and it ships at seven. We started at the default and it was pulling people's dice photos as spam. I dragged the slider down a notch every week until the complaints stopped. That took about five weeks. We ended up on four.
+
+I: Why dice photos, do you think?
+
+P05: Honestly no idea. My guess is it sees a photo with lots of small bright objects and a short caption like "new set, thoughts?" and decides that's an ad. Which, to be fair, some of them are ads. There are people who make dice and they do post them. But most are just people showing off their collection.
+
+I: Did you change anything other than the slider?
+
+P05: We added an allow list for a couple of the regulars who post a lot of photos, and we wrote a pinned post explaining that if your post vanished it was probably the filter and to message us. Before the pinned post we were getting angry messages, people thought we were deleting them personally.
+
+I: How often do you look at the slider now?
+
+P05: Every few weeks. If there's a big release, like a new edition of a popular game, the board gets busy and the spam goes up, so I'll nudge it up for a week and then back down. It feels a bit like adjusting the heating. Nobody taught me that, I just figured it out by trial and error. I'd like Burrowly to tell us what the numbers actually mean, because "four" doesn't mean anything to me.
+
+I: Does the rest of your team touch the setting?
+
+P05: No, I asked them not to. One person changing it is enough chaos.

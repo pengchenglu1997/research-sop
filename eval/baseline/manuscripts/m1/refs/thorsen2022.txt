@@ -1,0 +1,7 @@
+Thorsen, S. (2022). Who posts about the city? Comparing short-post platform users with census profiles in four cities. Population and Platforms, 4(2), 119-140.
+
+Abstract. Researchers and city governments increasingly treat platform posts as a window onto local opinion. This study asks how the people who post about local affairs on short-post platforms compare with the residents of their cities. I combined a survey of 3,870 platform users who had posted about one of four mid-sized cities with census profiles of those cities, weighting the survey to the observed posting population.
+
+Findings. Users who posted about local affairs were younger than the resident population (median age 34 against 41), more often renters (58% against 39% of households), and more highly educated (61% held a degree against 36% of adults). They were also more likely to live in central neighbourhoods. A substantial share of accounts posting about each city, between 22% and 35%, belonged to people who did not live in it. Older homeowners in outer neighbourhoods were the most under-represented group.
+
+Implications. The population of posters is not the population of residents, and the gap runs in a predictable direction. Estimates of opinion drawn from platform posts describe the posting population, not the city, and should not be presented as estimates of resident opinion without a model of who posts. Profile locations help separate residents from non-residents but are missing for many accounts.

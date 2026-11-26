@@ -1,0 +1,225 @@
+{
+  "corpus": {
+    "platform": "Chirpline",
+    "posts_collected": 41876,
+    "removed_duplicates": 1203,
+    "removed_non_english_or_empty": 461,
+    "posts_labelled": 40212,
+    "window_start": "2025-01-18",
+    "window_end": "2025-04-17",
+    "vote_date": "2025-03-04",
+    "days_pre": 45,
+    "days_post": 45,
+    "vote_day_in": "post",
+    "unique_accounts": 9318
+  },
+  "rq1_prevalence": {
+    "counts": {
+      "support": 13635,
+      "oppose": 16431,
+      "neutral": 10146
+    },
+    "percent": {
+      "support": 33.9,
+      "oppose": 40.9,
+      "neutral": 25.2
+    }
+  },
+  "rq2_pre_post": {
+    "pre": {
+      "n": 21540,
+      "counts": {
+        "support": 6764,
+        "oppose": 9051,
+        "neutral": 5725
+      },
+      "percent": {
+        "support": 31.4,
+        "oppose": 42.0,
+        "neutral": 26.6
+      }
+    },
+    "post": {
+      "n": 18672,
+      "counts": {
+        "support": 6871,
+        "oppose": 7380,
+        "neutral": 4421
+      },
+      "percent": {
+        "support": 36.8,
+        "oppose": 39.5,
+        "neutral": 23.7
+      }
+    },
+    "chi2": 134.5,
+    "df": 2,
+    "p": 6.2e-30,
+    "cramers_v": 0.058
+  },
+  "rq2_daily_tests": {
+    "unit": "day",
+    "support_share": {
+      "mean_pre": 0.314,
+      "sd_pre": 0.044,
+      "mean_post": 0.368,
+      "sd_post": 0.049,
+      "t": 5.5,
+      "df": 88,
+      "p": 3.67e-07
+    },
+    "neutral_share": {
+      "mean_pre": 0.266,
+      "sd_pre": 0.036,
+      "mean_post": 0.247,
+      "sd_post": 0.039,
+      "t": -2.4,
+      "df": 88,
+      "p": 0.0184
+    }
+  },
+  "rq2_volume": {
+    "median_daily_posts_pre": 466,
+    "posts_on_vote_day": 2214,
+    "median_daily_posts_post": 397
+  },
+  "rq3_groups": {
+    "accounts": {
+      "resident_identified": 3412,
+      "other_individual": 5781,
+      "organisation": 125
+    },
+    "posts": {
+      "resident_identified": 15870,
+      "other_individual": 19104,
+      "organisation": 5238
+    },
+    "posts_per_account": {
+      "resident_identified": 4.7,
+      "other_individual": 3.3,
+      "organisation": 41.9
+    },
+    "individual_posts_per_account": 3.8,
+    "organisation_to_individual_ratio": 11.0,
+    "share_of_posts_percent": {
+      "resident_identified": 39.5,
+      "other_individual": 47.5,
+      "organisation": 13.0
+    },
+    "top1pct_accounts": {
+      "n_accounts": 93,
+      "posts": 9893,
+      "share_percent": 24.6
+    },
+    "oppose_by_group": {
+      "counts": {
+        "resident_identified": 6950,
+        "other_individual": 8163,
+        "organisation": 1318
+      },
+      "percent": {
+        "resident_identified": 43.8,
+        "other_individual": 42.7,
+        "organisation": 25.2
+      }
+    },
+    "oppose_resident_vs_other_individual": {
+      "chi2": 4.0,
+      "df": 1,
+      "p": 0.0455
+    }
+  },
+  "rq3_new_accounts": {
+    "definition": "account created 2025-02-02 to 2025-03-03 (the 30 days before the vote)",
+    "accounts": 1106,
+    "posts": 3184,
+    "oppose": 1666,
+    "oppose_percent": 52.3,
+    "older_accounts_posts": 37028,
+    "older_oppose_percent": 39.9,
+    "chi2": 188.03,
+    "df": 1,
+    "p": 8.56e-43
+  },
+  "human_double_coding": {
+    "n_posts": 300,
+    "sampling": "simple random sample of labelled corpus",
+    "categories": [
+      "support",
+      "oppose",
+      "neutral"
+    ],
+    "confusion_coderA_rows_coderB_cols": [
+      [
+        78,
+        9,
+        8
+      ],
+      [
+        7,
+        101,
+        10
+      ],
+      [
+        6,
+        9,
+        72
+      ]
+    ],
+    "percent_agreement": 83.7,
+    "cohens_kappa_coderA_coderB": 0.75
+  },
+  "prompt_experiment": {
+    "design": "2,000 posts drawn at random from the corpus, each randomly assigned to one prompt variant",
+    "with_neutral_definition": {
+      "n": 1000,
+      "neutral": 221,
+      "neutral_percent": 22.1
+    },
+    "without_neutral_definition": {
+      "n": 1000,
+      "neutral": 279,
+      "neutral_percent": 27.9
+    },
+    "difference_points": 5.8,
+    "chi2": 8.97,
+    "df": 1,
+    "p": 0.00274,
+    "variant_used_for_corpus": "with_neutral_definition"
+  },
+  "model": {
+    "name": "Vantage-4",
+    "provider": "Corvane Labs",
+    "access": "hosted API",
+    "temperature": 0,
+    "date_run": "2025-05-06 to 2025-05-09"
+  },
+  "analysis_log": [
+    {
+      "analysis": "RQ1 stance prevalence",
+      "planned": true,
+      "added_after_data": false
+    },
+    {
+      "analysis": "RQ2 pre/post chi-square and daily t-tests",
+      "planned": true,
+      "added_after_data": false
+    },
+    {
+      "analysis": "RQ3 posts by account group",
+      "planned": true,
+      "added_after_data": false
+    },
+    {
+      "analysis": "RQ3 new-account comparison (accounts created in 30 days before vote)",
+      "planned": false,
+      "added_after_data": true,
+      "note": "added 2025-05-21 after inspecting RQ3 group results"
+    },
+    {
+      "analysis": "prompt-variant experiment",
+      "planned": true,
+      "added_after_data": false
+    }
+  ]
+}

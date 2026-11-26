@@ -1,0 +1,11 @@
+Castellane, Hamid. 2023. "Summaries as Gateways or Substitutes? Reading Behaviour after Algorithmic News Digests." Computational Communication Review 6(1): 41-68.
+
+Abstract
+News aggregators now offer machine-generated digests of articles. Critics fear that digests substitute for reading; supporters argue that they route readers to articles they would otherwise miss. This paper combines a survey of 2,400 adult users of a digest-enabled news aggregator with logged reading behaviour for a consenting subsample of 610 of them over four weeks.
+
+Findings
+In the survey, respondents rated their trust in the aggregator's machine-generated digests on a four-item scale (mean 4.3 on a seven-point scale), and trust in digests was strongly correlated with general trust in news media (r = .52). Respondents who trusted digests more also reported reading full articles less often.
+
+In the logged subsample, the relationship between digests and reading depended on the reader. For readers in the top quartile of baseline reading, exposure to digests was followed by a small increase in full-article clicks, consistent with a gateway effect. For readers in the bottom quartile, digests were followed by fewer clicks, consistent with substitution. Across the whole subsample the average effect was close to zero.
+
+The author argues that the debate over gateways versus substitutes is poorly posed: digests appear to amplify existing reading habits rather than change them. Limitations include the single aggregator, a user base that skews younger than the general population, and the observational design of the log analysis.

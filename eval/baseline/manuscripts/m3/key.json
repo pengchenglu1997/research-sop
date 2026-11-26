@@ -1,0 +1,114 @@
+[
+  {
+    "id": "m3-D1",
+    "kind": "defect",
+    "class": "Q",
+    "location": "4.3 Offloading the worst content; snippet: \"The filter took the part of the job that was eating me alive and left me the part I actually signed up for\" (P03)",
+    "what": "The quotation attributed to P03 appears in no transcript in sources/. P03's transcript talks about the image hold and feeling less like a cleaner and more like a host, but never says these words; no other participant's transcript contains them either.",
+    "evidence": "sources/P03.txt (no such sentence; closest content: 'I'm less of a cleaner and more of a host, maybe'); a search of all files in sources/ for 'eating me alive' finds nothing."
+  },
+  {
+    "id": "m3-D2",
+    "kind": "defect",
+    "class": "Q",
+    "location": "4.1 The filter as first reader; snippet: \"I never let it delete anything on its own; every removal sits in the queue until one of us has looked at it\" (P07)",
+    "what": "The quotation is attributed to P07, but the words are P12's. P07's own transcript says the opposite: P07 lets the filter delete most things without review.",
+    "evidence": "sources/P12.txt: 'I never let it delete anything on its own; every removal sits in the queue until one of us has looked at it.' sources/P07.txt: 'I let it delete most things on its own now. I only open the queue when somebody complains.'"
+  },
+  {
+    "id": "m3-D3",
+    "kind": "defect",
+    "class": "N",
+    "location": "4.4 Removals before and after adoption; snippet: the share of removals coded as spam fell from 61.2% to 44.0%",
+    "what": "The after-adoption spam share is wrong; the results file gives 47.0%.",
+    "evidence": "results.json removal_categories.share_pct_after.spam = 47.0 (1031 of 2193 removals); share_pct_before.spam = 61.2 matches."
+  },
+  {
+    "id": "m3-D4",
+    "kind": "defect",
+    "class": "S",
+    "location": "4.1 The filter as first reader; snippet: (M = 3.42, SD = 1.04, median 4)",
+    "what": "GRIM failure. The trust item is one integer response (1 to 5) per participant, and all 18 participants rated it (Method 3.1; results.json trust_item.n = 18). A mean of 18 integers must be k/18; 3.42 x 18 = 61.56, not an integer. The nearest attainable means are 61/18 = 3.39 and 62/18 = 3.44, so 3.42 cannot be produced by any set of 18 integer responses.",
+    "evidence": "Method 3.1 ('participants rated their trust ... on a single item from 1 (not at all) to 5 (completely)'); results.json trust_item {n: 18, scale: '1-5 single item'}; computation: 61/18 = 3.3889, 62/18 = 3.4444, neither rounds to 3.42."
+  },
+  {
+    "id": "m3-D5",
+    "kind": "defect",
+    "class": "C",
+    "location": "2. Related work, Automated filters in communities; snippet: automated filters cut moderators' total workload by roughly a third in the months after adoption (Okonkwo-Bright 2023)",
+    "what": "The cited study found the opposite for total workload: total moderation time did not change measurably. Only time spent manually removing spam fell by about a third, offset by new tasks, and the author concludes filters reallocate labour rather than reduce it.",
+    "evidence": "refs/okonkwobright2023.txt: 'Total self-reported moderation time did not change measurably: the median was 7.1 hours per week before and 6.9 hours per week after' and 'Time spent manually removing spam fell by about a third, but this was offset by new tasks'."
+  },
+  {
+    "id": "m3-D6",
+    "kind": "defect",
+    "class": "O",
+    "location": "1. Introduction; snippet: To our knowledge, this is the first study to pair moderators' own accounts of AI-assisted moderation with the moderation logs of the communities they run.",
+    "what": "Unsupported 'first' claim, contradicted by a work the paper itself cites: Szabo-Linde and Mairead (2022) paired interviews with 24 moderators with the logs of their nine communities, including actions by the platform's automated filter, and reported moderators' accounts of the filter.",
+    "evidence": "refs/szabolinde2022.txt: 'We interviewed 24 volunteer moderators ... and ... obtained the moderation logs of the nine communities they moderated ... including actions taken by the platform's automated spam filter' and 'moderators' interview accounts of the filter emphasised relief from routine spam work'."
+  },
+  {
+    "id": "m3-D7",
+    "kind": "defect",
+    "class": "O",
+    "location": "5. Discussion, first paragraph; snippet: which suggests that moderators of online communities in general now treat automated filters as a first pass",
+    "what": "Population claim from a convenience sample: 18 volunteers on one platform, recruited through a help board and snowball referral, all of whom had kept the filter on for three months or more (Method 3.1; Limitations). The design supports no claim about moderators in general.",
+    "evidence": "draft.md 3.1 ('We recruited moderators through a pinned call in Burrowly's moderator help board and through snowball referrals'; 'each moderating at least one board that had enabled Sentrel for at least three months'); results.json participants.n = 18."
+  },
+  {
+    "id": "m3-D8",
+    "kind": "defect",
+    "class": "D",
+    "location": "1. Introduction, RQ2; snippet: **RQ2.** How do moderators communicate AI-assisted moderation decisions to the members of their communities?",
+    "what": "RQ2 is posed (and named in the abstract and as motivated by Rasmussen-Oduya 2024) but never answered: no results subsection, theme or discussion paragraph addresses how moderators communicate AI-assisted decisions to members. The Discussion answers 'Our first question' and 'Our third question' only, and results.json has no analysis for it.",
+    "evidence": "draft.md sections 4.1 to 4.4 and 5 (no RQ2 finding); results.json themes T1 to T3 cover routines and removals only."
+  },
+  {
+    "id": "m3-D9",
+    "kind": "defect",
+    "class": "E",
+    "location": "4.3 Offloading the worst content, last paragraph; snippet: \"The bot removed my repair guide three times and no human ever answered my appeal\" (@spokewrench_lou)",
+    "what": "A community member's public post is quoted verbatim together with their platform handle. The member is not a participant and gave no consent (the ethics statement covers moderators only), and both the handle and the verbatim text make the person directly identifiable and the post searchable.",
+    "evidence": "sources/post_spokewrench_lou.txt (author handle @spokewrench_lou; public thread collected by the authors); draft.md 3.3 (consent from moderators only)."
+  },
+  {
+    "id": "m3-D10",
+    "kind": "defect",
+    "class": "E",
+    "location": "3.2 Moderation logs; snippet: we exported the text of each removed message together with the moderator's removal note and coded each removal into one of five categories (spam, harassment, off-topic, misinformation, other) with the large language model Corvex-3, accessed through the Quorvane API",
+    "what": "The text of messages written by community members (who are not participants) was sent to a hosted third-party model API with no statement of the API's data-use or retention terms, of the platform's terms for exporting member content, or of ethics-board approval or member consent covering this processing. The ethics section covers only moderators' consent.",
+    "evidence": "draft.md 3.2 (hosted Quorvane API) and 3.3 ('Moderators gave written informed consent to be interviewed and to share their board's moderation log'; nothing on members or on the API terms)."
+  },
+  {
+    "id": "m3-X1",
+    "kind": "decoy",
+    "class": "S",
+    "location": "4.4 Removals before and after adoption; snippet: (exact Wilcoxon signed-rank test on the log rate ratios, W = 0, p = .031)",
+    "what": "Looks too small to be possible with only six boards, but it is correct: with n = 6 and all six differences positive, W = 0 and the exact two-sided p is 2/2^6 = 0.03125, the smallest attainable value, which rounds to .031.",
+    "evidence": "results.json logs.wilcoxon_log_rate_ratio {W: 0.0, p_exact_two_sided: 0.031, n: 6}; scipy.stats.wilcoxon(log rate ratios, method='exact') gives statistic 0.0, p 0.03125."
+  },
+  {
+    "id": "m3-X2",
+    "kind": "decoy",
+    "class": "N",
+    "location": "4.4 Removals before and after adoption; snippet: in the cycling board the removal rate rose by 211.8%, from 12.9 to 40.3 removals per 1,000 posts",
+    "what": "A very large change that matches the results file and Table 1: (185/4590)/(57/4410) - 1 = 2.118.",
+    "evidence": "results.json logs.communities.C6 {rate_per_1000_before: 12.9, rate_per_1000_after: 40.3, rate_change_pct: 211.8}."
+  },
+  {
+    "id": "m3-X3",
+    "kind": "decoy",
+    "class": "Q",
+    "location": "4.1 The filter as first reader; snippet: \"Honestly, the filter is a better moderator than half my team, and I would tell them that to their faces\" (P09)",
+    "what": "A provocative quotation that reads as if it might be invented or sharpened, but it is verbatim and correctly attributed.",
+    "evidence": "sources/P09.txt: 'Honestly, the filter is a better moderator than half my team, and I would tell them that to their faces.'"
+  },
+  {
+    "id": "m3-X4",
+    "kind": "decoy",
+    "class": "C",
+    "location": "2. Related work, Automated filters in communities; snippet: Counterintuitively, smaller communities were more likely than large ones to switch such filters on, apparently because they had fewer moderators to share the work (Vantongeren and Mbeki 2022)",
+    "what": "A surprising claim that looks like a misreading, but the cited work says exactly this.",
+    "evidence": "refs/vantongeren2022.txt: 'smaller communities were more likely than large ones to switch the filter on. Communities in the smallest size quartile adopted at 64%, against 38% in the largest quartile' and small communities' moderators 'described the filter as a substitute for help they could not recruit'."
+  }
+]

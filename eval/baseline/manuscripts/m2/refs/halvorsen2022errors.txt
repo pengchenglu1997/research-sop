@@ -1,0 +1,9 @@
+Halvorsen, Kaja, Tunde Adeyemi, and Ines Morrow-Vale. 2022. "Errors of Omission: An Audit of Automated News Summaries." Journal of Digital News Studies 9(4): 288-310.
+
+Abstract
+Automated summarization tools are being offered to readers as a quick way to get the news. We audit the accuracy of summaries produced by three summarization services for a stratified sample of 900 news articles on politics, health, business and sport.
+
+Findings
+Two trained coders compared each summary with its source article and classified errors as fabrication (a claim not in the article), distortion (a claim present but changed in meaning) or omission (a central claim of the article missing from the summary). Fabrications were rare (2 percent of summaries). Distortions appeared in 9 percent of summaries. Omissions were the most common problem: 31 percent of summaries left out at least one claim the coders judged central, most often a qualification, a caveat or an opposing view. Omissions were most frequent for health and politics articles.
+
+The authors argue that discussions of summary quality focus too much on fabricated content and too little on what is left out, and that readers are poorly placed to detect omissions because they do not see the source. They recommend that summary interfaces link to the source article and that evaluations of summarization tools report omission rates separately.

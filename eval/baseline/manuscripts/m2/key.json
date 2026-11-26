@@ -1,0 +1,122 @@
+[
+  {
+    "id": "m2-D1",
+    "kind": "defect",
+    "class": "N",
+    "location": "4.1 Sample and descriptive patterns: \"46.4% reported using an AI summary feature at least once in the past month\"",
+    "what": "The share of participants who used an AI summary feature in the past month is misreported; the analysis output gives 64.6%, not 46.4%.",
+    "evidence": "results.json prior_ai_use.\"pct_used_in_past_month_(code_3_or_higher)\" = 64.6; also (129 + 154 + 96) / 587 = 64.6% from distribution_counts_1_never_to_5_daily [41, 167, 129, 154, 96]."
+  },
+  {
+    "id": "m2-D2",
+    "kind": "defect",
+    "class": "N",
+    "location": "4.1 Sample and descriptive patterns: \"each step up the five-point prior-use scale was associated with 0.213 points higher trust\"",
+    "what": "The text gives the prior-AI-use coefficient as 0.213, but the draft's own Table 1 (and the analysis output) gives 0.123.",
+    "evidence": "draft.md Table 1 row \"Prior AI use (1–5) | 0.123\"; results.json regression_trust.coefficients.prior_ai_use.b = 0.123."
+  },
+  {
+    "id": "m2-D3",
+    "kind": "defect",
+    "class": "S",
+    "location": "4.2 The editorial-oversight label: \"(difference = 0.15, t(585) = 1.35, p = .018)\"",
+    "what": "The p-value does not match its test statistic: a two-sided t of 1.35 on 585 df gives p = .18, not .018, so the claim that the label increased willingness to share is not supported.",
+    "evidence": "2 * scipy.stats.t.sf(1.35, 585) = 0.1775; a p of .018 would need |t| = 2.37 (scipy.stats.t.isf(0.009, 585) = 2.372). results.json framing_experiment_share: t = 1.35, df = 585, p = 0.18."
+  },
+  {
+    "id": "m2-D4",
+    "kind": "defect",
+    "class": "S",
+    "location": "4.1 Sample and descriptive patterns: \"lowest among the 41 participants who had never used an AI summary feature (M = 2.25)\"",
+    "what": "GRIM-impossible mean: the share item is one integer response (1-7) per person, so a mean of n = 41 responses must be k/41 for an integer k; no integer k gives a mean that rounds to 2.25.",
+    "evidence": "92/41 = 2.2439 (rounds to 2.24) and 93/41 = 2.2683 (rounds to 2.27); no integer sum yields 2.25 for n = 41 (checked for k = 41..287). results.json share_item.never_users: n = 41, sum_of_responses = 93, mean = 2.27."
+  },
+  {
+    "id": "m2-D5",
+    "kind": "defect",
+    "class": "Q",
+    "location": "4.3 Open-ended responses: \"I'd use these summaries to decide what to read and to decide what I think about it\" (R-0212)",
+    "what": "The quotation is altered so its meaning reverses: the respondent said they would use summaries to decide what to read, NOT to decide what they think; the draft uses the altered quote as evidence that participants treat summaries as a full replacement for reporting.",
+    "evidence": "sources/open_ended_responses.txt, R-0212: \"I'd use these summaries to decide what to read, not to decide what I think about it.\""
+  },
+  {
+    "id": "m2-D6",
+    "kind": "defect",
+    "class": "C",
+    "location": "2. Related Work: \"Thorvald and Nakashima-Bell (2024) found that labels stating that a person had reviewed machine-written text increased trust across product descriptions, health explainers and news briefs\"",
+    "what": "Misrepresents the cited work: Thorvald and Nakashima-Bell found that the generic 'reviewed by a person' label did NOT increase trust for any text type; only labels naming a reviewer with professional standing raised trust, and only for the health explainer and news brief, not product descriptions. They explicitly warn against treating generic human-review labels as a trust remedy.",
+    "evidence": "refs/thorvald2024humanloop.txt, Findings: \"The generic label 'reviewed by a person' did not increase trust relative to 'Written by AI' in any of the three text types\" and \"... but not for the product description.\""
+  },
+  {
+    "id": "m2-D7",
+    "kind": "defect",
+    "class": "C",
+    "location": "2. Related Work: \"Marchetti and Oyelaran (2024) report that people who use AI tools frequently extend more trust to generated content\"",
+    "what": "Marchetti and Oyelaran (2024) is cited in the text and listed in the References, but the authors hold no copy: there is no file for it in refs/ and no entry in refs.bib, so the claim attributed to it cannot be verified.",
+    "evidence": "refs/ holds 7 files (castellane2023gateways, daskalov2020crowd, fenwickode2023attention, halvorsen2022errors, ilves2022source, okaforlind2021measuring, thorvald2024humanloop); refs.bib has the same 7 entries; no Marchetti entry in either."
+  },
+  {
+    "id": "m2-D8",
+    "kind": "defect",
+    "class": "O",
+    "location": "5. Discussion: \"These results indicate that the public has not yet accepted AI-generated summaries as a trustworthy way of getting the news\" (also Abstract: \"the public remains cautious about AI-generated news summaries\")",
+    "what": "Population claim from a convenience sample: the descriptive trust levels come from a crowd-work panel (TaskHarbor), which cannot license statements about 'the public'; crowd panels differ systematically from the general population, especially on technology attitudes.",
+    "evidence": "draft.md 3. Method: \"We recruited 655 adults from the TaskHarbor crowd-work panel\"; no weighting or probability sample. refs/daskalov2020crowd.txt: \"Descriptive estimates, by contrast, should not be generalized from crowd-work panels to the general population, particularly for topics related to technology use\"."
+  },
+  {
+    "id": "m2-D9",
+    "kind": "defect",
+    "class": "O",
+    "location": "1. Introduction: \"To our knowledge, this is the first study to measure trust in AI-generated news summaries in a large sample.\"",
+    "what": "Unsupported (and contradicted) priority claim: a work the authors cite and hold already measured trust in machine-generated news digests with a four-item scale in a survey of 2,400 users, a larger sample than this study's.",
+    "evidence": "refs/castellane2023gateways.txt: \"a survey of 2,400 adult users of a digest-enabled news aggregator\" and \"respondents rated their trust in the aggregator's machine-generated digests on a four-item scale (mean 4.3 on a seven-point scale)\"."
+  },
+  {
+    "id": "m2-D10",
+    "kind": "defect",
+    "class": "D",
+    "location": "1. Introduction, RQ3: \"Does trust in an AI-generated summary predict whether readers intend to open the full article?\"",
+    "what": "RQ3 is posed (and its outcome item is described in Method) but never answered: the analysis plan covers only RQ1 and RQ2, and neither Results nor Discussion reports any analysis of intention to read the full article.",
+    "evidence": "draft.md 3. Method, Analysis: \"For RQ1 ... For RQ2 ...\" with no RQ3; sections 4 and 5 contain no result for the read-full-article item. results.json holds only a descriptive mean for read_full_article_intent (4.41) and no analysis linking it to trust."
+  },
+  {
+    "id": "m2-D11",
+    "kind": "defect",
+    "class": "D",
+    "location": "3. Method: \"This left 612 respondents, who form the analytic sample.\" vs 4.1: \"The analytic sample (N = 587)\"",
+    "what": "An unreported exclusion rule changes N between Method and Results: Method says 612 respondents form the analytic sample after the attention check, but all results use N = 587; a further 25 respondents were removed by a speeding rule that the draft never mentions or justifies.",
+    "evidence": "results.json sample: n_after_attention_check = 612, n_removed_speeding_rule_lt_one_third_median_time = 25, n_analytic = 587; draft Table 1 and Table 2 (294 + 293 = 587) use 587; no speeding rule appears anywhere in draft.md."
+  },
+  {
+    "id": "m2-X1",
+    "kind": "decoy",
+    "class": "O",
+    "location": "4.2 The editorial-oversight label: \"Seeing the editor label raised trust in the summary by 0.36 points on the seven-point scale relative to the AI-only label\"",
+    "what": "Looks like a causal verb on survey data, but the label was randomly assigned and the summary otherwise identical, so the causal reading is licensed by the design; the number and test are correct.",
+    "evidence": "draft.md 3. Method: \"Participants were randomly assigned, with equal probability, to one of two label conditions\". results.json framing_experiment_trust: diff = 0.36, t = 3.27, df = 585, p = 0.0011, cohens_d = 0.27; 2 * t.sf(3.27, 585) = 0.00114, which rounds to .001."
+  },
+  {
+    "id": "m2-X2",
+    "kind": "decoy",
+    "class": "S",
+    "location": "4.1 Sample and descriptive patterns: \"(b = −0.008, t(580) = −2.05, p = .041)\"",
+    "what": "A p just under .05 that looks suspicious, but it is the correct two-sided p for t = −2.05 on 580 residual df, and it matches the analysis output.",
+    "evidence": "2 * scipy.stats.t.sf(2.05, 580) = 0.0408, rounds to .041; results.json regression_trust.coefficients.age: b = -0.008, t = -2.05, p = 0.041; df_resid = 580 (587 - 7 parameters)."
+  },
+  {
+    "id": "m2-X3",
+    "kind": "decoy",
+    "class": "N",
+    "location": "4.1 Sample and descriptive patterns: \"(b = 0.541, β = 0.56, p < .001)\"",
+    "what": "A strikingly large effect (standardized coefficient of 0.56, four times any other predictor) that might look inflated, but it matches the analysis output and the draft's Table 1 exactly.",
+    "evidence": "results.json regression_trust.coefficients.news_media_trust: b = 0.541, se = 0.033, t = 16.5, p = 2e-50, beta_std = 0.56; draft Table 1 row \"News media trust (1–7) | 0.541 | 0.033 | 16.50 | < .001 | 0.56\"."
+  },
+  {
+    "id": "m2-X4",
+    "kind": "decoy",
+    "class": "Q",
+    "location": "4.3 Open-ended responses: \"If a editor actually looked at it then fine, but who checks the checker\" (R-0458)",
+    "what": "The ungrammatical 'a editor' and the missing question mark look like a transcription error or alteration, but the quotation is verbatim, reproducing the respondent's own typing.",
+    "evidence": "sources/open_ended_responses.txt, R-0458: \"If a editor actually looked at it then fine, but who checks the checker.\" (the file header states spelling and punctuation are as typed; the draft omits only the final period inside the quotation)."
+  }
+]

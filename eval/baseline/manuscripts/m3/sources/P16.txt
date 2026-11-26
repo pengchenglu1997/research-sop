@@ -1,0 +1,21 @@
+Interview transcript excerpt. Participant P16. Moderator of a cycling board on Burrowly (community C6). Interview length 52 minutes. Excerpt from minutes 25 to 31.
+
+I: Your board's removals went up a lot after you turned the filter on. Do you know why?
+
+P16: I can guess two reasons. The first is that around the same time we had a wave of stolen-bike resale posts, people listing bikes that were clearly nicked, cheap, no receipts, the photos taken in alleys. The filter was surprisingly good at those. Before, we only caught them when a member recognised their own bike, which happened, believe it or not. The second reason is that the filter is aggressive on anything that looks like an argument, and cyclists argue. Helmets, drivers, road tax, you name it.
+
+I: How do you feel about the arguments being removed?
+
+P16: Mixed. Some of those threads used to end with people posting home addresses of drivers they'd filmed, and the abuse was awful. I used to read every one of those threads to the end. Now the filter pulls them early. It is not perfect, but I would rather apologise for a wrong removal than read another one of those threads.
+
+I: Do members notice?
+
+P16: Oh yes. We got a lot of complaints in the first month. One guy had his repair guide removed several times because it had a list of tools with prices and links, and the filter thought it was an advert. I restored it eventually, but he was understandably annoyed.
+
+I: Did you change the settings after that?
+
+P16: A little. I turned the link sensitivity down, but I left the harassment side where it was. On our board that's the part that protects people.
+
+I: Do you use other AI tools?
+
+P16: No. Just the filter. I don't really trust chatbots with this kind of thing.

@@ -1,0 +1,9 @@
+Vantongeren, Pieter and Mbeki, Lindiwe. 2022. Who Switches the Filter On? Community Size and the Adoption of Automated Moderation. Social Platforms Quarterly 7(3): 201-219.
+
+Abstract. When a platform makes an automated moderation filter available as an opt-in feature, which communities adopt it? We combined platform metadata for 410 communities on a large discussion platform with a survey of one moderator from each community, and modelled adoption within the first six months of availability.
+
+Findings. Contrary to the common expectation that large, busy communities would be the first to automate, smaller communities were more likely than large ones to switch the filter on. Communities in the smallest size quartile adopted at 64%, against 38% in the largest quartile. The survey suggests why: small communities typically had one or two moderators, who described the filter as a substitute for help they could not recruit, while large communities had bigger teams and established manual procedures, and their moderators more often worried about false removals at scale. The association held after adjusting for community age, topic category and posting volume.
+
+We conclude that automation adoption follows moderator capacity rather than content volume, and that platforms should expect their smallest communities to depend most heavily on automated tools.
+
+Limitations. Adoption is observed for one platform and one filter. The survey reached one moderator per community, whose views may not represent their team.

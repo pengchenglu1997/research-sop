@@ -1,0 +1,21 @@
+Interview transcript excerpt. Participant P07. Moderator of a language-learning board on Burrowly (logs not shared). Interview length 55 minutes. Excerpt from minutes 9 to 15.
+
+I: When the filter decides something should come down, what happens next?
+
+P07: On our board it just comes down. I let it delete most things on its own now. I only open the queue when somebody complains. At the start I checked everything, I'd go through every removal at the end of the day, but after about a month I'd seen enough to know it was right nearly all the time. It was costing me an hour a night to confirm what it had already done.
+
+I: What made you comfortable with that?
+
+P07: Our board is pretty calm. It's people practising Portuguese and Korean and asking about grammar. The things the filter removes are almost all spam, essay-writing services, the "pay us to pass your exam" people. There's no real judgement involved in those. If we were a politics board I'd feel differently.
+
+I: Have there been mistakes?
+
+P07: A few. It removed a post where someone was asking about a swear word, what it meant, because it saw the word. The person messaged us, I restored it and apologised. That's maybe once a month. I'd rather deal with one complaint a month than read three hundred spam posts.
+
+I: Do you use any other AI tools for the board?
+
+P07: I use a general chatbot to help draft the rules post when we update it, and sometimes to translate a message when someone writes to us in a language none of us reads. I don't use it for decisions about people, that feels wrong to me.
+
+I: Does the team agree with how you run the filter?
+
+P07: There are two of us. My co-moderator was nervous at first but she's come round. We agreed that if complaints went above a handful a month we'd go back to checking everything. They haven't.

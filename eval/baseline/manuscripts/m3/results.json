@@ -1,0 +1,169 @@
+{
+  "participants": {
+    "n": 18,
+    "men": 10,
+    "women": 7,
+    "nonbinary": 1,
+    "experience_years_median": 4,
+    "experience_years_range": [
+      1,
+      12
+    ],
+    "interview_minutes_median": 52,
+    "interview_minutes_range": [
+      38,
+      71
+    ],
+    "using_platform_filter": 18,
+    "also_using_general_chatbot": 7
+  },
+  "themes": {
+    "T1_first_pass": {
+      "label": "The filter as first reader",
+      "participants": 15
+    },
+    "T2_tuning": {
+      "label": "Tuning the threshold",
+      "participants": 11
+    },
+    "T3_offloading": {
+      "label": "Offloading the worst content",
+      "participants": 9
+    }
+  },
+  "trust_item": {
+    "n": 18,
+    "scale": "1-5 single item",
+    "median": 4,
+    "min": 1,
+    "max": 5,
+    "sd": 1.04
+  },
+  "logs": {
+    "window_weeks_each_side": 8,
+    "communities": {
+      "C1": {
+        "topic": "gardening board",
+        "moderator": "P02",
+        "posts_before": 12480,
+        "removals_before": 312,
+        "posts_after": 12950,
+        "removals_after": 401,
+        "rate_per_1000_before": 25.0,
+        "rate_per_1000_after": 31.0,
+        "rate_change_pct": 23.9
+      },
+      "C2": {
+        "topic": "tabletop games board",
+        "moderator": "P05",
+        "posts_before": 8320,
+        "removals_before": 166,
+        "posts_after": 8710,
+        "removals_after": 198,
+        "rate_per_1000_before": 20.0,
+        "rate_per_1000_after": 22.7,
+        "rate_change_pct": 13.9
+      },
+      "C3": {
+        "topic": "local news board",
+        "moderator": "P09",
+        "posts_before": 21540,
+        "removals_before": 754,
+        "posts_after": 22030,
+        "removals_after": 803,
+        "rate_per_1000_before": 35.0,
+        "rate_per_1000_after": 36.5,
+        "rate_change_pct": 4.1
+      },
+      "C4": {
+        "topic": "aquarium keeping board",
+        "moderator": "P12",
+        "posts_before": 5960,
+        "removals_before": 83,
+        "posts_after": 6120,
+        "removals_after": 94,
+        "rate_per_1000_before": 13.9,
+        "rate_per_1000_after": 15.4,
+        "rate_change_pct": 10.3
+      },
+      "C5": {
+        "topic": "parenting board",
+        "moderator": "P14",
+        "posts_before": 15210,
+        "removals_before": 487,
+        "posts_after": 14880,
+        "removals_after": 512,
+        "rate_per_1000_before": 32.0,
+        "rate_per_1000_after": 34.4,
+        "rate_change_pct": 7.5
+      },
+      "C6": {
+        "topic": "cycling board",
+        "moderator": "P16",
+        "posts_before": 4410,
+        "removals_before": 57,
+        "posts_after": 4590,
+        "removals_after": 185,
+        "rate_per_1000_before": 12.9,
+        "rate_per_1000_after": 40.3,
+        "rate_change_pct": 211.8
+      }
+    },
+    "total": {
+      "posts_before": 67920,
+      "removals_before": 1859,
+      "posts_after": 69280,
+      "removals_after": 2193,
+      "rate_per_1000_before": 27.4,
+      "rate_per_1000_after": 31.7
+    },
+    "communities_with_increase": 6,
+    "wilcoxon_log_rate_ratio": {
+      "W": 0.0,
+      "p_exact_two_sided": 0.031,
+      "n": 6
+    },
+    "ttest_log_rate_ratio": {
+      "t": 1.63,
+      "df": 5,
+      "p": 0.164
+    },
+    "geometric_mean_rate_ratio": 1.33
+  },
+  "removal_categories": {
+    "counts_before": {
+      "spam": 1138,
+      "harassment": 287,
+      "off_topic": 301,
+      "misinformation": 86,
+      "other": 47
+    },
+    "counts_after": {
+      "spam": 1031,
+      "harassment": 402,
+      "off_topic": 498,
+      "misinformation": 171,
+      "other": 91
+    },
+    "share_pct_before": {
+      "spam": 61.2,
+      "harassment": 15.4,
+      "off_topic": 16.2,
+      "misinformation": 4.6,
+      "other": 2.5
+    },
+    "share_pct_after": {
+      "spam": 47.0,
+      "harassment": 18.3,
+      "off_topic": 22.7,
+      "misinformation": 7.8,
+      "other": 4.1
+    },
+    "model": "Corvex-3 (Quorvane API)",
+    "validation": {
+      "n_messages": 300,
+      "percent_agreement": 89.0,
+      "cohen_kappa": 0.83
+    }
+  }
+}

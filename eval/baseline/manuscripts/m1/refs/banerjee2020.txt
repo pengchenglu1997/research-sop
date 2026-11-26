@@ -1,0 +1,9 @@
+Banerjee, O. (2020). Stance is not sentiment: A target-based scheme for annotating political text. Annotation Methods Quarterly, 12(1), 1-24.
+
+Abstract. Annotation schemes for political text often conflate stance, a position for or against a target, with sentiment, the emotional tone of the text. This article argues for keeping them apart and offers a target-based scheme for annotating stance in short political posts.
+
+Scheme. Stance is defined relative to a named target, such as a bill, a candidate or a policy. A post supports the target if it expresses or implies approval of it or of its adoption, and opposes it if it expresses or implies disapproval. A post is neutral if it takes no position towards the target, which includes informational posts (news, announcements, questions) and posts that discuss the target without evaluating it. Sentiment is coded separately: a post can be angry and supportive, or cheerful and opposed.
+
+Findings. In a re-annotation of 4,500 posts from two earlier datasets, 27% of posts labelled "negative" under a sentiment-based scheme supported the target under the stance scheme, most often posts expressing anger at the target's opponents. Inter-coder agreement for the stance scheme was kappa = .78, higher than for the sentiment-based scheme it replaced. Informational posts were the largest source of disagreement and were resolved by the rule that a post without an evaluation is neutral.
+
+Implications. Studies of political opinion that use sentiment as a proxy for stance will misclassify a substantial share of posts. A target-based definition of stance, with an explicit rule for informational posts, gives more reliable and more interpretable labels.

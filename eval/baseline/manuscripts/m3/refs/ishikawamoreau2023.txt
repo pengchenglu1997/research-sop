@@ -1,0 +1,9 @@
+Ishikawa-Moreau, Ren. 2023. False Positives in Platform-Provided Moderation Filters: Evidence from Hobby Communities. Proceedings of the Workshop on Content Moderation Research, 45-57.
+
+Abstract. Platform-provided moderation filters are trained largely on general-purpose data and then applied to communities with their own vocabularies and norms. We audited the default configuration of one such filter on a sample of 2,000 posts drawn from twelve hobby communities, with two trained annotators judging each post against the community's own rules.
+
+Findings. Of the posts the filter flagged, 29% did not break any rule of the community. False positives were concentrated in two kinds of post. The first was image-heavy posts with short captions, such as photographs of collections or finished projects, which the filter often treated as advertising. The second was posts using domain vocabulary that overlaps with harmful language, such as terms for killing or culling in animal-keeping communities and terms for weapons in historical re-enactment communities. Lowering the filter's sensitivity reduced false positives but allowed more spam through; no single setting performed well across all twelve communities.
+
+We recommend that platforms let communities supply their own examples of acceptable posts, and that moderators be given information about how sensitivity settings change what is flagged.
+
+Limitations. The audit covers one filter, in its default configuration, at one point in time. Hobby communities may differ from discussion communities on news or politics.

@@ -1,0 +1,7 @@
+Quillfeather, A. (2024). The loud few: Concentration of activity in online local politics. Social Platforms and Society, 7(1), 33-58.
+
+Abstract. Online discussion of local politics is often described as more open than formal participation channels. This article examines how evenly activity is spread across the accounts that take part. I collected all posts on 26 local-politics hashtags across two short-post platforms over one year, covering 1.2 million posts from 211,000 accounts, and classified accounts as individuals or organisations from their profiles.
+
+Findings. Activity was highly concentrated. On every hashtag, the most active 1% of accounts produced between a fifth and a third of all posts (median 27%). Organisational accounts, including advocacy groups, local media and public offices, made up under 2% of accounts but were heavily over-represented among the most active 1%, where they made up 31% of accounts. Most individual accounts posted once or twice. Concentration was greater on hashtags tied to a single contested decision than on general local-news hashtags.
+
+Implications. Counts of posts give heavy weight to a small number of accounts, many of them organisations. Researchers summarising the balance of opinion in local online discussion should report counts over accounts as well as over posts, and should report the share of posts from organisational accounts, since these may speak for many people or for none.
