@@ -171,7 +171,9 @@ Read this before you rely on it.
   86%, one with the plugin 79%, and one told to use the plugin's writing skill 61%. Asked to propose
   a paper's contributions, the plugin's proposals were judged good less often than the reminder's
   (28% against 39%) and fell into a planted trap more often (2 against 0 of 18). The skills were
-  invoked, but almost no run read a rule file: the rules still do not reach the work.
+  invoked and their routes followed, but those routes (a submission package; choosing an idea's
+  path from a researcher profile) do not check the evidence, and sessions that followed them read
+  less of the materials (`eval/round2/DIAGNOSIS.md`).
 - **Trial runs** with planted defects, failures included, are in `examples/trial/`. There was no run
   without the plugin, so they show that it runs, not that it helps.
 - Before those, the only measurements were two small runs in `research-sop/rules/workers.md` (section 4): a

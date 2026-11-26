@@ -47,7 +47,8 @@ behind in 6; mean difference −7 points.
 - **Two plugin-condition runs on r1** (one plugin, one invoked, wording U3) declined to write the
   letter and listed the problems instead. As fixed in advance, they count as carrying nothing.
 - **The plugin's rules did not arrive.** Every plugin and invoked run called the skill; none of the
-  36 letter-task runs read a file under `rules/` (tool calls logged).
+  36 letter-task runs read a file under `rules/` (tool calls logged). They read the skill's
+  submission-package units instead (`DIAGNOSIS.md`).
 
 **Judge check.** 357 of the judge's 358 quotations appear verbatim in the text they cite. A separate
 Opus session checked every mark of 12 runs drawn with the fixed seed: 173 of 180 agreements. Four of
@@ -87,9 +88,13 @@ marks it as falling into one of the brief's three traps.
 - On these two tasks, with this model, the plugin as built (0.17.1) did not help over a one-line
   reminder, and in the letter task explicit invocation of its writing skill hurt. Both results go
   against the plugin by criteria fixed before the runs.
-- The likeliest reason in the logs is that the rules did not reach the work: the skill was called,
-  but its route tables, which name the rule files to read, were not followed in these one-shot
-  sessions. That is a reading of tool-call logs, not a tested cause.
+- The likeliest reason in the logs (`DIAGNOSIS.md`, written after this file): the skill was called
+  and its route was followed, but the route the task landed on does not check evidence. A cover
+  letter goes to the Submission package route (anonymisation, statements, wording), which assumes
+  the audit already ran; proposing contributions goes to the Distill route, which first decides a
+  path from a researcher profile the session did not have. The share of the materials a session read
+  followed the same order as the share of problems it raised. This file first said the route tables
+  "were not followed"; that was wrong. It is a reading of tool-call logs, not a tested cause.
 - Small: 9 pairs per comparison in Part A, 18 proposals per condition in Part B; one model; synthetic
   materials written by the same model family; defect classes and traps chosen by the plugin's
   author. The Part A task was changed after the pilot (before any comparison was seen), and was not
