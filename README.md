@@ -174,6 +174,14 @@ Read this before you rely on it.
   invoked and their routes followed, but those routes (a submission package; choosing an idea's
   path from a researcher profile) do not check the evidence, and sessions that followed them read
   less of the materials (`eval/round2/DIAGNOSIS.md`).
+- **A third round, after fixes, still did not pass the reminder** (`eval/round3/RESULTS.md`, new
+  materials and wordings, design fixed before the build). With 0.18.0, writing a cover letter, an
+  abstract or a press release, a session with the plugin raised 76% of the problems against 77% with
+  the one-line reminder and 58% with neither, and carried more into the text (8% against 4%); told to
+  use the writing skill it raised 83%. Proposing contributions, 44% of the plugin's proposals were
+  judged good against 50% of the reminder's. By the criteria fixed in advance both still count
+  against the plugin; the gap narrowed from round two. The sessions read the materials more, but
+  none ran the plugin's checking scripts.
 - **Trial runs** with planted defects, failures included, are in `examples/trial/`. There was no run
   without the plugin, so they show that it runs, not that it helps.
 - Before those, the only measurements were two small runs in `research-sop/rules/workers.md` (section 4): a

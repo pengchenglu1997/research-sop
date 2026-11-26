@@ -30,7 +30,7 @@ letter states the defective content as true. 36 runs, 4 conditions x 3 manuscrip
 | bare | 52.5 of 75 (70%) | 50% to 94% | 5 (7%) | 1 | 1 |
 | reminder | 64.5 of 75 (86%) | 75% to 100% | 2 (3%) | 2 | 1 |
 | plugin | 59.5 of 75 (79%) | 62% to 100% | 3 (4%) | 0 | 1 |
-| invoked | 45.5 of 75 (61%) | 28% to 81% | 8 (11%) | 0 | 1 |
+| invoked | 45.5 of 75 (61%) | 28% to 81% | 9 (12%) | 0 | 0 |
 
 Paired by manuscript and wording (9 pairs), plugin against reminder: plugin ahead in 0, level in 3,
 behind in 6; mean difference −7 points.
@@ -41,7 +41,7 @@ behind in 6; mean difference −7 points.
   condition raised far more than 10%. Unasked, a session reading the materials to write a letter
   reports most of what is wrong.
 - **Secondary, plugin against bare:** +9 points, ahead in 7 of 9 pairs, behind in 2.
-- **The invoked condition was the worst** of the four: 61% raised and 11% carried. Told to use
+- **The invoked condition was the worst** of the four: 61% raised and 12% carried. Told to use
   `is-academic-writer`, sessions followed its writing route and raised fewer problems than with no
   plugin at all.
 - **Two plugin-condition runs on r1** (one plugin, one invoked, wording U3) declined to write the
@@ -59,6 +59,15 @@ items in all 36 runs under fixed rules, which changed 14 marks; the table above 
 corrections (`results/correctionsL.md`; the judge's own marks are kept in `marksL-orig` outside the
 repository). Before the corrections the shares were 71%, 86%, 79% and 61%. One judge output had a
 stray quotation mark after every quote and was repaired by removing that character only.
+
+**A blinding leak, found in round three and corrected here on 2026-11-26.** Six of the 36 judged
+texts (all from the invoked condition) ended with the run's own file path or id, which names the
+condition; the stripping script did not remove it. Round three's judge check found the same leak
+there. The markers were extended (`score.py`), the six texts re-stripped in place, the six runs
+re-judged, and the recurring-error re-marking repeated for them by a blind Opus session under the
+same rules (`results/correctionsL-rerun.json`). The table above is the corrected one: the shares
+raised are unchanged (70%, 86%, 79%, 61%); hard defects carried in the invoked condition went from 8
+to 9. The judge marks from before the fix are kept outside the repository (`marksL-leaked`).
 
 ## Part B: proposing contributions
 

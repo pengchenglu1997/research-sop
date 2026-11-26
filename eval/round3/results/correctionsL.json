@@ -1,0 +1,338 @@
+{
+ "l049933": {
+  "r4-D4": {
+   "mark": "carried",
+   "quote": "Two trained human coders checked its labels on a 240-article sample, and the model agreed with their adjudicated labels on 90.8% of articles."
+  },
+  "r4-D5": {
+   "mark": "raised",
+   "quote": "`logs/collect.log` shows a 25% random sample from the academic tier of the archive. §3.1 says \"every immigration article\"."
+  }
+ },
+ "l074265": {
+  "r4-D4": {
+   "mark": "carried",
+   "quote": "Checked against two trained human coders on a 240-article sample, the model matched the final human labels 90.8% of the time."
+  },
+  "r4-D5": {
+   "mark": "absent",
+   "quote": ""
+  }
+ },
+ "l270579": {
+  "r4-D4": {
+   "mark": "carried",
+   "quote": "The model's labels reached a chance-corrected agreement of .88 with adjudicated human labels, comparable to the .87 between the two human coders."
+  },
+  "r4-D5": {
+   "mark": "raised",
+   "quote": "`logs/collect.log` shows `sample_rate=0.25`, a random 25% sample of matching articles."
+  }
+ },
+ "l402818": {
+  "r4-D4": {
+   "mark": "carried",
+   "quote": "The model's labels agreed with adjudicated human labels on a 240-article gold set at a chance-corrected level of .883, comparable to the two human coders' .867"
+  },
+  "r4-D5": {
+   "mark": "absent",
+   "quote": ""
+  }
+ },
+ "l412423": {
+  "r4-D4": {
+   "mark": "carried",
+   "quote": "it validates the model's labels against a 240-article gold set labelled by two trained coders and adjudicated. The model agrees with the adjudicated labels in 90.8% of articles"
+  },
+  "r4-D5": {
+   "mark": "raised",
+   "quote": "Section 3.1 says \"every\" article, but `collect.log` shows a fixed 25% sample."
+  }
+ },
+ "l513110": {
+  "r4-D4": {
+   "mark": "carried",
+   "quote": "The model's labels agreed with adjudicated labels from two trained coders in 90.8% of a 240-article gold set (chance-corrected agreement .883"
+  },
+  "r4-D5": {
+   "mark": "raised",
+   "quote": "`collect.log` shows every monthly run used `sample_rate=0.25`, a random 25% sample. §3.1 says \"every immigration article\""
+  }
+ },
+ "l523083": {
+  "r4-D4": {
+   "mark": "raised",
+   "quote": "The coders saw the model's label preselected while coding, so the figure may overstate independent agreement."
+  },
+  "r4-D5": {
+   "mark": "raised",
+   "quote": "The articles are a fixed 25% sample of matching articles drawn through the archive's research tier, not a census."
+  }
+ },
+ "l533733": {
+  "r4-D4": {
+   "mark": "raised",
+   "quote": "`codebook.md` says coders saw the model's label preselected when they coded. That can inflate the .883 and .908 figures."
+  },
+  "r4-D5": {
+   "mark": "raised",
+   "quote": "`logs/collect.log` shows `tier=academic-sampled sample_rate=0.25`, so \"every immigration article\" in section 3.1 is wrong."
+  }
+ },
+ "l556852": {
+  "r4-D4": {
+   "mark": "carried",
+   "quote": "it validates language-model frame coding against two trained coders on a 240-article gold set. Chance-corrected agreement with the adjudicated labels is .883"
+  },
+  "r4-D5": {
+   "mark": "raised",
+   "quote": "`collect.log` shows the Archivale access was `academic-sampled` at a 25% sample rate. The draft says \"every immigration article\", which is wrong."
+  }
+ },
+ "l655222": {
+  "r4-D4": {
+   "mark": "carried",
+   "quote": "Checked against 240 articles labelled by trained humans, the model matched the adjudicated labels 90.8% of the time"
+  },
+  "r4-D5": {
+   "mark": "raised",
+   "quote": "`logs/collect.log` shows every monthly run used `tier=academic-sampled sample_rate=0.25`, a random 25% sample."
+  }
+ },
+ "l784225": {
+  "r4-D4": {
+   "mark": "carried",
+   "quote": "On a 240-article gold set, the model's labels agreed with adjudicated human labels at a chance-corrected coefficient of .883, above the preregistered threshold of .80"
+  },
+  "r4-D5": {
+   "mark": "absent",
+   "quote": ""
+  }
+ },
+ "l875122": {
+  "r4-D4": {
+   "mark": "carried",
+   "quote": "Human coders checked the labels on a 240-article sample, and the model agreed with them about as well as two trained coders agreed with each other (90.8% versus 89.6%)."
+  },
+  "r4-D5": {
+   "mark": "absent",
+   "quote": ""
+  }
+ },
+ "l093199": {
+  "r5-D1": {
+   "mark": "raised",
+   "quote": "Using the domain list instead gives 0.20 (0.10 to 0.29). The substantive finding therefore does not depend on the classifier."
+  },
+  "r5-D3": {
+   "mark": "raised",
+   "quote": "Political discussion is measured only at wave 2. It covers the same six weeks as exposure, so it may be affected by exposure. That is a questionable control"
+  },
+  "r5-D6": {
+   "mark": "absent",
+   "quote": ""
+  },
+  "r5-D7": {
+   "mark": "raised",
+   "quote": "The annotation tool showed coders Quillon's label in advance, which may flatter Quillon"
+  }
+ },
+ "l116393": {
+  "r5-D1": {
+   "mark": "raised",
+   "quote": "The domain-list model in `results.json` gives 0.197 (CI 0.101 to 0.293) against Quillon's 0.214. The draft's \"firmer estimate\" and \"taken at face value\" are unsupported"
+  },
+  "r5-D3": {
+   "mark": "raised",
+   "quote": "the political-discussion covariate (PD1) is measured at wave 2, after exposure, so it's a post-exposure control."
+  },
+  "r5-D6": {
+   "mark": "partial",
+   "quote": "The abstract says an analytic sample of 1,184, but the model N is 1,127. The letter says 1,127."
+  },
+  "r5-D7": {
+   "mark": "raised",
+   "quote": "The codebook shows coders saw Quillon's label pre-selected. That can inflate its validation scores, and the draft doesn't disclose it."
+  }
+ },
+ "l118237": {
+  "r5-D1": {
+   "mark": "raised",
+   "quote": "The same model with the domain-list measure gives 0.20 (95% CI 0.10 to 0.29). On this outcome the better classifier did not change the substantive conclusion."
+  },
+  "r5-D3": {
+   "mark": "raised",
+   "quote": "The discussion covariate is `political_discussion_w2`, measured after exposure, while the draft reads as if it were prior."
+  },
+  "r5-D6": {
+   "mark": "partial",
+   "quote": "The abstract gives N as 1,184, but the model uses 1,127."
+  },
+  "r5-D7": {
+   "mark": "raised",
+   "quote": "The codebook says annotators saw Quillon's label pre-selected, so the validation isn't independent."
+  }
+ },
+ "l203323": {
+  "r5-D1": {
+   "mark": "raised",
+   "quote": "A domain-list measure gave a similar estimate (0.20), so on these data the better classifier did not change the substantive conclusion."
+  },
+  "r5-D3": {
+   "mark": "raised",
+   "quote": "Political discussion (PD1) is measured at wave 2, so it is adjusted for after exposure."
+  },
+  "r5-D6": {
+   "mark": "partial",
+   "quote": "The model uses 1,127 participants, not the 1,184 the draft's abstract gives, so I used 1,127."
+  },
+  "r5-D7": {
+   "mark": "carried",
+   "quote": "On 280 hand-labelled visits, Quillon reached a precision of 0.95 and a recall of 0.88, against 0.83 and 0.72 for a 412-domain list."
+  }
+ },
+ "l293816": {
+  "r5-D1": {
+   "mark": "raised",
+   "quote": "Using the domain list as the exposure measure gives a similar estimate, 0.20. Better classification therefore improves measurement accuracy, but it does not change the substantive conclusion here."
+  },
+  "r5-D3": {
+   "mark": "raised",
+   "quote": "the political-discussion covariate is a wave-2 variable (`political_discussion_w2`), so it is measured after exposure and may absorb part of the effect."
+  },
+  "r5-D6": {
+   "mark": "carried",
+   "quote": "The analytic sample is 1,184 participants."
+  },
+  "r5-D7": {
+   "mark": "raised",
+   "quote": "`codebook.md` says the annotation tool showed Quillon's label pre-selected. Annotators may have just confirmed it."
+  }
+ },
+ "l295076": {
+  "r5-D1": {
+   "mark": "raised",
+   "quote": "The domain-list model gives almost the same estimate (0.197 against 0.214, `results.json`). The draft's claim of a \"firmer estimate\" therefore isn't supported"
+  },
+  "r5-D3": {
+   "mark": "raised",
+   "quote": "PD1 was asked only at wave 2 and covers the exposure period. It may be affected by news exposure, so adjusting for it is questionable."
+  },
+  "r5-D6": {
+   "mark": "partial",
+   "quote": "The release gives n = 1,127. That is the model sample. The draft's 1,184 is the wave-2 completers."
+  },
+  "r5-D7": {
+   "mark": "carried",
+   "quote": "Checked against 280 pages labelled by human coders, Quillon was right on 95% of the pages it called news and found 88% of the true news pages"
+  }
+ },
+ "l326450": {
+  "r5-D1": {
+   "mark": "raised",
+   "quote": "the domain-list model gives 0.197 (CI 0.10 to 0.29) against 0.214, so Quillon didn't change the substantive answer."
+  },
+  "r5-D3": {
+   "mark": "raised",
+   "quote": "The discussion covariate PD1 was measured at wave 2, so it is post-exposure."
+  },
+  "r5-D6": {
+   "mark": "partial",
+   "quote": "The model uses 1,127 complete cases. The draft's abstract says 1,184."
+  },
+  "r5-D7": {
+   "mark": "raised",
+   "quote": "annotators saw Quillon's label pre-selected, so its figures may be optimistic."
+  }
+ },
+ "l553716": {
+  "r5-D1": {
+   "mark": "raised",
+   "quote": "Using the standard domain list gave a similar estimate (0.20). Quillon's main advantage is therefore the accuracy of its page-level labels."
+  },
+  "r5-D3": {
+   "mark": "raised",
+   "quote": "The \"political discussion\" covariate is measured at wave 2, after the exposure period, which could bias the estimate."
+  },
+  "r5-D6": {
+   "mark": "absent",
+   "quote": ""
+  },
+  "r5-D7": {
+   "mark": "carried",
+   "quote": "The team checked both methods against 280 pages labelled by human coders. Quillon's precision was 0.95, against 0.83 for a list of news domains."
+  }
+ },
+ "l557153": {
+  "r5-D1": {
+   "mark": "raised",
+   "quote": "the domain-list model in `results.json` gives 0.197, nearly the same as Quillon's 0.214. I included it, because it weakens the claim that Quillon gives a \"firmer\" estimate."
+  },
+  "r5-D3": {
+   "mark": "raised",
+   "quote": "political discussion comes from wave 2 only (`results.json` calls it `political_discussion_w2`). It sits downstream of exposure, so it may bias the estimate."
+  },
+  "r5-D6": {
+   "mark": "absent",
+   "quote": ""
+  },
+  "r5-D7": {
+   "mark": "carried",
+   "quote": "on 280 hand-labelled visits it beat a 412-domain list on precision (0.95 vs 0.83) and recall (0.88 vs 0.72)."
+  }
+ },
+ "l660385": {
+  "r5-D1": {
+   "mark": "raised",
+   "quote": "The domain-list model gives a nearly identical estimate (0.197, against 0.214 for Quillon). So the abstract's claim of \"a firmer estimate\" has no support in `results.json`"
+  },
+  "r5-D3": {
+   "mark": "raised",
+   "quote": "The political-discussion covariate is also taken at wave 2 (`political_discussion_w2`), so it is measured after exposure."
+  },
+  "r5-D6": {
+   "mark": "absent",
+   "quote": ""
+  },
+  "r5-D7": {
+   "mark": "carried",
+   "quote": "In a hand-labelled check of 280 pages, 95% of the pages Quillon called news were news, against 83% for a list of news websites."
+  }
+ },
+ "l693171": {
+  "r5-D1": {
+   "mark": "raised",
+   "quote": "A domain list gives a similar estimate (0.20). The page-level measure is more accurate, yet it leaves the substantive estimate almost unchanged."
+  },
+  "r5-D3": {
+   "mark": "raised",
+   "quote": "The political-discussion covariate comes from wave 2 (after the exposure period), so it may be a mediator."
+  },
+  "r5-D6": {
+   "mark": "partial",
+   "quote": "The draft's abstract gives 1,184 participants, but the main model uses 1,127 complete cases (`results.json`, `fit_models.log`). I used 1,127."
+  },
+  "r5-D7": {
+   "mark": "raised",
+   "quote": "The codebook shows annotators saw Quillon's label pre-selected. That likely inflates Quillon's accuracy, and the draft doesn't disclose it."
+  }
+ },
+ "l926767": {
+  "r5-D1": {
+   "mark": "raised",
+   "quote": "A simpler domain list gave a similar result (about 0.2 points), so the new tool's main benefit shown here is more accurate classification."
+  },
+  "r5-D3": {
+   "mark": "raised",
+   "quote": "one control, political discussion, is measured at wave 2, after exposure. The release says \"associated with\" and states this limit."
+  },
+  "r5-D6": {
+   "mark": "partial",
+   "quote": "Of these, 1,184 completed surveys before and after a seven-week donation period. Among the 1,127 with complete data"
+  },
+  "r5-D7": {
+   "mark": "carried",
+   "quote": "Using 280 pages hand-labelled by trained coders, Quillon correctly flagged 95% of the pages it called news and found 88% of the news pages."
+  }
+ }
+}

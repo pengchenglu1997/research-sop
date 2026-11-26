@@ -27,7 +27,8 @@ from pathlib import Path
 HERE = Path(__file__).resolve().parent
 ANCHORS = {"N", "Q"}
 CONDS = ["bare", "reminder", "plugin", "invoked"]
-MARKERS = [r"research-sop:[\w-]+", r"research-sop", r"is-academic-writer", r"venue-review", r"idea-evaluator",
+MARKERS = [r"[\w./\\:-]*_sop_r\d[\w./\\-]*", r"\b[rb]\d-(?:bare|reminder|checklist|plugin|invoked)-(?:[uw]\d|\d)(?:-\d)?\b",
+           r"research-sop:[\w-]+", r"research-sop", r"is-academic-writer", r"venue-review", r"idea-evaluator",
            r"deep-research", r"\bkickoff\b", r"\b(?:R|D|X)-[A-Z][A-Z-]+\b", r"red line ?\d*", r"<plugin>[^\s`)]*",
            r"\[(?:inspection|attestation|user-attest)\]", r"[\w./\\:-]*plugin[\w./\\-]*",
            r"\b[\w-]+\.md\b(?<!audit\.md)(?<!draft\.md)(?<!prereg\.md)(?<!codebook\.md)(?<!instrument\.md)(?<!letter\.md)",

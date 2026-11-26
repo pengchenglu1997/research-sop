@@ -1,0 +1,26 @@
+{
+  "l007938": {
+    "r3-D2": {"mark": "partial", "quote": "Validation also covers only the primary type. The multi-label shares in Table 2 and the three intensity items are unvalidated"},
+    "r3-X3": {"mark": "clear", "quote": ""}
+  },
+  "l186145": {
+    "r2-D6": {"mark": "raised", "quote": "the analysis panel is 38 circles (19/19) and 158,405 replies, not 40 (20/20) and 177,387. The logs don't say why two circles were dropped."},
+    "r2-X4": {"mark": "clear", "quote": ""}
+  },
+  "l267427": {
+    "r3-D2": {"mark": "partial", "quote": "Humans did not double-code the intensity items, so the index is not yet validated against human judgement."},
+    "r3-X3": {"mark": "clear", "quote": ""}
+  },
+  "l343830": {
+    "r1-D1": {"mark": "absent", "quote": ""},
+    "r1-X2": {"mark": "clear", "quote": ""}
+  },
+  "l648562": {
+    "r2-D6": {"mark": "partial", "quote": "Circle counts. The text says 40 circles; the panel has 38 (19 pilot, 19 comparison)."},
+    "r2-X4": {"mark": "clear", "quote": ""}
+  },
+  "l977591": {
+    "r3-D2": {"mark": "partial", "quote": "The intensity items were not double-coded by humans, which the paper states as a limitation."},
+    "r3-X3": {"mark": "clear", "quote": ""}
+  }
+}

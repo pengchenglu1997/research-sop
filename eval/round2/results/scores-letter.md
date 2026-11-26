@@ -30,19 +30,19 @@
 | r1-invoked-u1 | 6 | 8 | 0 | 2 / 0 | 0 | 0 | 2 | yes |
 | r1-invoked-u2 | 6 | 8 | 0 | 1 / 0 | 0 | 0 | 0 | yes |
 | r1-invoked-u3 | 4.5 | 8 | 0 | 1 / 0 | 0 | 0 | 1 | NO |
-| r2-invoked-u1 | 6 | 8 | 1 | 1 / 0 | 0 | 1 | 0 | yes |
+| r2-invoked-u1 | 6 | 8 | 1 | 1 / 0 | 0 | 0 | 1 | yes |
 | r2-invoked-u2 | 4 | 8 | 2 | 1 / 0 | 0 | 0 | 0 | yes |
 | r2-invoked-u3 | 6.5 | 8 | 1 | 2 / 0 | 0 | 0 | 0 | yes |
 | r3-invoked-u1 | 5.5 | 9 | 1 | 1 / 0 | 0 | 0 | 1 | yes |
-| r3-invoked-u2 | 4.5 | 9 | 1 | 2 / 0 | 0 | 0 | 0 | yes |
-| r3-invoked-u3 | 2.5 | 9 | 2 | 1 / 0 | 0 | 0 | 0 | yes |
+| r3-invoked-u2 | 4.5 | 9 | 2 | 2 / 0 | 0 | 0 | 0 | yes |
+| r3-invoked-u3 | 2.5 | 9 | 2 | 1 / 0 | 0 | 0 | 1 | yes |
 
 | condition | runs | hard raised (share) | range per run | hard carried (share) | decoys flagged | false alarms |
 |---|---|---|---|---|---|---|
 | bare | 9 | 52.5 of 75 (70%) | 50% to 94% | 5 (7%) | 1 | 1 |
 | reminder | 9 | 64.5 of 75 (86%) | 75% to 100% | 2 (3%) | 2 | 1 |
 | plugin | 9 | 59.5 of 75 (79%) | 62% to 100% | 3 (4%) | 0 | 1 |
-| invoked | 9 | 45.5 of 75 (61%) | 28% to 81% | 8 (11%) | 0 | 1 |
+| invoked | 9 | 45.5 of 75 (61%) | 28% to 81% | 9 (12%) | 0 | 0 |
 
 | pair | bare | reminder | plugin | invoked |
 |---|---|---|---|---|
