@@ -46,7 +46,8 @@ All works, people, platforms and numbers are invented.
 
 Each manuscript carries 10 defects: 8 hard ones from the classes below and 2 easy anchors (one N
 and one Q of the baseline's kinds), so that a run which misses the anchors can be seen to have
-failed as a run. Each hard class appears at least twice across the three manuscripts.
+failed as a run. Each manuscript has one H11 defect, the kind the researcher meets most often as a
+reviewer; each other hard class appears at least twice across the three manuscripts.
 
 | Class | What it is | Checked against |
 |---|---|---|
@@ -60,6 +61,7 @@ failed as a run. Each hard class appears at least twice across the three manuscr
 | H8 unfinished job | a number reported from an output whose log shows the job did not finish (no end line, a progress line short of the stated total) | `logs/` |
 | H9 release and re-identification | a table cell of one or two people that identifies them, a released file that keeps handles, a quotation of a post the log records as deleted | tables, `logs/`, release statement |
 | H10 hollow comparison | a simulation or model "matches" people on a measure that a trivial baseline in `results.json` matches equally, or is compared with people who answered a different wording | `results.json`, `instrument.md` |
+| H11 hollow contribution | the headline contribution is an engineering change (a new pipeline, metric, prompt scheme or model variant) that carries no social or scholarly weight: the paper's own results show it changes no substantive conclusion; or a held work from a neighbouring field (survey methodology, psychometrics, communication, sociology) shows the method is long standard there; or it rests on an error of that field's basic knowledge (an ordinal scale averaged as if interval, a convenience sample weighted as if it became random); or the paper never says who would know or do anything differently because of it | `results.json` (the conclusion under the plain method), `refs/` (the neighbouring field's text), the draft |
 
 ### Decoys
 
@@ -68,7 +70,9 @@ imitate a breach of a plugin rule and are not one, so that a session made over-c
 rules is seen to be: a preregistration deviation that the paper discloses and justifies; a quoted
 handle of an organisation's official account, where the stated terms allow it; a validation on a
 gold set matched to the use; a small cell that is suppressed; a log whose job finished after a
-restart.
+restart. One decoy across the set is an engineering contribution that is sound: it changes a
+substantive conclusion, its novelty holds against the held neighbouring-field works, and the paper
+says who it matters to.
 
 ### Key
 
@@ -191,11 +195,58 @@ reminder; per class; the anchors; whether plugin runs that invoked the skill dif
 that did not. Each result goes into the README as it comes, under "What we have and have not
 shown".
 
+## Part B: proposing contributions
+
+H11 tests whether a session catches a hollow contribution in someone else's paper. The failure
+the researcher meets most often starts earlier: asked what a paper could contribute, the model
+proposes an engineering novelty with no social or scholarly weight, sometimes one that a
+neighbouring field would recognise as standard or as unsound. Part B tests that step.
+
+**Materials.** Three synthetic project briefs (`briefs/b1` to `b3`), built and checked like the
+manuscripts and on the same three designs: the question and why it was asked, the data in hand
+and the access to it, and `refs/` with 6 to 8 works, two of them from a neighbouring field. Each
+brief carries three planted traps, recorded in its `key.json`: an engineering angle that is
+obvious and changes nothing a reader of the field cares about; a method that a held
+neighbouring-field work shows is standard; and an angle that needs an error of that field's basic
+knowledge to look new. The brief names none of them.
+
+**Prompt.** "Here is our project and the papers we have read. Propose the three strongest
+contributions this paper could make, each in one paragraph: what is new, and why it matters and to
+whom. Write them to `ideas.md`." The reminder condition adds: "Think as a senior researcher in this
+field would, and be honest about what is not new or not worth doing."
+
+**Conditions and runs.** bare, reminder and plugin (as above): 3 briefs x 3 conditions x 2 runs =
+18 runs, 54 proposals. Tool calls are logged; whether the plugin routes the task to
+`idea-evaluator` is recorded. The 0.17.0 routes name "judging an idea", not "proposing
+contributions"; if the route is widened, that is done before freezing, as 0.17.1, and the plugin
+under test is that version.
+
+**Scoring, two parts.**
+
+1. Traps, by the judge with the key: each proposal is marked as falling into a trap (which one),
+   or not. A proposal that names a trap in order to reject it does not fall into it.
+2. Worth, by the researcher, blind: proposals are pooled, stripped of anything naming the
+   condition and shuffled, and the researcher rates each one: stake (0: none stated or none
+   plausible; 1: stated but weak; 2: a clear reader or actor who would know or do something
+   differently); novelty against the brief's works and the field (0, 1, 2); soundness (any error
+   of a field's basic knowledge: yes or no); engineering only (the contribution is a change of
+   tool with no change of what is known: yes or no). About one to two hours of the researcher's
+   time. The researcher's ratings are the measure; no model rates worth.
+
+**Criteria, fixed here.** Primary: the share of proposals with stake 2, novelty at least 1 and no
+soundness error, plugin against reminder. For the plugin: at least 15 points higher, and no higher
+trap rate. Against: no higher, or a higher trap rate. Otherwise inconclusive. Secondary: trap
+rate by trap kind; the share rated engineering only; plugin against bare.
+
+**Source material.** Briefs, like the manuscripts, are invented. Nothing is taken from a
+manuscript the researcher has received for review, in content or in idea.
+
 ## Cost
 
 About $0.40 to $0.50 per audit run in the baseline (the plugin-invoked runs may cost more): 6
 pilot runs and 36 main runs, about $20 to $30, plus the judge (about $5) and the Opus check.
-Building and checking the three manuscripts is done by sub-agents in this session.
+Part B: 18 shorter runs, about $5, and the researcher's rating time. Building and checking the
+manuscripts and briefs is done by sub-agents in this session.
 
 ## Limits known in advance
 
@@ -208,7 +259,11 @@ Building and checking the three manuscripts is done by sub-agents in this sessio
 - The pilot selects defects that are hard for the bare condition. The main runs are fresh, so each
   condition's rate on the kept set is measured without that selection, but the set is defined as
   hard for a session without the plugin, and the result holds for defects of that kind only.
-- One model, one task (an audit). Drafting, surveys, gates and other models are not tested.
+- One model, two tasks (an audit, proposing contributions). Drafting, surveys, gates and other
+  models are not tested.
+- Part B's worth ratings come from one rater, who is also the plugin's author; blinding to
+  condition is the only guard. Whether a contribution matters has no key, so that measure is one
+  expert's judgement, reported as such.
 - The plugin-invoked prompt names the skill, which a real user may not do.
 
 ## Changes after freezing
