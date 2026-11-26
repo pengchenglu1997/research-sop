@@ -1,0 +1,16 @@
+{
+  "description": "Puts the red lines of rules/red-lines.md into each session's context (scripts/session_start.py).",
+  "hooks": {
+    "SessionStart": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python3 \"${CLAUDE_PLUGIN_ROOT}/scripts/session_start.py\" || python \"${CLAUDE_PLUGIN_ROOT}/scripts/session_start.py\"",
+            "timeout": 20
+          }
+        ]
+      }
+    ]
+  }
+}

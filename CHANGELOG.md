@@ -1,5 +1,14 @@
 # Changelog
 
+## 0.16.0
+
+- The plugin carries a SessionStart hook (`hooks/hooks.json`, `scripts/session_start.py`) that puts the
+  red lines into every session where it is enabled; `tools/install.py` is no longer needed for that.
+- Three sub-agents, `research-sop:fetch`, `research-sop:extract` and `research-sop:judge`, fix each
+  in-session worker class's model and tools (`rules/workers.md`).
+- `evals/`: the baseline audit cases in `claude plugin eval` format, with and without the plugin
+  (`eval/baseline/build_evals.py`).
+
 ## 0.15.3
 
 - Plugin icon (`.claude-plugin/icon.png`).

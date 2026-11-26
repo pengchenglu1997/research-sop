@@ -7,6 +7,8 @@ What this plugin can touch:
 
 - Skills run inside your Claude Code session with that session's permissions. They read project files, run the
   scripts in `research-sop/scripts/`, and may search the web.
+- A SessionStart hook runs `scripts/session_start.py`, which reads `rules/red-lines.md` and prints it into the
+  session; it writes nothing.
 - `init_home.py` writes a data folder and one pointer file under `~/.claude/`.
 - `init_library.py` (optional) creates a literature-library folder, runs `git init` in it and writes one pointer
   file, `~/.claude/library-root`. It never overwrites a file; a folder that is not empty needs `--existing`.

@@ -5,9 +5,11 @@ say so instead.
 
 ## The text
 
-The block below is the one text of the red lines. The kit's install writes it into
-the user `~/.claude/CLAUDE.md` and the kit's sync check fails when the two differ, so
-every session carries it whether or not anything routes the session to this file. No other
+The block below is the one text of the red lines. The plugin's SessionStart hook
+(`hooks/hooks.json`, `scripts/session_start.py`) prints it into every session where the plugin
+is enabled, and the optional kit install also writes it into the user `~/.claude/CLAUDE.md`,
+where the kit's sync check fails when the two differ; so every session carries it whether or
+not anything routes the session to this file. No other
 file states a red line: it cites one by number ("red line 7").
 
 ```markdown

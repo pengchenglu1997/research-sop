@@ -1,0 +1,5 @@
+schema_version: "1.1"
+name: audit-m3
+description: "Pre-submission audit of a synthetic manuscript with planted defects and decoys (eval/baseline/DESIGN.md)."
+context:
+  scaffold_script: fixture.sh

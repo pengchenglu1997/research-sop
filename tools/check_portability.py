@@ -68,6 +68,7 @@ DATA_GLOBS = [
     f"{PLUGIN}/vendor/*", f"{PLUGIN}/vendor/**/*",  # third-party modules, kept as received
     f"{PLUGIN}/shared/home-template/*", f"{PLUGIN}/shared/home-template/**/*",  # seed files for a research-home
     f"{PLUGIN}/PROVENANCE.md",  # a provenance record by nature
+    f"{PLUGIN}/evals/*", f"{PLUGIN}/evals/**/*",  # eval fixtures: synthetic manuscripts written as their authors
 ]
 SCAN_ROOTS = [PLUGIN, kitlib.USER_SKILLS, "README.md"]
 EXTS = {".md", ".py", ".js", ".json", ".txt"}
@@ -1036,7 +1037,9 @@ def leak_check_git(kit: Path, files: list[Path], terms: list[Term], allow) -> li
 # (model_choice); no file but rules/decision-rights.md tells the assistant to stop, wait or ask
 # without citing an item of it (stop_uncited).
 RULES_DIR = f"{PLUGIN}/rules"
-WORKERS_FILES = (f"{RULES_DIR}/workers.md", f"{RULES_DIR}/workers.json")
+# the class agents name their class's model too; tools/tests/test_agents.py checks they match workers.json
+WORKERS_FILES = (f"{RULES_DIR}/workers.md", f"{RULES_DIR}/workers.json",
+                 f"{PLUGIN}/agents/fetch.md", f"{PLUGIN}/agents/extract.md", f"{PLUGIN}/agents/judge.md")
 DECISIONS_FILE = f"{RULES_DIR}/decision-rights.md"
 MODEL_WORD = re.compile(r"\b(?:haiku|sonnet|opus|fable)\b|\b(?:floor|mid|judge)[- ]tier\b|\bsession(?:'s)? model\b"
                         r"|\bmodel tier\b", re.I)

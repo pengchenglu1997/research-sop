@@ -17,6 +17,13 @@ only.
 | `judge` | the latest Opus | the output is a judgment about something other than the author's own work: a synthesis, a selection, a plan, a critique of a design, code that measures or grades |
 | `own-work` | the latest Opus, headless (`<plugin>/scripts/isolated_run.py`) | a judgment of the author's own work whose unit gives the `isolated_run.py` call and what the run may read (§2) |
 
+The plugin ships one sub-agent for each of the three model classes that run in a session:
+`research-sop:fetch`, `research-sop:extract` and `research-sop:judge` (`<plugin>/agents/`). Each fixes
+its class's model and tools, so a delegated job started through its class's agent cannot inherit
+the session model (rule 2) or pick up tools its class does not need. They are in-session workers
+(rule 4); `own-work` has no agent, because only the headless runner starts without the session's
+memory. A `script` job runs the script, not an agent.
+
 Rules that bind every class:
 
 1. **A script first.** A job a script can decide is never given to a model. Where a model

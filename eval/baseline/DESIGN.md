@@ -100,6 +100,19 @@ or more false alarms. That result is reported as it comes, in the README.
   is there to measure how much of that a plain instruction recovers.
 - One model, one task (audit). Drafting, surveys and gates are not tested.
 
+## Changes before the first run
+
+- 2026-11-26, after the keys were frozen (commit d31c80a) and before any baseline run: the plugin
+  under test became 0.16.0, which adds a SessionStart hook that prints the red lines and three
+  class sub-agents. The baseline measures the version to be released, so it runs on 0.16.0.
+  `run.py` copies the plugin without its `evals/` folder, which holds the graders.
+- The same day, the `claude plugin eval` suite built from these manuscripts
+  (`research-sop/evals/`, `build_evals.py`) was smoke-tested on m2 with one run per arm, to check
+  that the cases load and a run writes `audit.md`. Those runs are not baseline runs; their scores
+  were not used to change the plugin, the prompts or the graders. On this Windows machine no run
+  reached the manuscript (the runner's scaffold and add_dirs problems, `build_evals.py`), so no
+  audit was produced.
+
 ## Changes after the first run
 
 (none yet)

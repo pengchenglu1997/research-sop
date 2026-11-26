@@ -86,9 +86,12 @@ Python helpers the scripts use with `pip install pymupdf pypdf`. Then, in a rese
 connect a Zotero MCP server and how `init_library.py` makes a literature library you can open in
 Obsidian.
 
+The plugin puts the ten red lines into every session where it is enabled, through a
+SessionStart hook (`research-sop/hooks/hooks.json`); it edits none of your files.
+
 **Optional hardening.** `python tools/install.py` (from a clone of this repository) also registers
 two guard hooks in `~/.claude/settings.json` and adds the red lines to `~/.claude/CLAUDE.md`,
-so every session carries them even when no skill is loaded. It saves a backup of each file
+so sessions where the plugin is not enabled carry them too. It saves a backup of each file
 first; read `--dry-run` before you run it.
 
 ## Update and uninstall

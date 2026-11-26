@@ -10,6 +10,7 @@ Usage: python eval/baseline/run.py --work E:/_sop_base [--only m1-plugin-1 ...] 
 from __future__ import annotations
 
 import argparse
+import concurrent.futures
 import json
 import os
 import shutil
@@ -56,12 +57,13 @@ def main() -> int:
     ap = argparse.ArgumentParser()
     ap.add_argument("--work", required=True, type=Path)
     ap.add_argument("--only", nargs="*")
+    ap.add_argument("--jobs", type=int, default=3, help="runs at once")
     ap.add_argument("--probe", action="store_true", help="ask a bare and a plugin session what instructions they see")
     a = ap.parse_args()
     work = a.work.resolve(); work.mkdir(parents=True, exist_ok=True)
     plugin = work / "plugin"
     if not plugin.exists():
-        shutil.copytree(REPO / "research-sop", plugin)
+        shutil.copytree(REPO / "research-sop", plugin, ignore=shutil.ignore_patterns("evals"))
     home = work / "home"
     if not (home / "research-home").exists():
         home.mkdir(exist_ok=True)
@@ -80,11 +82,14 @@ def main() -> int:
     runs = [(m, c, k) for m in MANUSCRIPTS for c in CONDITIONS for k in range(1, REPS + 1)]
     if a.only:
         runs = [r for r in runs if f"{r[0]}-{r[1]}-{r[2]}" in a.only]
-    for m, c, k in runs:
+    (work / "logs").mkdir(exist_ok=True)
+
+    def one(run):
+        m, c, k = run
         rid = f"{m}-{c}-{k}"
         d = work / "runs" / rid
         if (d / "audit.md").exists():
-            continue
+            return
         if d.exists():
             shutil.rmtree(d)
         shutil.copytree(HERE / "manuscripts" / m, d, ignore=shutil.ignore_patterns("key.json", "key.sha256"))
@@ -96,9 +101,14 @@ def main() -> int:
             out, code = r.stdout.decode("utf-8", "replace"), r.returncode
         except subprocess.TimeoutExpired:
             out, code = "", "timeout"
-        (work / "logs").mkdir(exist_ok=True)
         (work / "logs" / f"{rid}.json").write_text(out, encoding="utf-8")
         print(rid, code, f"{time.time() - t:.0f}s", "audit.md" if (d / "audit.md").exists() else "NO AUDIT", flush=True)
+
+    # interleave so the conditions share the same hours: run k of every manuscript and condition before run k+1
+    runs.sort(key=lambda r: (r[2], r[0], CONDITIONS.index(r[1])))
+    with concurrent.futures.ThreadPoolExecutor(max_workers=a.jobs) as ex:
+        list(ex.map(one, runs))
+    print("ALL RUNS FINISHED", flush=True)
     return 0
 
 
