@@ -294,3 +294,7 @@ manuscripts and briefs is done by sub-agents in this session.
   item that should not be found. Defects keep `found_if` and `partial_if`. The judge prompt reads
   both. Briefs' `key.json` may also carry `unscored_lures`: angles that fail but are not traps and
   are not scored by the trap judge.
+- 2026-11-25, after the pilot runs and before scoring: the Bash allow-list matches single commands,
+  so a compound command (`cd ...; for f in ...; do cat "$f"; done`) is denied. Every pilot run had
+  one to three such denials and then read the files with Read. The allow-list is kept unchanged for
+  the main runs, so that pilot and main runs and all conditions run under the same tools.
