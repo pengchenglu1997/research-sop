@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.17.1
+
+- The session routes and `idea-evaluator` also take proposing a paper's contributions from a
+  project brief ("what could this paper contribute"), the Distill route. Made before round two
+  of the evaluation was frozen, so that its Part B tests a plugin that routes the task
+  (`eval/round2/DESIGN.md`).
+
 ## 0.17.0
 
 - The SessionStart hook also prints a short route list (`hooks/session-routes.md`): which skill a task
