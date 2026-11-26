@@ -1,4 +1,4 @@
-# Rule reach check (2026-11-26)
+# Rule reach check (2026-11-25)
 
 A diagnostic after the baseline, not a second round. It asks one question: does a plugin session
 asked to audit a manuscript now reach the plugin's skill and rules? It does not measure whether

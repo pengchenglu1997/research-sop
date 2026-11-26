@@ -1,4 +1,4 @@
-# Baseline evaluation: results (2026-11-26)
+# Baseline evaluation: results (2026-11-25)
 
 Design, conditions and the measures were fixed in `DESIGN.md` before any run; deviations are listed
 there. Plugin version under test: 0.16.0. Model: Sonnet, through `claude -p`, 27 runs. Judge:

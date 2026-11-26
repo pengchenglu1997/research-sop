@@ -102,7 +102,7 @@ or more false alarms. That result is reported as it comes, in the README.
 
 ## Changes before the first run
 
-- 2026-11-26, after the keys were frozen (commit d31c80a) and before any baseline run: the plugin
+- 2026-11-25, after the keys were frozen (commit d31c80a) and before any baseline run: the plugin
   under test became 0.16.0, which adds a SessionStart hook that prints the red lines and three
   class sub-agents. The baseline measures the version to be released, so it runs on 0.16.0.
   `run.py` copies the plugin without its `evals/` folder, which holds the graders.
@@ -115,10 +115,12 @@ or more false alarms. That result is reported as it comes, in the README.
 
 ## Changes after the first run
 
-- 2026-11-26, before scoring: whether the plugin condition used a plugin skill was not recorded.
+- 2026-11-25, before scoring: whether the plugin condition used a plugin skill was not recorded.
   `run.py` asked for `--output-format json`, which keeps the final result but not the tool calls,
   and the sessions were not persisted. Indirect signs only: no plugin audit names a skill or a
   plugin script, and no run wrote a file besides `audit.md`. The measure is reported as not
   recorded; a re-run with `--output-format stream-json` would record it.
 - In every run of every condition one Bash call was denied: a `cat` loop over the source files
   (only `python` was allowed). Each session then read the files with Read.
+- The dates in these two lists were first written as 2026-11-26 and corrected to the commit
+  date, 2026-11-25, on that day.

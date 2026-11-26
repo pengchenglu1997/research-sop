@@ -287,4 +287,5 @@ manuscripts and briefs is done by sub-agents in this session.
 
 ## Changes after freezing
 
-None yet.
+- 2026-11-25: the status line says "frozen 2026-11-26"; the design was frozen on 2026-11-25
+  (commit 868749f). The date was mistyped; nothing else changed.
