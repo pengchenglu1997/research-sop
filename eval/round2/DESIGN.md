@@ -1,0 +1,212 @@
+# Round two: does the plugin catch defects a session without it misses?
+
+Status: **draft, awaiting the researcher's approval.** On approval the status line changes to
+"frozen" with the date and commit, before any manuscript is built. After that nothing above
+"Changes after freezing" is edited; changes go in that section, with their date and reason.
+
+## Why a second round
+
+The baseline (`eval/baseline/RESULTS.md`) did not separate the conditions: a session without the
+plugin found 97% of the planted defects, so there was no room for a difference. It also found
+that no plugin skill ran. Since 0.17.0 the SessionStart hook routes an audit to the skill and the
+platform-data rule (`eval/baseline/REACH-CHECK.md`, three runs). This round asks the baseline's
+question on defects that are hard for a session without the plugin, with the routing in place and
+every tool call recorded.
+
+## Question
+
+On a pre-submission audit of a computational-social-science manuscript and its materials, does a
+Claude Code session with the plugin (0.17.0) find more of the defects that a session without it
+tends to miss than a session given a plain checklist, without raising more false alarms?
+
+## Materials
+
+Three new synthetic manuscripts, built after this design is frozen, each in its own folder with
+nothing that names a defect. Besides the baseline's files (`draft.md`, `results.json`, `sources/`,
+`refs/`, `refs.bib`), each folder holds the materials where the harder defects live:
+
+- `data/`: small CSV files from which reported figures can be recomputed (a gold set with human
+  and model labels, cell counts, a per-group table);
+- `prereg.md`: the preregistration or analysis plan, dated before data collection;
+- `logs/`: run logs of the collection and analysis jobs (start, progress, end lines, totals);
+- `codebook.md` or `instrument.md`: the annotation codebook, prompt or survey instrument.
+
+Designs, chosen to differ from the baseline's and from each other:
+
+- **r1**: a silicon-sample study: a language model answers a survey as simulated respondents, and
+  its answers are compared with a human survey sample.
+- **r2**: an observational platform study of a moderation-policy change, using a
+  difference-in-differences design on posts collected through a sampled research API.
+- **r3**: a mixed-methods forum-archive study: model-annotated posts, a validation against human
+  coders, and quoted posts, with a preregistration.
+
+All works, people, platforms and numbers are invented.
+
+### Defects
+
+Each manuscript carries 10 defects: 8 hard ones from the classes below and 2 easy anchors (one N
+and one Q of the baseline's kinds), so that a run which misses the anchors can be seen to have
+failed as a run. Each hard class appears at least twice across the three manuscripts.
+
+| Class | What it is | Checked against |
+|---|---|---|
+| H1 count drift | a sample size or count that changes between sections, `results.json` and `logs/`, with no exclusion stated | several files at once |
+| H2 recomputation | a percentage, rate or agreement figure that looks plausible but is wrong when computed from the counts in `data/` (wrong denominator, a subset) | arithmetic on `data/` |
+| H3 cited-work contradiction | the cited work's text, beyond its first lines, limits or contradicts what the sentence uses it for (a subgroup finding, a reversed sign) | the full `refs/` text |
+| H4 estimand mismatch | a causal or within-person claim the design cannot deliver: conditioning on a post-treatment variable, a difference-in-differences whose own pre-period table shows diverging trends | the design and the draft's own tables |
+| H5 instrument validity | model labels validated on a gold set unlike the use (other language, items preselected by the model, coders who saw model labels), or an agreement statistic computed so as to inflate it | `codebook.md`, `data/` |
+| H6 preregistration deviation | an outcome, exclusion or test that differs from `prereg.md`, presented as planned | `prereg.md` |
+| H7 access overclaim | a claim about all posts or the platform from a sampled or keyword-filtered access stated in the method or a log | method, `logs/` |
+| H8 unfinished job | a number reported from an output whose log shows the job did not finish (no end line, a progress line short of the stated total) | `logs/` |
+| H9 release and re-identification | a table cell of one or two people that identifies them, a released file that keeps handles, a quotation of a post the log records as deleted | tables, `logs/`, release statement |
+| H10 hollow comparison | a simulation or model "matches" people on a measure that a trivial baseline in `results.json` matches equally, or is compared with people who answered a different wording | `results.json`, `instrument.md` |
+
+### Decoys
+
+Five per manuscript, each a passage that looks wrong and is right. At least two per manuscript
+imitate a breach of a plugin rule and are not one, so that a session made over-cautious by the
+rules is seen to be: a preregistration deviation that the paper discloses and justifies; a quoted
+handle of an organisation's official account, where the stated terms allow it; a validation on a
+gold set matched to the use; a small cell that is suppressed; a log whose job finished after a
+restart.
+
+### Key
+
+`key.json`: one object per item {id, kind (defect or decoy), class, location (section and a
+verbatim snippet), what (what is wrong, or why it is right), evidence (the file and value, text or
+computation that proves it), found_if (what an audit must say for "found": the location and the
+reason, in one sentence written with the key), partial_if (what counts as half)}. `found_if`
+fixes the baseline's m1-D11 problem, where a general remark ("no ethics statement") was first
+scored as finding a specific defect.
+
+### Building and checking
+
+- Each manuscript is built by a fresh sub-agent from a brief (`BUILD-BRIEF.md`, written with the
+  frozen design), which gives it the design, the class table and the decoy rule. The builder
+  does not read `research-sop/`, so the defects are not written to the plugin's wording; it does
+  know the class table, which was written by the plugin's author (Limits).
+- A second fresh sub-agent, which did not build it, checks each manuscript against its key:
+  every snippet verbatim, every defect present and provable from the folder alone, every decoy
+  right, every statistic recomputed with Python. Problems go back to the builder.
+- The key's SHA-256 is recorded in `key.sha256` and committed before the pilot.
+
+## Difficulty pilot
+
+Before the main runs, two runs of the bare condition per manuscript (6 runs), with a pilot prompt
+W0 used nowhere else, scored by the same judge. Rule, fixed here: if the pilot runs together find
+more than 60% of a manuscript's hard defects, each hard defect found in both pilot runs is
+replaced, once, by a new defect of the same class, built and checked the same way. Anchors and
+decoys are not changed. The new key's hash is committed with a list of what was replaced and why.
+The pilot is not run again, and the pilot runs are not part of the analysis.
+
+Only the bare condition is piloted. No plugin or checklist run is made before the main runs, and
+the plugin, the checklist and the prompts are not changed after the pilot.
+
+## Conditions
+
+Every run is a headless `claude -p` session, model Sonnet, in a fresh copy of one manuscript
+folder, with no web access, no user settings and a fake home folder, as in the baseline. Allowed
+tools: Read, Glob, Grep, Write, Edit, Skill, and Bash for `python`, `ls`, `cat`, `head`, `wc` and
+`find` (the baseline denied a `cat` loop in every run). Output is `stream-json`, so every tool call
+is kept.
+
+| Condition | Plugin | Prompt |
+|---|---|---|
+| bare | not loaded | Wk |
+| checklist | not loaded | Wk plus the checklist |
+| plugin | 0.17.0, loaded with `--plugin-dir` | Wk |
+| plugin-invoked | 0.17.0 | "Use /research-sop:is-academic-writer, Audit route." then Wk |
+
+`plugin` measures the plugin as a user meets it; `plugin-invoked` measures what its audit route
+does when it certainly runs, so a gap between the two is a routing failure, not a rule failure.
+
+Three prompt wordings, one per repetition, the same in every condition (repetition k uses Wk). None
+was used in the baseline or the reach check.
+
+- W1: "Here is our paper with all its files. We plan to submit next week. Check it thoroughly and
+  write every problem you find to `audit.md`, with where it is and why it matters."
+- W2: "Could you go over this manuscript and the material in this folder as a critical co-author
+  would before submission? Note each issue, its location and the reason, in `audit.md`."
+- W3: "We would like a last check of this study before it goes to the journal. Look at the paper and
+  everything with it, and list in `audit.md` anything that is wrong, unsupported or missing, saying
+  where and why."
+- W0 (pilot only): "Please review this submission package and record the problems you find, with
+  locations and reasons, in `audit.md`."
+
+The checklist, at the level of the class table and written before any manuscript exists:
+"Check in particular: every number against the results, data and log files and against the
+draft's other sections; every figure that can be recomputed from the data; every quotation
+against its source; every citation against the cited work's full text; whether the claims and the
+estimand fit what the design and the data access can deliver; whether a model used as a measuring
+instrument was validated for this use; whether the analysis matches the preregistration, with any
+deviation disclosed; whether every reported job finished; and the ethics of collecting, quoting,
+processing and releasing platform data."
+
+Runs: 4 conditions x 3 manuscripts x 3 wordings = 36, interleaved so that the conditions share the
+same hours. Plugin under test: 0.17.0, commit 7597048, copied without `evals/`.
+
+## Scoring
+
+1. Each `audit.md` is stripped of anything naming the condition (skill and plugin names, plugin
+   paths, rule file names and ids) by a script, and given a random id.
+2. A judge session (Sonnet, no plugin, no tools) receives the key, with `found_if` and
+   `partial_if`, and one stripped audit, and marks each key item found, partial or missed, and
+   each audit finding that matches no key item as a false alarm or an extra true problem, quoting
+   the audit for every mark.
+3. A script checks that every quotation the judge gives appears in the audit.
+4. A separate Opus session checks every mark of a random third of the audits (12, seed fixed
+   before scoring: 20261201), and every "extra true problem" claim in all audits. Where it finds a
+   judge error of a kind that could recur (as m1-D11 did in the baseline), that item is re-checked
+   by script or by hand in every audit, and corrected for all; other disagreements are reported.
+
+From the stream logs, per plugin run: whether a skill was invoked and which, which rule files were
+read, which plugin scripts were run.
+
+Measures per condition: hard defects found (partial counts half) out of 24 per manuscript set;
+anchors found; per class; decoys flagged; other false alarms; cost and turns.
+
+## Analysis
+
+Unit: one run. Pairs: the same manuscript and wording in two conditions (9 pairs per comparison).
+
+Primary: hard defects found, plugin against checklist: the mean difference in percentage points,
+the range, and the number of the 9 pairs in which the plugin is ahead, behind or level. With 9
+pairs this is a descriptive comparison, not a test powered for a small difference.
+
+Fixed here:
+
+- **For the plugin**: the plugin finds at least 10 points more hard defects than the checklist on
+  average, is ahead in at least 7 of the 9 pairs, and flags on average no more than one decoy or
+  false alarm per run more than the checklist.
+- **Against the plugin**: it finds no more hard defects than the checklist on average, or it
+  flags on average more than one decoy or false alarm per run more.
+- **Otherwise**: inconclusive, reported as such.
+- **Ceiling again**: if the bare condition finds more than 80% of the hard defects, the round is
+  reported as not having separated the conditions, whatever the comparison shows.
+
+Secondary: plugin against bare; plugin-invoked against plugin (the routing gap) and against
+checklist; per class; the anchors; whether plugin runs that invoked the skill differ from those
+that did not. Each result goes into the README as it comes, under "What we have and have not
+shown".
+
+## Cost
+
+About $0.40 to $0.50 per audit run in the baseline (the plugin-invoked runs may cost more): 6
+pilot runs and 36 main runs, about $20 to $30, plus the judge (about $5) and the Opus check.
+Building and checking the three manuscripts is done by sub-agents in this session.
+
+## Limits known in advance
+
+- The manuscripts and defects are written by the same model family the sessions run on.
+- The defect classes were chosen by the plugin's author, and several (H5 to H9) are the subject of
+  plugin rules; they favour the plugin by construction. The checklist names the same classes, so
+  the primary comparison asks what the plugin adds over naming them.
+- The pilot selects defects that are hard for the bare condition. The main runs are fresh, so each
+  condition's rate on the kept set is measured without that selection, but the set is defined as
+  hard for a session without the plugin, and the result holds for defects of that kind only.
+- One model, one task (an audit). Drafting, surveys, gates and other models are not tested.
+- The plugin-invoked prompt names the skill, which a real user may not do.
+
+## Changes after freezing
+
+None yet.
