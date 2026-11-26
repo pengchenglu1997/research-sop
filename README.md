@@ -154,8 +154,14 @@ small model, or a large one, and why).
 Read this before you rely on it.
 
 - It is one researcher's system, developed over one field, with rules added
-  after specific failures. Whether the gates catch defects better than a careful person, or
-  than a bare model session, **has not been measured here**.
+  after specific failures. Whether the gates catch defects better than a careful person
+  **has not been measured here**.
+- **One baseline, and it did not favour the plugin** (`eval/baseline/`, design fixed before the runs). On a
+  pre-submission audit of three synthetic manuscripts with 96 planted defects over 27 runs, a session
+  without the plugin found 97%, one given a short checklist in its prompt 100%, and one with the
+  plugin 98%, with similar false alarms. The defects were too easy to separate the conditions, and
+  no plugin skill appears to have run: enabling the plugin put its red lines in context, but its
+  rules reach a session only through a skill. A harder second round is planned.
 - **Trial runs** with planted defects, failures included, are in `examples/trial/`. There was no run
   without the plugin, so they show that it runs, not that it helps.
 - Before those, the only measurements were two small runs in `research-sop/rules/workers.md` (section 4): a

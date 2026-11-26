@@ -115,4 +115,10 @@ or more false alarms. That result is reported as it comes, in the README.
 
 ## Changes after the first run
 
-(none yet)
+- 2026-11-26, before scoring: whether the plugin condition used a plugin skill was not recorded.
+  `run.py` asked for `--output-format json`, which keeps the final result but not the tool calls,
+  and the sessions were not persisted. Indirect signs only: no plugin audit names a skill or a
+  plugin script, and no run wrote a file besides `audit.md`. The measure is reported as not
+  recorded; a re-run with `--output-format stream-json` would record it.
+- In every run of every condition one Bash call was denied: a `cat` loop over the source files
+  (only `python` was allowed). Each session then read the files with Read.
