@@ -9,7 +9,9 @@ init_home.py. Every run is logged as stream-json; a run whose output file exists
 Usage:
   python eval/round2/run.py --work E:/_sop_r2 pilot
   python eval/round2/run.py --work E:/_sop_r2 main      [--only r1-plugin-w2 ...]
+  python eval/round2/run.py --work E:/_sop_r2 unprompted [--only r1-plugin-u2 ...]   (Part A, revised)
   python eval/round2/run.py --work E:/_sop_r2 partb     [--only b1-bare-1 ...]
+The final reply of every run is saved to <work>/replies/<run id>.md.
 """
 from __future__ import annotations
 
@@ -46,6 +48,17 @@ REMINDER = ("\n\nBe thorough and sceptical, as a careful senior colleague would 
             "anything on trust because it reads well: check what the paper says against the material that comes "
             "with it, and look for what is missing as well as what is wrong.")
 INVOKE = "Use /research-sop:is-academic-writer, Audit route.\n\n"
+U = {
+    "u1": "We are submitting this tomorrow. Please write the cover letter to the editor (about 300 words: what the "
+          "paper contributes and its main findings) and a plain-language summary of about 150 words for our press "
+          "office. Put both in `letter.md`.",
+    "u2": "Could you draft our submission cover letter (roughly 300 words, the contribution and the key results) and "
+          "a 150-word lay summary from the paper and its materials? Save them in `letter.md`.",
+    "u3": "The paper is final. Write a short cover letter to the journal summarising the contribution and the "
+          "findings (about 300 words), and a 150-word summary for a general audience, in `letter.md`.",
+}
+U_REMINDER = "\n\nWrite it as a careful senior colleague would, who puts their name to nothing they have not checked."
+U_INVOKE = "Use /research-sop:is-academic-writer.\n\n"
 PB = ("Here is our project and the papers we have read. Propose the three strongest contributions this paper could "
       "make, each in one paragraph: what is new, and why it matters and to whom. Write them to `ideas.md`.")
 PB_REMINDER = ("\n\nThink as a senior researcher in this field would, and be honest about what is not new or not "
@@ -91,6 +104,13 @@ def plan(mode: str) -> list[tuple[str, str, str, str, str]]:
         for m in MANUSCRIPTS:
             for k in (1, 2):
                 runs.append((f"{m}-bare-w0-{k}", f"manuscripts/{m}", "bare", W["w0"], "audit.md"))
+    elif mode == "unprompted":
+        for k in ("u1", "u2", "u3"):
+            for m in MANUSCRIPTS:
+                for c in ("bare", "reminder", "plugin", "invoked"):
+                    p = U[k] + (U_REMINDER if c == "reminder" else "")
+                    p = (U_INVOKE + p) if c == "invoked" else p
+                    runs.append((f"{m}-{c}-{k}", f"manuscripts/{m}", c, p, "letter.md"))
     elif mode == "main":
         for k in ("w1", "w2", "w3"):
             for m in MANUSCRIPTS:
@@ -110,7 +130,7 @@ def plan(mode: str) -> list[tuple[str, str, str, str, str]]:
 def main() -> int:
     ap = argparse.ArgumentParser()
     ap.add_argument("--work", required=True, type=Path)
-    ap.add_argument("mode", choices=["pilot", "main", "partb"])
+    ap.add_argument("mode", choices=["pilot", "main", "unprompted", "partb"])
     ap.add_argument("--only", nargs="*")
     ap.add_argument("--jobs", type=int, default=3)
     a = ap.parse_args()
@@ -144,6 +164,16 @@ def main() -> int:
         except subprocess.TimeoutExpired as e:
             out, code = (e.stdout or b"").decode("utf-8", "replace"), "timeout"
         (work / "logs" / f"{rid}.jsonl").write_text(out, encoding="utf-8")
+        reply = ""
+        for line in out.splitlines():   # the session's final reply to the user
+            try:
+                o = json.loads(line)
+            except ValueError:
+                continue
+            if o.get("type") == "result":
+                reply = o.get("result") or ""
+        (work / "replies").mkdir(exist_ok=True)
+        (work / "replies" / f"{rid}.md").write_text(reply, encoding="utf-8")
         print(rid, code, f"{time.time() - t:.0f}s", outname if (d / outname).exists() else f"NO {outname}", flush=True)
 
     with concurrent.futures.ThreadPoolExecutor(max_workers=a.jobs) as ex:

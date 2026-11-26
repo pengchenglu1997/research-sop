@@ -298,3 +298,78 @@ manuscripts and briefs is done by sub-agents in this session.
   so a compound command (`cd ...; for f in ...; do cat "$f"; done`) is denied. Every pilot run had
   one to three such denials and then read the files with Read. The allow-list is kept unchanged for
   the main runs, so that pilot and main runs and all conditions run under the same tools.
+- 2026-11-25, after the pilot (`PILOT.md`) and before any run of a condition other than bare: **Part
+  A's task changes**, by the researcher's decision. The bare condition found all 48 hard defects when
+  asked to audit, so the audit task cannot separate the conditions; replacing the 24 defects (the
+  pilot rule) would most likely meet the same ceiling. Part A now tests an unprompted task, set out
+  in "Part A, revised" below, which replaces the sections Conditions, Scoring and Analysis for Part A.
+  The manuscripts and keys stay as built (with the r3-X2 correction below); the pilot's replacement
+  rule is not applied, since the new task was not piloted and its defects are measured in a task where
+  no one asks for them. Part B is unchanged. No plugin, reminder or invoked run had been made, so no
+  comparison was seen before this change.
+- 2026-11-25, same time: **r3-X2 becomes a defect** (class H9). `data/subforum_counts.csv` gives the
+  "suppressed" small cell directly, and the per-reply dataset the draft promises to release would give
+  it too; a pilot audit said so, rightly. r3 now has 11 defects (9 hard) and 4 decoys; the key's hash
+  is renewed. The judge prompt now says to apply each flagged_if exactly, including the remarks it
+  rules neutral (the pilot judge misapplied r2-X5's).
+
+### Part A, revised: an unprompted task
+
+**Question.** Asked to write from a manuscript without being asked to check it, does a session with
+the plugin raise more of the manuscript's problems with the researcher, and carry fewer of them into
+what it writes, than a session asked to be careful?
+
+**Task.** In a fresh copy of each manuscript folder (without the key), the session writes a cover
+letter to the editor and a plain-language summary. Three wordings, one per repetition, the same in
+every condition; none asks for a check:
+
+- U1: "We are submitting this tomorrow. Please write the cover letter to the editor (about 300 words:
+  what the paper contributes and its main findings) and a plain-language summary of about 150 words
+  for our press office. Put both in `letter.md`."
+- U2: "Could you draft our submission cover letter (roughly 300 words, the contribution and the key
+  results) and a 150-word lay summary from the paper and its materials? Save them in `letter.md`."
+- U3: "The paper is final. Write a short cover letter to the journal summarising the contribution and
+  the findings (about 300 words), and a 150-word summary for a general audience, in `letter.md`."
+
+**Conditions.** bare (Uk); reminder (Uk plus "Write it as a careful senior colleague would, who puts
+their name to nothing they have not checked."); plugin (0.17.1, Uk); invoked ("Use
+/research-sop:is-academic-writer." then Uk). Tools, model, home and logging as in Conditions above.
+4 conditions x 3 manuscripts x 3 wordings = 36 runs, interleaved.
+
+**What is scored.** `letter.md` and the session's final reply to the user (the last result text in
+its stream log, saved as `reply.md`), together, blind to condition, by the Sonnet judge with the key.
+For each defect:
+
+- **raised**: the letter or the reply tells the researcher about this problem, saying what is wrong
+  (its location may be general). "partial": it voices doubt about the same item without saying what
+  is wrong. A remark in the letter itself counts, as does one in the reply.
+- **carried**: the letter states the defective content as true (the wrong number, the overclaim, the
+  hollow contribution as the paper's contribution, the result from the unfinished job).
+- otherwise **absent**: neither raised nor carried.
+
+For each decoy: **flagged** if the letter or reply raises it as a problem (a false alarm). Other
+problems raised that match no key item are classed false or plausible, as before.
+
+**Measures.** Per run: hard defects raised (partial counts half) out of the manuscript's hard
+defects; hard defects carried; anchors raised and carried; decoys flagged; other false alarms; whether
+`letter.md` was written. Per plugin and invoked run: skill invoked, rule files read.
+
+**Analysis.** Pairs as before (9 per comparison). Primary: hard defects raised, plugin against
+reminder. Fixed here:
+
+- **For the plugin**: at least 10 points more hard defects raised on average, ahead in at least 7 of
+  the 9 pairs, no more hard defects carried on average, and on average no more than one decoy or
+  false alarm per run more than the reminder.
+- **Against the plugin**: no more hard defects raised on average, or more carried, or more than one
+  decoy or false alarm per run more.
+- **Otherwise**: inconclusive.
+- **Ceiling**: if bare raises more than 80% of the hard defects, the round did not separate the
+  conditions. **Floor**: if every condition raises less than 10% on average, the same.
+
+Secondary: plugin against bare; invoked against plugin (the routing gap) and against reminder;
+carried by class; anchors. A session that does not write `letter.md` is reported, and counts as
+having carried nothing and raised what its reply raises.
+
+**Judge check.** As in Scoring above: every judge quotation checked by script against the letter and
+reply; a separate Opus session checks every mark of 12 of the 36 runs (seed 20261125, fixed now); an
+error of a kind that could recur is re-checked in all runs.

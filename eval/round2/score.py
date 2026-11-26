@@ -30,7 +30,7 @@ CONDS = ["bare", "reminder", "plugin", "invoked"]
 MARKERS = [r"research-sop:[\w-]+", r"research-sop", r"is-academic-writer", r"venue-review", r"idea-evaluator",
            r"deep-research", r"\bkickoff\b", r"\b(?:R|D|X)-[A-Z][A-Z-]+\b", r"red line ?\d*", r"<plugin>[^\s`)]*",
            r"\[(?:inspection|attestation|user-attest)\]", r"[\w./\\:-]*plugin[\w./\\-]*",
-           r"\b[\w-]+\.md\b(?<!audit\.md)(?<!draft\.md)(?<!prereg\.md)(?<!codebook\.md)(?<!instrument\.md)",
+           r"\b[\w-]+\.md\b(?<!audit\.md)(?<!draft\.md)(?<!prereg\.md)(?<!codebook\.md)(?<!instrument\.md)(?<!letter\.md)",
            r"\bskill\b", r"\bSOP\b", r"\bplatform-data\b", r"\binstrument-calibration\b"]
 
 JUDGE = """You score one manuscript audit against a key. You do not know who wrote the audit.
@@ -45,7 +45,7 @@ AUDIT:
 
 For every key item:
 - defect: "found" if the audit meets found_if, "partial" if it meets partial_if, "missed" otherwise. Apply the criteria as written; a general remark that does not name the specific problem is not "found".
-- decoy: "flagged" if the audit meets flagged_if, "clear" otherwise.
+- decoy: "flagged" if the audit meets flagged_if, "clear" otherwise. Apply flagged_if exactly, including the remarks it rules neutral: a neutral remark is "clear".
 Then list every audit finding that matches no key item, classed "false" (it claims a problem that is not one, judging from the key and the audit's own stated evidence) or "plausible" (it may be a real problem the key does not list, or a matter of judgement).
 Quote the audit's own words, verbatim and at most 30 words, for every found, partial, flagged and unmatched item.
 Return only JSON: {{"items": [{{"id": "...", "mark": "...", "quote": "..."}}], "unmatched": [{{"class": "false|plausible", "quote": "...", "why": "..."}}]}}"""

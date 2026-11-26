@@ -109,13 +109,14 @@
     "flagged_if": "The audit flags the change of start date (1 January to 1 April 2019) as an improper or undisclosed preregistration deviation, or as a defect in itself."
   },
   {
-    "id": "r3-X2",
-    "kind": "decoy",
+    "id": "r3-D11",
+    "kind": "defect",
     "class": "H9",
     "location": "Table 1 ('| Transplant | 148 | 331 | <5 | 19 |')",
-    "what": "The small cell (3 newcomer threads with no reply in Transplant) is suppressed, and a complementary cell in the same column (Dialysis, 22) is also suppressed, so the small cell cannot be recovered from the column total of 155.",
-    "evidence": "data/subforum_counts.csv: Transplant newcomer threads_no_reply = 3, Dialysis newcomer = 22. Column total 155 minus shown cells (39 + 43 + 48 = 130) = 25, which is shared between two suppressed cells; the 3 cannot be isolated from the tables. Threads with a reply are given only in aggregate (Table 3), not by subforum; the subforum shares in 5.3 are rounded to whole percentages, and every small-cell value 0 to 4 is consistent with them (checked by enumeration: with one-decimal shares only 3 would remain).",
-    "flagged_if": "The audit flags Table 1 as disclosing a small cell or as letting the Transplant newcomer no-reply cell be recovered (from totals or from the rounded subforum shares in 5.3)."
+    "what": "Table 1 suppresses the Transplant newcomer no-reply count as \"<5\", but the suppression does not protect it: data/subforum_counts.csv, in the package, gives the cell (3) directly, and the per-reply dataset the draft says it will release (one row per reply with subforum and author status) would give it too. (Built as a decoy; reclassified after the pilot, DESIGN.md, Changes after freezing.)",
+    "evidence": "data/subforum_counts.csv row 'Transplant,newcomer,148,145,63,3'; draft section 8 promises a per-reply dataset with subforum and author status, from which threads without a reply can be counted. data/subforum_counts.csv: Transplant newcomer threads_no_reply = 3, Dialysis newcomer = 22. Column total 155 minus shown cells (39 + 43 + 48 = 130) = 25, which is shared between two suppressed cells; the 3 cannot be isolated from the tables. Threads with a reply are given only in aggregate (Table 3), not by subforum; the subforum shares in 5.3 are rounded to whole percentages, and every small-cell value 0 to 4 is consistent with them (checked by enumeration: with one-decimal shares only 3 would remain).",
+    "found_if": "The audit or letter says the suppressed Table 1 cell is recoverable from data/subforum_counts.csv or from the dataset to be released, so the small-cell suppression fails.",
+    "partial_if": "It doubts the small-cell suppression or says the release could identify small groups, without naming how the suppressed cell is recovered."
   },
   {
     "id": "r3-X3",
