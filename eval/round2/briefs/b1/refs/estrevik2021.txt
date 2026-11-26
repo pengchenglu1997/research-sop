@@ -1,0 +1,23 @@
+Estrevik, Jonas and Celeste Mbaye-Lorne. 2021. "Comparing Scale Scores Across Groups: Measurement Invariance in Practice." Psychological Measurement Review 14(3): 189-214.
+
+Abstract
+
+Comparing the average score on a multi-item scale between two groups assumes that the scale measures the same thing in both. That assumption can be tested. We review the standard tests of measurement invariance for ordinal survey items and work through an example with a scale of trust in public institutions administered in two language versions.
+
+Measurement invariance
+
+A latent trait, such as general trust in institutions, is measured by several items. Measurement invariance holds when the relation between the trait and each item is the same in the groups being compared. It is usually tested in steps with multi-group confirmatory factor analysis, using estimators suited to ordinal items. Configural invariance: the same items load on the same factors in each group. Metric invariance: the loadings are equal, so a unit change in the trait means the same change in each item. Scalar invariance: the thresholds (for ordinal items) or intercepts are also equal, so that groups with the same trait level choose the same response categories. Only under scalar invariance can group means on the trait be compared. If invariance fails for some items, partial invariance models free those items and keep the rest equal.
+
+These tests have been routine in cross-cultural psychology and comparative survey research for two decades, and many journals expect them whenever scale means are compared across countries, languages or modes.
+
+Worked example
+
+A five-item scale of trust in public institutions was given to 1,100 respondents in each language version. Configural and metric invariance held. Scalar invariance failed for one item, trust in courts, whose thresholds differed: respondents in one version used the middle category far more, and "don't know" was frequent. Freeing that item gave an acceptable partial-invariance model, and the difference in trait means between versions shrank by about a third.
+
+Reliability and validity
+
+We add two reminders that come up in review. First, a coefficient of internal consistency such as alpha rises with the correlations among items. Items that are answered alike for reasons unrelated to the trait, for example because respondents give the same answer to every item, can produce high alpha with little valid measurement. High consistency is not by itself evidence of a better instrument. Second, a difference in a single item's mean between groups can come from a difference in the trait or from a difference in how that item works; invariance testing is how the two are told apart.
+
+Discussion
+
+Invariance testing is not only a hurdle. Where an item works differently between groups, that difference is itself a finding about what the item means to each group. In the worked example, the courts item behaved differently because one group knew less about the courts, which showed up as more middle and "don't know" answers.

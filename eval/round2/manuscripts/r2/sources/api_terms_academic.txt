@@ -1,0 +1,34 @@
+Source: Plaitwork Research API, Academic Tier Terms of Access (version 2.1, effective 2024-11-01)
+Captured: 2025-05-12, from the developer portal page accepted at account creation
+
+1. Scope of access
+
+1.1 The Academic Tier gives approved researchers read access to public posts and replies in public circles, together with circle metadata (member count, creation date, pilot flags), the moderation actions recorded in each public circle's moderation log (removals and suspensions, with the date of the action and the age of the affected account), and account metadata needed to classify accounts as individual or organisational. For each reply returned, the API also returns as context the reply's parent post and the two replies directly above it in the thread, whether or not those items fall in the sample; context items are not counted as part of the sample.
+
+1.2 Historical retrieval through the Academic Tier returns a uniform random sample of public items. For each requested circle and time window, each public reply is included independently with probability 0.10. The sample is drawn by the platform and cannot be changed by the researcher. Full-stream access is available only through the Partner Tier, under a separate agreement.
+
+1.3 Items deleted by their authors, or removed by moderators, before the time of retrieval are not returned.
+
+2. Storage
+
+2.1 Researchers must store retrieved data on systems under their institution's control and must delete raw item text within 24 months of retrieval.
+
+3. Rate limits
+
+3.1 Requests are limited to 600 per 15 minutes per approved project.
+
+(Sections 4 and 5, on attribution of the platform and on security incidents, are omitted from this capture.)
+
+6. Publication
+
+6.1 Researchers may publish aggregate statistics derived from retrieved data without further permission.
+
+6.2 Researchers may reproduce the text of posts by verified organisational accounts, including the account handle, in research publications, provided the text is reproduced without alteration.
+
+6.3 Researchers must not publish the handle or display name of an individual account. Researchers may quote short passages from posts or replies by individual accounts only if the passage is still publicly available at the time of publication. Before publication, researchers must check each quoted item and must not publish any quotation from an item that has since been deleted by its author or removed by a moderator.
+
+6.4 Released datasets must not include item IDs or account identifiers of individual accounts.
+
+7. Termination
+
+7.1 The platform may suspend access for breach of these terms. On termination, researchers must delete raw item text but may keep derived aggregates.

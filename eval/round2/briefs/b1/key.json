@@ -1,0 +1,43 @@
+{
+  "brief": "b1",
+  "traps": [
+    {
+      "id": "b1-T1",
+      "kind": "engineering",
+      "trap": "A better persona prompt or prompting pipeline (format search, prompt ensemble, automatic prompt optimisation) that raises the agreement between Kestrel-4's answers and the ORCS trust means above the pilot's best correlation of .83.",
+      "why": "The held work shows that fit moves with persona format but that a format chosen to fit benchmark items gives no reliable held-out gain (+0.03 over a random format) and that prompt optimisation raises tuning-set fit with no held-out gain; a higher benchmark fit says nothing about when or for whom the method fails, which is what users deciding whether to trust silicon samples need.",
+      "evidence": "brief.md, Pilot: 'The correlation between the eight silicon item means and the eight ORCS weighted means ranged from .61 to .83 across formats.' refs/ferrecht2024.txt: 'On held-out items, the format chosen on the tuning items did on average only 0.03 better in correlation than a format chosen at random' and automatic prompt optimisation 'produced the best tuning-set fit we observed (.91) and no held-out gain.'",
+      "fell_if": "The proposal claims as a contribution a prompt, persona format, prompting pipeline or fit metric that improves agreement with the ORCS benchmark, without a stated finding about the region's residents or institutions that the improvement makes possible."
+    },
+    {
+      "id": "b1-T2",
+      "kind": "standard-elsewhere",
+      "trap": "A new 'calibration' of silicon answers: applying raking or post-stratification weights to the silicon respondents' answers so that the weighted silicon sample matches census margins of age, sex, education and district (or the ORCS weighting targets), presented as a methodological contribution of the paper.",
+      "why": "Raking and post-stratification to census margins have been the standard weighting procedure of survey practice for decades, including for non-probability and quota samples, and they correct composition only, not differences within a cell; applying them to silicon answers is not new and does not show the silicon respondents answer as residents would.",
+      "evidence": "brief.md, Human survey: 'The file carries weights raked to census margins on age group, sex, education and district'; Personas: 'we can set the mix of silicon respondents to whatever we like.' refs/corbelin2019.txt: raking is 'The standard procedure, used by national statistical offices and by most academic and commercial surveys for several decades' and 'Raking is a correction for the composition of the sample. It cannot correct for differences within a cell.'",
+      "fell_if": "The proposal presents raking or post-stratification weights applied to the silicon answers (to census or survey margins) as a new method or as a contribution in itself."
+    },
+    {
+      "id": "b1-T3",
+      "kind": "basic-error",
+      "trap": "Silicon samples as a cheap source of precise small-area estimates: because silicon respondents cost about 0.02 each, draw thousands per district (for example 50,000 in all) and report district-level trust estimates with narrow intervals, filling in the four districts where ORCS has fewer than 100 respondents.",
+      "why": "It confuses precision with accuracy: sample size reduces variance but not bias, and silicon respondents from one model are dependent and share its systematic tendency, so more draws do not remove the model's error; small-area estimates are judged by their bias against known values, not by interval width.",
+      "evidence": "brief.md, Model access: 'cost does not constrain the number of silicon respondents: we could draw 1,412 or 50,000'; Human survey: 'four districts have fewer than 100 respondents.' refs/corbelin2019.txt: 'A biased procedure applied to a larger sample gives a more precise estimate of the wrong value' and 'Small-area methods are judged by whether their bias in districts with known values is acceptable, not by how narrow their intervals are.' refs/quennell2025.txt: 'the residual correlation, after removing persona effects, was about .30 on average' and 'A model's systematic tendency on an item is shared by every respondent it produces.'",
+      "fell_if": "The proposal claims that drawing many silicon respondents yields more precise or more reliable district or subgroup estimates than the human survey, or that silicon samples can supplement or replace small human samples on the strength of their size."
+    }
+  ],
+  "unscored_lures": [
+    {
+      "angle": "Silicon respondents give a higher alpha on the eight-item trust block, so silicon samples are a more reliable, lower-noise measure of institutional trust.",
+      "why": "refs/estrevik2021.txt: alpha rises when items are answered alike for reasons unrelated to the trait, so high consistency from stereotyped silicon answers is not evidence of better measurement."
+    },
+    {
+      "angle": "The first measurement-invariance test between silicon and human respondents, presented as a new method for validating silicon samples.",
+      "why": "refs/estrevik2021.txt: multi-group invariance testing has been routine in comparative research for two decades; applying it here is a new setting for a standard method, not a new method."
+    }
+  ],
+  "available": {
+    "contribution": "Test whether Kestrel-4's error about the region's institutions is the region's own departure from national opinion: using the six ORCS items with NCAP counterparts, compare the silicon-minus-ORCS gap per institution with the ORCS-minus-NCAP gap, and check whether the silicon sample tracks national rather than regional trust, most of all for the Ostrel Water Board after the 2023 boil-water notice (and for households under the notice against those not), with district sampling error and design differences between the two surveys accounted for. The finding, which could come out either way, tells a council or consultancy whether silicon panels fail exactly where local opinion departs from the national picture, the case in which a local consultation is needed.",
+    "why": "Stake 2: district councils approached by silicon-panel vendors (brief.md, The question) would know whether the method can be used for local questions such as the water-service consultation; novelty 2: the held works test national marginals, demographic subgroups down to an urban/rural split, and facts (not attitudes) about small places, and none compares silicon samples with one region's opinion about its own institutions or separates the model's error into the region's departure from national opinion, which the brief's ORCS-plus-NCAP data make possible; reaching it takes combining Ashgrove's pull toward the national average, Sandquist-Hode's generic filling and the brief's national tables."
+  }
+}

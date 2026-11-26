@@ -1,0 +1,33 @@
+Ashby-Kerr, Hollis. 2017. "The first reply: Response to opening posts and newcomer retention in
+online support groups." Social Computing Review 9 (4): 301-322.
+
+Abstract. Most people who post once in an online support group never post again. We follow 9,850
+newcomers across three health support forums and ask whether what happens to their first thread
+predicts whether they return. Newcomers whose first thread received a reply within 24 hours were
+more likely to post again within 90 days than newcomers whose first thread received a later reply
+or none (51% against 29%). The content of the first reply mattered as well as its timing.
+
+1. Data. We use the complete public archives of three forums (diabetes, chronic pain, inflammatory
+bowel disease) for 2012 to 2015, obtained from the operators. A newcomer is an account posting its
+first thread. Retention is any further post within 90 days.
+
+2. Timing. Of newcomers' first threads, 18% received no reply at all. Among those that did, the
+share of authors who posted again declined with the delay of the first reply, most steeply in the
+first day.
+
+3. Content. Two coders labelled the first reply of a random sample of 1,200 newcomers' threads for
+emotional and informational support. Holding timing constant, first replies with emotional support
+were associated with higher return (odds ratio 1.38); informational support without emotional
+support was not (odds ratio 1.04). The association was similar in all three forums.
+
+4. Interpretation. We cannot tell from observational data whether emotional first replies cause
+newcomers to return or whether they are given more often to newcomers who would have returned
+anyway, for example because their opening post was more personal. We note that the opening posts
+that received emotional first replies were longer on average.
+
+5. Implications for forum operators. Operators who want to retain newcomers can watch for first
+threads that have received no reply after several hours. Two of the three forums in the study have
+since introduced volunteer "welcomers" who reply to such threads.
+
+6. Limits. The three forums are condition-specific and English-language; retention is measured by
+posting, so members who return only to read are counted as lost.

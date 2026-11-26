@@ -1,0 +1,122 @@
+{
+  "corpus": {
+    "window": "2019-04-01 to 2022-12-31",
+    "threads": 4812,
+    "replies": 21377,
+    "distinct_members": 2194,
+    "threads_newcomer": 2047,
+    "threads_veteran": 2765,
+    "threads_with_reply": 4461
+  },
+  "annotation": {
+    "replies_annotated": 21377,
+    "model": "Corvane-8B-Instruct",
+    "temperature": 0
+  },
+  "gold_set": {
+    "n": 240,
+    "coder_a_vs_coder_b": {
+      "percent_agreement": 89.2,
+      "kappa": 0.86
+    },
+    "model_vs_adjudicated": {
+      "percent_agreement": 90.4,
+      "kappa": 0.87
+    },
+    "class_prior_baseline_vs_adjudicated": {
+      "percent_agreement": 25.0,
+      "kappa": 0.01
+    },
+    "prevalence_adjudicated": {
+      "INF": 35.0,
+      "EMO": 30.0,
+      "EST": 10.8,
+      "NET": 7.5,
+      "TAN": 6.7,
+      "NONE": 10.0
+    },
+    "prevalence_model": {
+      "INF": 36.7,
+      "EMO": 27.9,
+      "EST": 9.2,
+      "NET": 8.8,
+      "TAN": 7.5,
+      "NONE": 10.0
+    },
+    "prevalence_class_prior_baseline": {
+      "INF": 35.8,
+      "EMO": 29.2,
+      "EST": 10.0,
+      "NET": 8.3,
+      "TAN": 5.8,
+      "NONE": 10.8
+    },
+    "prevalence_mad_pp_model": 1.25,
+    "prevalence_mad_pp_class_prior_baseline": 0.83
+  },
+  "reply_support_prevalence_pct": {
+    "INF": 52.3,
+    "EMO": 41.2,
+    "EST": 18.6,
+    "NET": 9.8,
+    "TAN": 6.4,
+    "any_support": 89.0,
+    "sum_of_types": 128.3
+  },
+  "reply_support_counts": {
+    "INF": 11180,
+    "EMO": 8807,
+    "EST": 3976,
+    "NET": 2095,
+    "TAN": 1368,
+    "any_support": 19025
+  },
+  "h1_emotional_first_reply": {
+    "newcomer": {
+      "threads_with_reply": 1892,
+      "emotional_first_reply": 868,
+      "proportion": 0.459
+    },
+    "veteran": {
+      "threads_with_reply": 2569,
+      "emotional_first_reply": 1104,
+      "proportion": 0.43
+    },
+    "difference_pp": 2.9,
+    "z": 1.93,
+    "chi2": 3.72,
+    "df": 1,
+    "p_two_sided": 0.054,
+    "p_one_sided": 0.027,
+    "odds_ratio": 1.12,
+    "odds_ratio_ci95": [
+      1.0,
+      1.27
+    ]
+  },
+  "emotional_first_reply_share": 44.2,
+  "support_intensity_index": {
+    "overall": 1.28,
+    "newcomer": 1.51,
+    "veteran": 1.11,
+    "by_subforum": {
+      "Newly diagnosed": 1.54,
+      "Living with CKD": 1.24,
+      "Dialysis": 1.62,
+      "Transplant": 1.38,
+      "Diet and fluids": 0.81
+    },
+    "by_subforum_and_status": {
+      "Newly diagnosed|newcomer": 1.66,
+      "Newly diagnosed|veteran": 1.21,
+      "Living with CKD|newcomer": 1.43,
+      "Living with CKD|veteran": 1.1,
+      "Dialysis|newcomer": 1.85,
+      "Dialysis|veteran": 1.48,
+      "Transplant|newcomer": 1.57,
+      "Transplant|veteran": 1.29,
+      "Diet and fluids|newcomer": 0.98,
+      "Diet and fluids|veteran": 0.73
+    }
+  }
+}

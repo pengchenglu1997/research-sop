@@ -1,0 +1,21 @@
+Ferrecht, Paulina. 2024. "Prompt Formats and the Fit of Silicon Samples: Gains That Do Not Travel." Findings of the Workshop on Language Models for Social Measurement 2024: 44-61.
+
+Abstract
+
+Studies of silicon samples report very different levels of agreement with human surveys, and part of the difference is how the persona is written. We test eleven persona formats and four answer-elicitation schemes on 60 attitude items, and ask two questions: how much does format move fit, and does a format chosen because it fits one set of items also fit others?
+
+Method
+
+Persona formats ranged from a bare list of attributes to first-person biographies, interview transcripts and "you are answering a survey" framings. Elicitation schemes included reading the answer from the generated text, taking the highest-probability response option, and sampling from the option probabilities. We split the 60 items at random into 30 tuning items and 30 held-out items, chose the best format and scheme on the tuning items by mean absolute difference from the human survey, and evaluated it on the held-out items. We repeated the split 200 times.
+
+Findings
+
+Format matters a great deal for fit on any given set of items. Across the 44 combinations, the correlation between silicon and human item means on the tuning items ranged from .52 to .86. A researcher who tries several formats and reports the best one will report high agreement.
+
+The gain does not travel. On held-out items, the format chosen on the tuning items did on average only 0.03 better in correlation than a format chosen at random, and in 38% of splits it did worse. The best format on one item set was rarely the best on another. Searching over formats, in other words, mostly fits the noise and idiosyncrasies of the benchmark items.
+
+We also tried automatic prompt optimisation, in which a second model rewrote the persona to reduce distance from the human answers on the tuning items. It produced the best tuning-set fit we observed (.91) and no held-out gain.
+
+Discussion
+
+Our results suggest a reporting rule: fit should be reported on items not used to choose the prompt, and the number of formats tried should be stated. More fundamentally, the use case that motivates silicon samples is a question for which no human answers exist yet. Fit on questions that already have human answers, achieved by tuning on those answers, does not tell a user what to expect on a new question.

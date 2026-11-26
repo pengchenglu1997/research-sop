@@ -1,0 +1,13 @@
+Adjeley-Brandt, K. and Tollefsrud, S. (2022). Five years of worry: topic change in a dementia caregivers' subforum. Proceedings of the Conference on Social Computing and Health, 211-224.
+
+Summary
+
+The study fits a topic model to the 96,000 posts of the dementia subforum of a large general health forum, posted between 2015 and 2019, and describes how the share of each topic changed from year to year. Twenty topics were retained after inspection, among them diagnosis and assessment, medication, wandering and safety, money and benefits, care homes, and a topic the authors label "burnout" (words such as exhausted, alone, cannot cope, no break).
+
+Findings. The share of posts dominated by the burnout topic rose from 6.1 percent in 2015 to 9.8 percent in 2019; the care-homes topic also rose; the diagnosis topic fell. The authors also report that the number of posts per year more than doubled over the period and that the share of posts written by members in their first month fell.
+
+Interpretation. The authors are careful about what the trend means. They write that the results "describe the subforum's discourse, not the experience of individual caregivers", and they list several reasons why the share of a topic can change: the arrival of new members with different concerns, the departure of others, changes in what moderators allow, and changes in the circumstances of the caregivers who remain. They say that separating these would need member-level data, which the forum's public pages did not provide in a usable form (author names were shown but changed with account renames).
+
+Method notes. Posts were assigned to their highest-weight topic; the authors acknowledge that this hides posts that mix topics. The topic model was not validated against hand coding beyond the authors' own reading of 50 posts per topic.
+
+Relevance. This is the only multi-year study of a dementia caregiving forum the readers found. It shows that aggregate topic trends can be described from such archives. It does not study support given in replies or any events in caregiving.

@@ -1,0 +1,15 @@
+Brennerholt, I. and Quarrell, T. (2019). Asking and receiving: support matching in an online forum for family caregivers. Journal of Online Health Communities, 7(2), 113-138.
+
+Summary
+
+The paper asks whether the support that members of an online caregiving forum receive matches the support they ask for, and whether a match matters for whether they come back. The forum studied is a general forum for family caregivers (all conditions, about one quarter of threads concerning dementia), and the data are the 2,140 threads started in one calendar year (2016), with all their replies.
+
+Two trained coders labelled every thread-starting post for the support sought (informational, emotional, or both) and every reply for the support given (informational, emotional, esteem, network). Agreement on a double-coded 15 percent sample was good (kappa 0.78 for support sought, 0.72 for support given). A thread was "matched" when at least half of its replies gave the type of support the starter had sought.
+
+Findings. Requests for information were matched more often (71 percent of threads) than requests for emotional support (52 percent); replies to emotional requests often gave advice instead. Starters whose emotional requests were matched were more likely to post again within 30 days (odds ratio 1.6 after adjusting for the starter's prior posting count). Threads that received no reply at all (9 percent) were concentrated among first-time posters and among posts that were long and described several problems at once.
+
+The authors present this as evidence that matching, not volume, is what a peer forum gets right or wrong, and they recommend that moderators watch for emotional requests that receive only advice.
+
+Limits stated by the authors. The design is cross-sectional: one year, threads as the unit, and no information about where each starter was in their caregiving. The authors write that they "cannot say whether the same caregiver is matched differently at different moments of caregiving", and they name as future work a longitudinal design that follows members across the events of caregiving, which their one-year window could not support because few members posted about more than one such event within the year. They also note that the forum mixed conditions, so the dementia threads were too few to analyse on their own.
+
+Place in the field. The paper is widely cited in the online health community literature as the standard formulation of support matching; the request-reply coding scheme it uses has since been adopted in several later studies with small changes.

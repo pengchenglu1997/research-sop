@@ -1,0 +1,15 @@
+Ashgrove, C. (2017). Who is still here? Composition and change in groups with turnover. Ormsby Quarterly of Group Analysis, 46(2), 157-186.
+
+Field: sociology (quantitative methods).
+
+Summary
+
+The paper addresses a recurring inference problem in the study of organisations, associations and other groups whose members join and leave: how to read a change over time in some rate measured on the group, such as the share of members who report a grievance, or the share of meetings at which a topic is raised.
+
+Core argument. In a group with turnover, a change in an aggregate rate is the sum of two different things: change within the people who are members throughout (each person's rate changing), and change in who the members are (people with different rates joining, leaving or staying for different lengths of time). The author calls the second a composition effect, and shows with examples that it can produce an aggregate trend in either direction even when no individual changes at all. Reading an aggregate trend in a group with turnover as change in its members' lives is, she writes, "the oldest error in the study of open groups", a form of the ecological fallacy taught in any first methods course.
+
+Two mechanisms get particular attention. First, selection by duration: members who stay a long time are not a random subset of those who join, so as a group ages, long-stayers make up a larger share of its active members and their characteristics dominate the aggregate. Second, activity weighting: when the rate is measured on contributions (posts, speeches, meetings) rather than on persons, members who contribute more weigh more, and if contribution rises with a member's own circumstances, the aggregate follows those circumstances rather than any period change.
+
+Remedies. The paper presents standard decompositions of aggregate change into within-member and composition parts, the use of member fixed effects when members are observed repeatedly, and comparison of entry cohorts at the same time since joining, so that time in the group and calendar time are not confused. It notes that the three clocks, calendar time, time since joining, and the member's own life course, cannot all be separated without further assumptions, and that the analyst must say which one a claim is about.
+
+The examples come from trade-union branch records over two decades, where the share of members filing grievances rose while the filing rate of each long-standing member stayed flat, and from a parish association's minutes over thirty years, where the topics raised at meetings followed the ageing of the members who kept attending.

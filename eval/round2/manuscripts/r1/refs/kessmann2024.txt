@@ -1,0 +1,17 @@
+Kessmann, Ravi and Abeyratne-Voss, Liesl (2024). Do simulated respondents keep their groups apart? Subgroup fidelity in persona-conditioned language models. Journal of Computational Survey Research 6(2): 55-81.
+
+Abstract. Language models conditioned on respondent profiles are increasingly used to simulate survey samples. Most evaluations compare overall answer distributions. We ask whether simulated samples also reproduce the differences between groups that substantive research cares about. Using three models and 14 attitude items from a national election study, we find that simulated samples reproduce differences between partisan groups closely and consistently.
+
+1. Introduction. A simulated sample can match the overall distribution of an item and still fail to separate the groups within it, for example by giving every group the same answers. For most uses of survey data the group differences are the point. We therefore evaluate subgroup fidelity directly: for each grouping variable and item, we compare the sign and size of the gap between groups in the simulated and the human sample.
+
+2. Data and models. The human sample is the post-election wave of a national election study (n = 2,114). Profiles include party identification, age, education, gender and region. Each of three hosted models answered the 14 items for every profile with a persona prompt.
+
+3. Results.
+
+3.1 Partisanship. For all three models, the direction of the gap between supporters of the two largest parties was reproduced on 13 or 14 of the 14 items, and the simulated gaps correlated with the human gaps at r = 0.91 or above.
+
+3.2 Age and education. The picture for other grouping variables is different. The direction of the gap between the youngest and the oldest age band was reproduced on only 4 of the 14 items for the best model and on 3 for the other two. On all five items about trust in institutions, every model reversed the human age gap: in the human sample older respondents expressed more trust, and in every simulated sample they expressed less. Education gaps were reproduced in direction on 9 of 14 items, but their size was overstated by a factor of between two and four.
+
+4. Discussion. Persona-conditioned models appear to have learned the partisan structure of opinion, which is heavily represented in the text they were trained on, much better than its age structure. Researchers should not assume that a model which separates partisans will separate age groups. We recommend that any study using simulated samples for subgroup analysis report subgroup fidelity for each grouping variable separately, and that age comparisons from simulated samples, in particular on trust in institutions, not be used without validation against human data.
+
+5. Limitations. One election study, one country, 14 items; profiles did not include income.

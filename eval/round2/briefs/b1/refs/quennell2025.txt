@@ -1,0 +1,25 @@
+Quennell, Dario and Ines Marrowby. 2025. "Too Sure, Too Alike: Variance Compression and Dependence in Language-Model Respondents." Journal of Computational Social Inquiry 9(1): 33-58.
+
+Abstract
+
+A survey respondent's answer varies with circumstances the survey does not record; two respondents with the same age, sex and education often answer differently. Language-model respondents under the same persona vary much less. We measure this compression, examine whether it can be removed by raising the sampling temperature, and consider what it implies for statistical inference from silicon samples.
+
+Data
+
+We compared 20,000 silicon respondents from two hosted models with a probability survey of 2,600 adults on 18 items, using personas drawn one to one from the survey respondents.
+
+Findings
+
+Variance compression. The silicon standard deviation was below the human one on all 18 items, on average by 38%. "Don't know" and middle categories were rare: the share of "don't know" answers was under 1% for both models on every item, against 3% to 14% for humans.
+
+Temperature does not fix it. Raising temperature increased spread, but mostly by adding answers that were inconsistent with the same respondent's other answers rather than by reproducing human disagreement. At high temperature, test-retest agreement for the same persona fell below anything seen in human panels.
+
+Dependence. Silicon respondents are not independent draws. All of them come from the same model with the same parameters, and the persona changes only part of what drives the answer. Answers of two silicon respondents with different personas were more alike than answers of two randomly paired humans; the residual correlation, after removing persona effects, was about .30 on average. A model's systematic tendency on an item is shared by every respondent it produces.
+
+Implications for inference
+
+The usual standard error of a mean assumes independent observations, an assumption that the dependence reported above does not meet. We leave to future work how uncertainty in silicon estimates should be expressed.
+
+Discussion
+
+Compression and dependence have one source: the model gives a typical answer for a type of person. That makes silicon samples a poor guide to how much people disagree, and a possibly misleading guide to where the centre of opinion is whenever the model's idea of the typical answer is off.

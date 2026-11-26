@@ -1,0 +1,25 @@
+Ostrovica, J. (2018). What the research API gives you: sampling, deletion and the shape of platform data. Journal of Digital Trace Methods 2(3): 77-101.
+
+Abstract
+
+Researchers who study platforms rarely see everything. They see what an access route returns, and the route shapes the data. This article describes the three main kinds of research access offered by platforms in recent years (full-stream partner feeds, sampled academic feeds, and keyword or account filters) and sets out what each allows a researcher to claim.
+
+1. Full streams
+
+A full-stream feed returns every public item that exists at the time of retrieval. Even full streams miss items deleted before retrieval, so counts from them are lower bounds on what was posted.
+
+2. Sampled feeds
+
+Many academic tiers return a random sample of items, often one in ten. A uniform sample supports estimates of shares and rates, such as the share of replies that are hostile, with known sampling error. It does not support statements about totals or about individual threads unless counts are scaled by the inverse sampling rate, and it cannot recover the full structure of a thread, since most replies in any thread are missing. Papers that describe a sampled feed as giving "all replies" invite readers to treat counts as totals and threads as complete.
+
+3. Filtered feeds
+
+Keyword and account filters return items that match a rule. They support no statement about the platform as a whole, since the rule selects items by their content.
+
+4. Reporting
+
+We recommend that papers state the access route, the sampling rate where there is one, and the date of retrieval, and that claims be limited to what the route supports. A study of shares from a 10 percent uniform sample can make claims about shares in the sampled circles. It should not describe its corpus as the population of replies.
+
+5. Deletion
+
+Items deleted after retrieval remain in the researcher's copy. Researchers should check quoted items before publication, since many platforms' terms require that deleted items not be quoted, and since deletion is often a sign that the author no longer wants the item to be read.

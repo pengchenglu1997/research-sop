@@ -1,0 +1,21 @@
+Marchetti-Lowe, S. (2019). Counting as a social signal: engagement metrics and status competition in online conversation. Quarterly Review of Mediated Interaction 31(4): 402-428.
+
+Abstract
+
+Platforms display counts of likes, replies and shares as neutral facts about content. This essay argues that such counts work as signals of status and attention, and that their display changes what people do in a conversation. Drawing on studies of audience cues in face-to-face and broadcast settings, I propose that visible counts invite three behaviours: bandwagon participation, where people join a thread because others have; performance for the crowd, where repliers write for the audience the count implies rather than for the original poster; and status competition, where repliers try to win attention in a crowded thread.
+
+1. Counts as audience cues
+
+Studies of studio audiences and public meetings show that people speak differently when they believe many others are watching. Online, the count is often the only cue to audience size. A reply count of several hundred tells a newcomer that the thread is a stage.
+
+2. From performance to hostility
+
+Performance for a crowd need not be hostile. But where a thread is already contentious, a large audience rewards replies that take a side forcefully. The essay proposes that hostile replies should be more common in threads whose visible counts are high, holding the topic constant, and that removing the count should reduce hostility mostly through fewer late arrivals to large threads.
+
+3. Testable implications
+
+Three implications follow. First, hiding counts should reduce hostile replies more in threads that would otherwise have shown high counts. Second, the effect should appear among replies from members who did not take part in the thread's first hour. Third, effects should be weaker where members can infer audience size from other cues, such as the length of the reply list.
+
+4. Limits of the argument
+
+The account is a theory of mechanisms, not an estimate. It says nothing about the size of any effect, and it allows that other features of platforms, such as ranking, may matter more. Counts are one cue among many, and their removal may be partly offset when members scroll a long list of replies and see its length for themselves. Whether the display of counts matters in a given setting is an empirical question that the essay does not try to answer.

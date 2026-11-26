@@ -1,0 +1,21 @@
+Branwick, Ilse and Tomasz Oderwald. 2023. "Simulated Publics: How Closely Do Language-Model Respondents Track National Opinion Marginals?" Journal of Computational Social Inquiry 7(2): 101-128.
+
+Abstract
+
+Survey research is expensive and slow, and response rates continue to fall. A cheap alternative has been proposed: prompt a large language model with a demographic profile and record its answer to a survey question as if it were a respondent's. We call the resulting set of answers a simulated public. We test how closely simulated publics built from one hosted model track the weighted marginals of a national probability survey on 46 items about party preference, policy attitudes and confidence in national institutions.
+
+Design
+
+We drew 4,000 profiles from the joint distribution of age, sex, education, region of residence and party identification in the national census and party registers, and asked the model each survey item once per profile at temperature 1.0. We compared the simulated item means and full response distributions with the weighted national survey. Our main measures were the absolute difference in means, on the original response scale, and the total variation distance between distributions.
+
+Findings
+
+On 31 of 46 items, the simulated mean fell within 0.25 scale points of the survey mean. Agreement was best on items that are heavily debated in national media (party preference, immigration levels, taxation) and worst on items about specific institutions that receive little coverage, such as national audit and ombudsman offices. For confidence in national institutions, the simulated public reproduced the ranking of institutions closely (rank correlation .88), even where levels differed.
+
+Distributions agreed less well than means. The simulated public placed more mass on the modal category and less in the tails on almost every item; total variation distance exceeded .20 on 19 items whose means agreed well.
+
+Discussion
+
+We read our results as showing that a simulated public can recover the broad shape of national opinion on salient questions. We do not claim it can replace a survey. Two cautions follow from our data. First, agreement depends on how much has been written about a question: a model trained on public text reproduces the opinion climate of that text. Second, agreement on means hides disagreement in spread.
+
+We also note that our measure of success is agreement with a survey that already exists. A simulated public that agrees with last year's survey has not yet been shown to predict next year's, or to answer a question no survey has asked.

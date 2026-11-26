@@ -1,0 +1,20 @@
+Source: Plaitwork post by the verified organisational account @plaitwork_trust (Plaitwork Trust and Safety team)
+Item ID: pw-0012907
+Posted: 2025-03-03 08:00 (platform time)
+Captured: 2025-06-02 through the research API; status re-checked 2025-10-14 (visible)
+Account type in API metadata: organisation, verified
+
+Post text:
+
+Starting today, a group of circles is trying Quiet Counts. If your circle joined, you will not see reply numbers next to posts for the next few months. Nothing else changes: you can read and write replies as you always have. We want to know whether conversations feel calmer when the count is not the first thing you see. Moderators who asked for the pilot have the details in their inbox, and the Help Centre explains who can still see counts. Thank you to every moderator who volunteered their circle.
+
+Metadata returned with the post:
+- account_handle: @plaitwork_trust
+- account_display_name: Plaitwork Trust
+- account_verified: true
+- account_category: organisation
+- reply_count_at_capture: 1,204 (count visible to the research API)
+- circle: none (posted to the platform-wide announcements feed)
+
+Context note recorded at capture:
+This post is the platform's public announcement of the pilot. It names no circle and no member. It was posted to the announcements feed, which every account follows by default, and it was pinned to the top of that feed from 3 March to 17 March 2025. The research team stored the text exactly as returned by the API, without edits to spelling or punctuation, so that it can be quoted with the account handle under section 6.2 of the academic API terms.

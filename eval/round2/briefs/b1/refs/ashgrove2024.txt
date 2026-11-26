@@ -1,0 +1,23 @@
+Ashgrove, Nnenna and Ruben Pelletard. 2024. "Whose Opinions Does the Model Hold? Subgroup Misalignment in Silicon Samples." Proceedings of the Conference on Computation and Society 2024: 212-229.
+
+Abstract
+
+Silicon samples, sets of language-model answers produced under demographic personas, are often judged by how well they match a population's overall answers. Overall agreement can hide large disagreement for particular groups. We compare silicon samples from three hosted models with a national attitudes survey across 24 demographic subgroups and 30 items, and ask which groups the models represent well and which they represent badly.
+
+Data and method
+
+The human benchmark is a national survey of 9,800 adults with weights. For each subgroup (defined by age band, education, urban or rural residence, and income tercile, alone and in pairs), we drew personas matching the subgroup and compared the silicon distribution with the weighted human distribution in that subgroup. We report a misalignment score per subgroup: the mean, over items, of the total variation distance between silicon and human distributions. Because human subgroup estimates carry sampling error, we restricted the analysis to subgroups with at least 300 human respondents and report bootstrap intervals for the human side.
+
+Findings
+
+Misalignment was not spread evenly. All three models were closest to university-educated urban respondents aged 30 to 49 and furthest from rural respondents without post-secondary education and from respondents over 70. For the most poorly represented subgroup, the misalignment score was 2.4 times that of the best represented. The ordering of subgroups was similar across the three models, which suggests a shared cause in the text the models were trained on rather than a quirk of one model.
+
+Adding the persona did move answers in the expected direction: personas described as rural and older gave more conservative answers. But the movement was smaller than the real difference between groups. In effect the models gave each group a softened version of the national average, pulled toward the views of the groups most present in online text.
+
+Within-subgroup variation was also too small. Two human respondents with the same profile disagree often; two silicon respondents with the same persona rarely do.
+
+Discussion
+
+Our results caution against reporting only overall agreement. A silicon sample that matches the national mean can do so by averaging over groups it gets wrong in opposite directions. We recommend that any validation report subgroup-level agreement with intervals for the human benchmark.
+
+We do not examine geography below the urban-rural split. Our benchmark survey had too few respondents in any single region to support region-level comparison.

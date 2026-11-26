@@ -1,0 +1,25 @@
+Fenwright, A. and Marrok, I. (2024). Quoting the public: consent, deletion and searchability in research on social media posts. Ethics in Digital Research 6(1): 9-31.
+
+Abstract
+
+Social media research often quotes posts to show readers what a category means. Quotation brings benefits, since readers can judge the coding for themselves, and risks, since a verbatim quotation can be searched and traced to its author. This article reviews the guidance that research ethics boards and platform terms give on quotation and proposes a short set of practices.
+
+1. Searchability
+
+A verbatim quotation of more than a few words can usually be found by a search engine or by the platform's own search, and the result names the author. Paraphrase protects authors but costs the reader the evidence. For individual accounts, we recommend paraphrase where the exact wording is not needed, and verbatim quotation only where it is.
+
+2. Organisational accounts
+
+Posts by organisations, such as a platform's own announcements or a public agency's statements, raise different questions. They are written for the public, and their authors expect to be quoted. Most platform terms allow them to be quoted with the account's handle, and we see no ethical reason to anonymise them.
+
+3. Deletion
+
+Deletion is the clearest signal that an author no longer wants a post to be read. Several platforms' research terms forbid quoting deleted items. Even where terms are silent, we recommend checking every quoted item shortly before publication and removing quotations of items that have been deleted. A paper that states that quoted items were checked should report the date of the check and what it found.
+
+4. Hostile content
+
+Quotations of hostile replies carry a further risk. Authors of hostile replies may be targeted if they are traced, and the targets of the replies may be traced through the thread. We recommend paraphrase for hostile replies by individuals unless the argument depends on their exact wording.
+
+5. Practices
+
+We propose five practices: quote individuals only where wording matters; check every quoted item before publication; drop quotations of deleted items; quote organisational accounts freely where terms allow; and report all of this in the ethics statement.

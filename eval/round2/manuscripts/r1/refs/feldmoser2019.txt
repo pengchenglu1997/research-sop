@@ -1,0 +1,11 @@
+Feldmoser, Ilse (2019). Context in the Questionnaire: Order Effects and Their Uses. Brannock University Press. Chapter 4, "Sequence as information", pages 87-104.
+
+Questionnaire designers have long treated the order of questions as a nuisance to be randomised away. The evidence of the last three decades suggests a different view. Respondents do not answer each question as if it stood alone; they draw on what they have just been asked and what they have just said. In the words this chapter defends, answers to later questions are read in the light of earlier ones; the questionnaire is a conversation, not a list.
+
+Two consequences follow for practice. First, an order effect is not always an error. When a general question follows specific ones, respondents often answer the general question as a summary of the specific ones, and the summary may be the quantity the researcher wants. Second, the order that a fielded questionnaire used is part of the measurement. Any comparison with that questionnaire, whether a new mode, a translation or a split-ballot experiment, should keep the fielded order unless the order itself is under study.
+
+4.2 Assimilation and contrast. When an earlier question brings to mind information that respondents then use in a later judgment, answers to the later question move towards the earlier one (assimilation). When respondents take the earlier question to have covered something and exclude it from the later judgment, answers move away (contrast). Which of the two appears depends on whether the earlier item is read as part of the later one or as separate from it.
+
+4.3 Size of effects. Order effects are larger for attitude items than for factual items, larger when items share a topic, and larger among respondents with less settled views on the topic. In split-ballot experiments on national samples, order effects on single attitude items commonly reach a tenth to a fifth of a scale point on five-point items and occasionally more.
+
+4.4 Practice. Designers should keep related items together when the summary reading is wanted, separate them when it is not, and document the fielded order so that later comparisons can reproduce it.

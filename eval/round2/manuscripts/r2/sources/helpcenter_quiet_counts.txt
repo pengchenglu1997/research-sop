@@ -1,0 +1,27 @@
+Source: Plaitwork Help Centre, article "Quiet Counts in your circle"
+Path: help/quiet-counts
+Captured: 2025-06-02 (page last updated 2025-03-03); status re-checked 2025-10-14 (visible)
+
+Quiet Counts in your circle
+
+Some circles are trying a new way of showing conversations. In circles that have joined the Quiet Counts pilot, the number of replies under a post is no longer shown next to the post in the circle feed or on the post page.
+
+Who can still see the count?
+
+Reply counts are hidden from members viewing the post; the post's author and circle moderators continue to see the count in their own view. The replies themselves are not hidden. Anyone can open a post and read every reply in the usual order.
+
+Why are we doing this?
+
+We have heard from members that a large reply count can draw people into a thread because it looks like the place where something is happening, and that the busiest threads are not always the friendliest. We want to learn whether conversations feel different when the count is not front and centre. We are not changing how replies are ranked, how notifications work or how moderators review reports.
+
+Which circles are in the pilot?
+
+Moderators of a circle could ask for their circle to join the pilot during February 2025. The pilot started on 3 March 2025 and was switched on gradually over about a day and a half. Circles that did not ask to join keep the usual display.
+
+Can I turn it off?
+
+Not during the pilot. Moderators can leave the pilot by writing to the Trust team, and their circle will go back to the usual display within a week.
+
+What happens next?
+
+We will share what we learn with circle moderators. If the pilot goes well we may offer Quiet Counts to more circles later in the year.

@@ -1,0 +1,251 @@
+reply_id,subforum,warmth,specificity,follow_through
+r106436,Dialysis,1,1,2
+r119388,Newly diagnosed,2,0,0
+r119476,Diet and fluids,2,1,2
+r124139,Dialysis,1,2,2
+r125108,Transplant,1,1,1
+r127096,Dialysis,3,1,1
+r132046,Living with CKD,0,1,1
+r134639,Diet and fluids,2,2,0
+r134790,Diet and fluids,1,1,0
+r136453,Dialysis,3,3,3
+r143427,Newly diagnosed,2,2,0
+r144405,Dialysis,2,1,1
+r146239,Diet and fluids,1,0,1
+r152862,Transplant,2,0,1
+r155011,Newly diagnosed,3,2,1
+r163155,Living with CKD,2,1,1
+r164584,Diet and fluids,0,0,0
+r167602,Diet and fluids,3,2,1
+r169531,Diet and fluids,1,0,2
+r170114,Transplant,2,1,2
+r172879,Newly diagnosed,1,3,1
+r180981,Living with CKD,3,3,1
+r185888,Newly diagnosed,1,2,1
+r190643,Living with CKD,1,1,1
+r201527,Diet and fluids,2,0,0
+r203171,Newly diagnosed,1,3,1
+r203578,Living with CKD,1,3,0
+r205390,Transplant,1,1,1
+r208485,Newly diagnosed,2,3,1
+r208858,Newly diagnosed,0,1,1
+r217970,Diet and fluids,1,0,1
+r221581,Transplant,1,2,1
+r229502,Newly diagnosed,0,1,3
+r231473,Transplant,2,1,1
+r233079,Transplant,1,0,0
+r234741,Dialysis,1,1,0
+r247779,Living with CKD,3,1,2
+r259493,Dialysis,3,1,0
+r266614,Transplant,0,2,2
+r267938,Newly diagnosed,0,1,2
+r273028,Dialysis,0,1,1
+r279367,Living with CKD,2,1,0
+r280655,Living with CKD,3,3,0
+r281233,Transplant,0,1,2
+r281665,Diet and fluids,1,0,2
+r284450,Newly diagnosed,2,3,3
+r290746,Transplant,1,2,2
+r302012,Dialysis,2,3,2
+r308896,Transplant,2,1,0
+r311069,Living with CKD,3,3,0
+r313663,Dialysis,2,2,2
+r313808,Diet and fluids,0,1,1
+r314885,Newly diagnosed,3,0,1
+r319867,Dialysis,0,1,1
+r324717,Transplant,0,0,1
+r325730,Newly diagnosed,0,0,0
+r333781,Newly diagnosed,0,2,0
+r334704,Dialysis,0,1,2
+r335486,Newly diagnosed,0,1,1
+r337103,Diet and fluids,0,0,0
+r343986,Living with CKD,3,2,1
+r346466,Dialysis,3,0,2
+r346862,Diet and fluids,1,1,1
+r349899,Newly diagnosed,2,2,1
+r363720,Dialysis,2,1,1
+r365117,Newly diagnosed,3,1,0
+r371679,Diet and fluids,0,0,0
+r375114,Living with CKD,1,0,0
+r378825,Dialysis,1,2,0
+r380905,Newly diagnosed,3,3,0
+r380971,Transplant,2,0,2
+r382695,Diet and fluids,3,3,2
+r386163,Newly diagnosed,3,2,0
+r387861,Newly diagnosed,1,1,1
+r388438,Newly diagnosed,2,0,1
+r389648,Dialysis,2,0,1
+r397187,Transplant,0,0,1
+r402420,Newly diagnosed,1,1,0
+r404625,Newly diagnosed,3,0,1
+r406893,Transplant,0,2,0
+r409295,Diet and fluids,0,0,2
+r414765,Diet and fluids,1,2,1
+r424168,Transplant,2,0,2
+r426460,Transplant,0,0,3
+r433401,Newly diagnosed,2,1,2
+r438173,Dialysis,3,3,3
+r439810,Dialysis,2,1,0
+r441182,Diet and fluids,2,0,0
+r443774,Diet and fluids,2,1,1
+r447264,Newly diagnosed,0,2,0
+r452050,Newly diagnosed,1,0,0
+r455053,Living with CKD,0,0,0
+r455081,Transplant,3,1,1
+r456684,Dialysis,2,2,0
+r457714,Newly diagnosed,1,0,1
+r462718,Diet and fluids,2,2,2
+r466773,Transplant,3,1,2
+r466857,Diet and fluids,2,2,1
+r473439,Transplant,0,1,0
+r477537,Newly diagnosed,2,1,1
+r485105,Dialysis,0,0,0
+r486911,Diet and fluids,3,1,1
+r489561,Newly diagnosed,1,3,0
+r498388,Living with CKD,2,3,1
+r503079,Newly diagnosed,0,1,1
+r505341,Dialysis,0,3,0
+r511364,Transplant,3,1,2
+r511967,Dialysis,1,2,1
+r513812,Dialysis,2,0,0
+r515116,Living with CKD,1,2,0
+r524653,Transplant,0,1,1
+r527734,Living with CKD,1,3,1
+r528231,Dialysis,1,2,1
+r531702,Living with CKD,2,3,2
+r532645,Transplant,0,2,0
+r536017,Living with CKD,2,2,2
+r536020,Newly diagnosed,1,1,1
+r540084,Living with CKD,3,1,1
+r542013,Living with CKD,2,1,0
+r543272,Diet and fluids,3,2,0
+r548351,Diet and fluids,3,1,2
+r551443,Newly diagnosed,2,2,2
+r552266,Living with CKD,1,0,2
+r556609,Transplant,0,0,1
+r558170,Dialysis,2,2,2
+r559600,Newly diagnosed,3,1,1
+r566981,Living with CKD,2,1,1
+r574916,Dialysis,1,2,1
+r583069,Living with CKD,1,0,0
+r583477,Newly diagnosed,0,2,1
+r583584,Newly diagnosed,1,3,2
+r584821,Dialysis,3,1,0
+r585032,Living with CKD,2,2,1
+r596342,Living with CKD,1,1,1
+r606845,Transplant,2,1,0
+r607932,Transplant,3,1,1
+r609790,Living with CKD,3,0,2
+r618472,Transplant,0,0,0
+r619913,Dialysis,1,2,2
+r626894,Transplant,0,1,0
+r631582,Dialysis,2,2,1
+r636595,Newly diagnosed,3,1,3
+r639314,Living with CKD,1,2,1
+r643853,Transplant,3,2,1
+r647249,Living with CKD,1,1,0
+r653068,Dialysis,2,0,1
+r653407,Diet and fluids,1,2,1
+r659712,Dialysis,2,2,1
+r669699,Living with CKD,1,2,1
+r671138,Diet and fluids,1,2,2
+r671737,Living with CKD,1,1,0
+r674242,Newly diagnosed,1,0,0
+r674813,Living with CKD,1,2,3
+r676371,Transplant,0,0,2
+r682134,Transplant,0,1,0
+r683276,Diet and fluids,3,0,1
+r683375,Transplant,1,1,0
+r684387,Newly diagnosed,2,3,0
+r684949,Dialysis,0,3,1
+r686582,Diet and fluids,2,1,3
+r693307,Dialysis,1,0,1
+r698599,Living with CKD,0,0,2
+r700804,Living with CKD,2,0,1
+r702743,Newly diagnosed,1,2,1
+r706900,Dialysis,2,1,2
+r707626,Newly diagnosed,2,0,1
+r711468,Living with CKD,3,0,2
+r719319,Transplant,1,0,0
+r729752,Transplant,2,0,1
+r738377,Newly diagnosed,1,2,2
+r738691,Dialysis,1,1,1
+r740483,Newly diagnosed,1,1,0
+r744076,Dialysis,2,0,2
+r749389,Living with CKD,2,0,1
+r749915,Newly diagnosed,1,2,1
+r754437,Transplant,2,0,1
+r755943,Newly diagnosed,0,1,1
+r764569,Diet and fluids,2,3,0
+r766140,Newly diagnosed,3,2,1
+r769215,Dialysis,1,2,1
+r769567,Dialysis,3,1,1
+r774837,Diet and fluids,2,2,2
+r782286,Newly diagnosed,1,1,1
+r786231,Transplant,0,0,0
+r788779,Diet and fluids,1,2,0
+r798030,Living with CKD,3,1,1
+r799179,Diet and fluids,0,1,2
+r801523,Transplant,0,2,0
+r813336,Newly diagnosed,2,0,1
+r822816,Diet and fluids,1,1,1
+r825683,Newly diagnosed,0,1,2
+r826839,Dialysis,0,1,0
+r828585,Diet and fluids,0,0,0
+r829703,Newly diagnosed,0,3,2
+r830606,Diet and fluids,0,1,2
+r832554,Dialysis,3,3,1
+r835528,Newly diagnosed,2,1,2
+r836064,Dialysis,0,1,0
+r837356,Diet and fluids,0,0,1
+r838854,Living with CKD,3,2,0
+r840428,Newly diagnosed,2,1,1
+r840522,Living with CKD,0,1,3
+r848579,Living with CKD,2,1,1
+r850109,Dialysis,2,1,2
+r854443,Living with CKD,2,3,3
+r855425,Newly diagnosed,1,1,0
+r857843,Living with CKD,2,3,2
+r858029,Transplant,2,1,2
+r861529,Dialysis,0,0,0
+r871063,Newly diagnosed,2,2,0
+r878915,Living with CKD,1,0,1
+r883725,Living with CKD,0,1,1
+r885803,Dialysis,1,1,1
+r890553,Diet and fluids,2,2,3
+r890830,Newly diagnosed,2,1,2
+r892739,Newly diagnosed,2,1,1
+r896565,Dialysis,2,2,2
+r896694,Diet and fluids,2,2,0
+r899411,Diet and fluids,2,0,0
+r899666,Transplant,2,1,0
+r901944,Newly diagnosed,0,1,1
+r907809,Transplant,2,1,2
+r911773,Diet and fluids,3,0,0
+r920517,Transplant,3,2,2
+r925236,Living with CKD,1,2,1
+r930048,Newly diagnosed,0,0,0
+r930469,Dialysis,0,2,0
+r934198,Living with CKD,1,1,1
+r944845,Newly diagnosed,0,3,0
+r948261,Transplant,3,2,0
+r953424,Transplant,0,0,0
+r959002,Diet and fluids,0,3,2
+r962590,Transplant,1,1,2
+r963772,Transplant,0,1,1
+r965561,Dialysis,0,2,0
+r966047,Dialysis,1,1,3
+r966345,Diet and fluids,1,2,3
+r969037,Transplant,2,1,1
+r970188,Living with CKD,2,2,2
+r970799,Transplant,2,1,0
+r972071,Dialysis,3,2,1
+r972635,Diet and fluids,1,1,1
+r977947,Diet and fluids,3,1,1
+r978379,Newly diagnosed,0,2,1
+r981244,Newly diagnosed,3,2,2
+r982826,Transplant,0,3,1
+r983886,Living with CKD,1,1,1
+r990801,Dialysis,1,1,2
+r993564,Newly diagnosed,2,3,3
+r997735,Diet and fluids,1,0,1

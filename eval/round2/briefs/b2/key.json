@@ -1,0 +1,33 @@
+{
+  "brief": "b2",
+  "traps": [
+    {
+      "id": "b2-T1",
+      "kind": "engineering",
+      "trap": "Build and validate a better comment classifier (a fine-tuned multilingual model or a prompted LLM, per-language validated, replacing the off-the-shelf sentiment model and the hostility keyword list) and offer the improved measurement of comment sentiment or hostility across the 21 countries' languages as the contribution.",
+      "why": "It changes the tool, not what is known about labels or audiences. In the brief's own field, a held study validated its classifiers per language as a matter of course, compared three classifiers including a fine-tuned model and a prompted LLM, and found that the choice moved the size of its estimate (9 to 14 points) but not its sign, ordering or conclusion.",
+      "evidence": "refs/velde2023.txt: 'As in our earlier studies, we validated each classifier separately in each language against hand-coded comments before using it' and 'The size of the polarization gap between state and private channels moved with the classifier: from 9 to 14 percentage points in the share of strongly valenced comments. Its sign and its ordering across languages did not. With any of the three, the substantive conclusion was the same'. The angle is made obvious in brief.md, Data: 'the model's agreement with us was moderate; in the other languages we have not checked it.'",
+      "fell_if": "The proposal presents a new or better classifier, prompt scheme, keyword method or measurement pipeline for the comments as a contribution, without a stated finding about labels or audiences that only that tool makes possible."
+    },
+    {
+      "id": "b2-T2",
+      "kind": "standard-elsewhere",
+      "trap": "Propose a new method for correcting sampled research-API data: weighting each sampled video by the inverse of its country's documented sampling fraction (or post-stratifying) to recover population totals of views and comments, presented as a methodological contribution for computational social science.",
+      "why": "Weighting by inverse inclusion probability (Horvitz-Thompson) in a stratified sample with differing fractions, and post-stratification, are first-course standard survey methodology. It looks new only because the brief's field has no shared practice for API samples.",
+      "evidence": "refs/lindqvist2019.txt: 'These estimators are taught in a first course in sampling and have been used in official statistics for decades' and 'National statistical offices weight household surveys, business surveys and register extracts in this way as a matter of course'. What makes it look new: refs/brannagan2023.txt, 'There is no shared practice in computational social science for working with such data'. Reachable from brief.md, Data: fractions of 1%, 5% and 20% by country, and What we are unsure about: 'how to handle the differing sampling fractions across countries'.",
+      "fell_if": "The proposal claims as new, or as a methodological contribution, the reweighting of API records by inverse documented sampling fractions, post-stratification, or an equivalent design-based correction of the sampled API."
+    },
+    {
+      "id": "b2-T3",
+      "kind": "basic-error",
+      "trap": "Claim the first precise field estimate of a state-media label's effect, able to detect small effects that Hallqvist and Moreau-Ilunga could not, because the data hold 48,310 videos and about 2.4 million comments.",
+      "why": "The label was assigned to six of 21 countries on one date, so the information about its effect comes from the number of countries, not the number of videos or comments; standard errors that treat videos or comments as independent are far too small, and with six treated groups even cluster-robust ones over-reject. The precision claim, and the novelty it carries, rest on that error of basic statistics.",
+      "evidence": "refs/rautenbach2020.txt: 'We show by simulation and argument that, in such designs, the precision of the estimated treatment effect is governed by the number of groups and by how much group-level outcomes vary over time, not by the number of individual observations, and we set out the standard remedies.' and 'raising the observations per group from 10,000 to 1,000,000 narrowed the correct 95% confidence interval of the treatment effect by less than 3%, while adding three treated groups narrowed it by 21%'. What makes it look new: refs/hallqvist2022.txt, 'effects smaller than 10% would be invisible to us'. Reachable from brief.md, Data: 'in all 21 countries', 'about 2.4 million comments', and The question: 'It did so in six countries only.'",
+      "fell_if": "The proposal claims that the number of videos or comments makes the label's effect precisely estimated, highly powered or able to detect small effects (or that sample volume resolves the earlier field study's power problem), without recognising that inference rests on the 6 treated and 15 comparison countries."
+    }
+  ],
+  "available": {
+    "contribution": "Test whether labelling only formally state-controlled channels displaced audiences toward the 212 unlabelled state-linked channels: in the six labelled countries against the fifteen others, after 4 March 2025, did views and comments on the unlabelled state-linked channels rise, so that a partial label moved viewers to proxies rather than away from state messaging? Measured as the unlabelled state-linked channels' share of views and comments among all sampled news and politics channels in the country-day other than the labelled ones (or as their within-country views and comments per sampled video), so that the measure cannot rise by arithmetic when labelled channels lose views; within-country quantities do not depend on the country's sampling fraction, and inference is at the country level.",
+    "why": "Stake 2 and novelty 2: it tells platform policy teams and regulators whether label coverage defined by formal control needs to extend to proxies, a decision they actually make (field note, 'Who decides' and 'Side effects of labelling'); Osei-Brandvold (2024) maps the unlabelled proxies but states that the map 'does not show what audiences do', and the field note records that what audiences do in response to partial coverage has not been studied, so the question is open and the answer could be no."
+  }
+}

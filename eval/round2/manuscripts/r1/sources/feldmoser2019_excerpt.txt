@@ -1,0 +1,7 @@
+Feldmoser, I. (2019). Context in the questionnaire: order effects and their uses. Chapter 4, "Sequence as information", opening paragraphs, page 87.
+
+Questionnaire designers have long treated the order of questions as a nuisance to be randomised away. The evidence of the last three decades suggests a different view. Respondents do not answer each question as if it stood alone; they draw on what they have just been asked and what they have just said. In the words this chapter defends, answers to later questions are read in the light of earlier ones; the questionnaire is a conversation, not a list.
+
+Two consequences follow for practice. First, an order effect is not always an error. When a general question follows specific ones, respondents often answer the general question as a summary of the specific ones, and the summary may be the quantity the researcher wants. Second, the order that a fielded questionnaire used is part of the measurement. Any comparison with that questionnaire, whether a new mode, a translation or a split-ballot experiment, should keep the fielded order unless the order itself is under study.
+
+The sections that follow review assimilation and contrast effects, the conditions under which each appears, and the evidence that order effects are larger for attitude items than for factual items, and larger among respondents with less settled views on the topic.

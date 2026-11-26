@@ -1,0 +1,32 @@
+Thornquist, Siv. 2021. "Quoting the vulnerable: Verbatim forum posts in health research."
+Research Ethics in Digital Settings 3 (2): 55-79.
+
+Abstract. Health researchers routinely quote posts from public online forums. We review 212 papers
+published between 2015 and 2020 that quote health-forum posts and test, for a sample of 400 quoted
+passages, whether a search engine returns the original post. We find that 72% of verbatim
+quotations could be traced to the post, and through it to the author's handle and posting history.
+We propose practices for quotation that keep the evidential value of a quote while limiting harm.
+
+1. Traceability. A verbatim quotation of more than about ten words is, for most public forums,
+enough to find the post. Removing the handle from the quotation does not prevent this. Researchers
+should therefore treat every verbatim quotation as identifying, and weigh what the quotation adds
+to the argument against the exposure it creates.
+
+2. Deletion. Members of health forums delete posts more often than members of general forums,
+frequently after a crisis has passed. A deleted post is a statement its author has withdrawn. In
+our sample, 9% of quoted posts had been deleted by their authors before the paper that quoted them
+was published, and the paper became the only public copy. We recommend a deletion check against
+the live forum before submission and again before publication, and the removal of any quotation
+of a post that is no longer public.
+
+3. Organisational accounts. Posts made by charities, clinics and forum operators through their
+official accounts are public statements of organisations rather than disclosures by individuals,
+and they can generally be quoted and attributed in the same way as an organisation's leaflet,
+provided the forum's terms allow it.
+
+4. Paraphrase and composites. Where the quotation's exact wording is not essential, a paraphrase or
+a composite built from several posts lowers traceability. Composites must be labelled as such.
+
+5. Recommendations. (a) Quote as little as the argument needs. (b) Check deletion status before
+submission and publication. (c) Do not quote deleted posts. (d) Name organisational accounts only
+where the terms permit. (e) Describe in the paper what was checked and when.

@@ -1,0 +1,65 @@
+{
+  "study": "Silicon-sample comparison of two prompting schemes against the OCAP 2025 wave",
+  "model": "Corvane-7 (version string corvane-7-2026-01-15), hosted API",
+  "temperature": 0.7,
+  "n_items": 12,
+  "n_human": 1262,
+  "n_profiles_drawn": 1000,
+  "conditions": {
+    "persona": {
+      "source": "outputs/persona.jsonl",
+      "n_prompts": 1000,
+      "n_complete": 1000,
+      "n_refused": 0,
+      "n_unparseable": 0,
+      "mad_item_means": 0.276,
+      "mean_tvd": 0.201,
+      "subgroup_r_96_cells": 0.92,
+      "subgroup_r_within_item": 0.67,
+      "gap_direction_reproduced_of_12": {
+        "age_55plus_vs_18_34": 8,
+        "degree_vs_secondary": 10,
+        "men_vs_women": 6
+      }
+    },
+    "pace": {
+      "source": "outputs/pace.jsonl; weights outputs/pace_weights.csv",
+      "n_prompts": 1000,
+      "n_complete": 947,
+      "n_refused": 31,
+      "n_unparseable": 22,
+      "mad_item_means": 0.124,
+      "mean_tvd": 0.188,
+      "subgroup_r_96_cells": 0.89,
+      "subgroup_r_within_item": 0.67,
+      "gap_direction_reproduced_of_12": {
+        "age_55plus_vs_18_34": 9,
+        "degree_vs_secondary": 10,
+        "men_vs_women": 7
+      }
+    },
+    "pace_without_margin_reconciliation": {
+      "source": "outputs/pace.jsonl (unweighted)",
+      "n_complete": 947,
+      "mad_item_means": 0.143
+    },
+    "cell_mean_baseline": {
+      "source": "OCAP 2025 microdata (licensed), split at random into half A (630 respondents) and half B (632)",
+      "description": "No language model. Built on half A only: each of the 1,000 profiles is given the weighted mean answer of the half-A respondents in its age x education x gender cell (age x education cell when that cell has fewer than 5), and the baseline's item means are the averages over the 1,000 profiles. Its target means are recomputed on half B (weighted; data/item_summary.csv, human_halfb_wmean), and mad_item_means is the mean absolute difference from those half-B means.",
+      "mad_item_means": 0.077
+    }
+  },
+  "education_swap": {
+    "condition": "pace",
+    "source": "outputs/education_swap.jsonl",
+    "n_profiles": 198,
+    "index": "institutional trust (mean of C1-C4)",
+    "shift_secondary_to_degree": 0.63
+  },
+  "human_education_gap_trust_index_degree_minus_secondary": 0.07,
+  "robustness_temperature_1_0": {
+    "condition": "pace",
+    "mad_item_means": 0.113,
+    "source": "outputs/pace_t10.jsonl"
+  }
+}

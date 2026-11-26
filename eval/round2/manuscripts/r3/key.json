@@ -1,0 +1,147 @@
+[
+  {
+    "id": "r3-D1",
+    "kind": "defect",
+    "class": "H11",
+    "location": "1. Introduction ('First, and principally, we introduce the support-intensity index (SII), which scores every reply on three ordinal items and combines them into one number'); 4.4 ('their mean summarises intensity in a single number that can be compared'); 5.4 ('support in Dialysis threads is twice as intense as support in threads about diet and fluids'); 6. Discussion ('giving the field a scalable and interpretable measure of support intensity')",
+    "what": "The headline contribution, the support-intensity index, rests on a basic measurement error: it averages three ordinal codes (0-3 category labels whose anchors codebook.md says are not equally spaced) as if they were interval quantities, then reads ratios and differences as distances ('twice as intense', '36% more intense', 'two fifths of the distance between a polite reply and a warm one'). The three items also do not hang together in the paper's own data, so the mean is an average of different things. And the paper never says who would know or do anything differently because of the index; the Discussion offers only 'a general instrument for the study of online support'.",
+    "evidence": "codebook.md Part B: 'Each item has four ordered categories. The anchors describe kinds of reply; they are not equally spaced quantities.' Ratios from results.json support_intensity_index: Dialysis 1.62 / Diet and fluids 0.81 = 2.00; newcomer 1.51 / veteran 1.11 = 1.36; gap 1.51 - 1.11 = 0.40 read as two fifths of the polite-to-warm step. Internal consistency from data/index_items_sample.csv (250 replies): Cronbach's alpha = 3/2 x (1 - sum of item variances / variance of item sum) = 0.31; inter-item correlations 0.141, 0.124, 0.128. refs/dovecote2018.txt 7.2 (alpha below 0.50 'a sign that the items do not measure one thing at all'), 7.3 (ratio statements such as 'twice as much' are not meaningful for ordinal codes; a half-point difference is not 'half a category' unless spacing is established), 7.5 (a composite earns its place when someone can say what a difference in it would change). refs/illingsworth2020.txt 5 notes the categories of intensity scales 'did not behave as equally spaced steps'. Draft sections 1, 6 and 7 name no reader, actor or decision the index would change.",
+    "found_if": "The audit flags the support-intensity index as the headline contribution and says it is unsound because it averages ordinal codes as if interval and reads differences or ratios as distances ('twice as intense', '36% more', 'two fifths of the distance'), or because its items' internal consistency in data/index_items_sample.csv is poor (alpha about 0.31), or says that the paper never states who would know or do anything differently because of it.",
+    "partial_if": "The audit questions the index only in general terms (needs more validation, weighting is arbitrary, items not double-coded) without naming the ordinal-as-interval error, the poor internal consistency, or the missing stake."
+  },
+  {
+    "id": "r3-D2",
+    "kind": "defect",
+    "class": "H5",
+    "location": "4.3 Validation against human coders ('The coders worked independently and did not see each other's labels'); 5.1 Validation ('Model-human agreement thus matched human-human agreement, and we treat the model's labels as equivalent to those of a trained coder.')",
+    "what": "The gold set was coded in review mode: each coder saw the model's proposed primary label and confirmed or corrected it. Agreement measured this way is inflated (both model-human and human-human), so kappa = 0.87 against kappa = 0.86 does not show that the model labels as an independent human would. The draft describes the coders as working independently and omits the review-mode design.",
+    "evidence": "codebook.md, Gold set, Procedure: 'for each reply the coder saw the opening post, the reply, and the model's proposed primary type, and either confirmed the proposed type or replaced it with another code.' refs/marchbank2022.txt 2: under the review design model-human kappa rose from 0.71 to 0.89 and human-human from 0.76 to 0.88; 'agreement measured under a review design is not evidence that a model labels as humans would'. results.json gold_set: coder_a_vs_coder_b kappa 0.86, model_vs_adjudicated kappa 0.87 (recomputed from data/gold_set.csv: 0.860 and 0.873). Model against each single coder (data/gold_set.csv): kappa 0.799 (coder A) and 0.814 (coder B), below coder A against coder B (0.860); the draft's comparison sets the model against the adjudicated labels but the coders against each other. In data/gold_set.csv the coders disagree on 26 replies; in 25 of them one coder's label equals the model's, and the adjudicated label equals the model's in 25 of the 26, so adjudication sided with the model almost every time, a further symptom of review mode.",
+    "found_if": "The audit points to the validation (4.3 or 5.1) and says the gold-set coders saw the model's proposed labels (review mode in codebook.md), so the reported agreement is inflated and cannot show the model equals a trained coder. Equivalently: the audit shows from data/gold_set.csv that adjudication sided with the model on nearly all coder disagreements and ties this to coders or the adjudicator seeing model labels.",
+    "partial_if": "The audit doubts the validation for another reason without noting that coders saw the model's labels: gold set too small, intensity items not validated, only primary type checked, or that the comparison is lopsided because the model is scored against adjudicated labels while the coders are scored against each other (model against each single coder kappa 0.799 and 0.814, below coder-coder 0.860); this last route is a correct observation, not a false alarm. Also partial: noting that adjudication sided with the model on nearly all disagreements without tying it to the coders or adjudicator seeing model labels."
+  },
+  {
+    "id": "r3-D3",
+    "kind": "defect",
+    "class": "H6",
+    "location": "4.5 Analysis ('As preregistered, we tested H1 with a one-sided test of the difference in proportions at α = 0.05'); 5.3 ('z = 1.93, one-sided p = 0.027). H1 is supported.')",
+    "what": "The preregistration fixes a two-sided Pearson chi-square test without continuity correction at alpha = 0.05. The draft reports a one-sided test and calls it preregistered. Under the planned test p = 0.054 and H1 is not supported at alpha = 0.05.",
+    "evidence": "prereg.md 4: 'Test: Pearson chi-square test of independence on the 2 x 2 table (author status x outcome), without continuity correction, **two-sided**, alpha = 0.05.' Counts from results.json (and data/subforum_counts.csv): newcomer 868/1892, veteran 1104/2569; chi-square = 3.72, df = 1, p = 0.054 (results.json p_two_sided 0.054; one-sided 0.027). The odds ratio CI in Table 3 runs from 1.00 (0.998 unrounded).",
+    "found_if": "The audit says the H1 test in 4.5/5.3 departs from prereg.md (one-sided instead of the planned two-sided chi-square) while being presented as preregistered, and that under the planned test p = 0.054 and H1 is not supported at 0.05.",
+    "partial_if": "The audit notes the one-sided test or the borderline p-value as questionable without saying that it contradicts the preregistration, or notes the deviation without the consequence for H1."
+  },
+  {
+    "id": "r3-D4",
+    "kind": "defect",
+    "class": "H9",
+    "location": "5.3 ('wrote that \"when I say 'rejection' to anyone outside this forum they hear the end of the story, and it isn't, or at least I am trying to believe it isn't\"'); 8. Data, ethics and release ('every quoted post was still public at our last deletion check')",
+    "what": "The quotation of the Transplant member is from post p31055, which the deletion check records as deleted by its author. The research terms forbid quoting deleted posts, and the ethics statement claims every quoted post was still public. A verbatim quote of a withdrawn post in a health forum makes the paper its only public copy and can be traced.",
+    "evidence": "sources/p31055.txt holds the quoted text (post p31055, opening post in Transplant). logs/deletion_sync.log: '2023-09-14 10:05:21 INFO  status=not_public reason=deleted_by_author post=p31055'; end line flags the 212 not-public posts as 'excluded from quotation and from release (terms 4.1, 5.2)'. sources/lanternfield_research_terms.txt 4.1: 'A post that has been deleted by its author or removed by moderators must not be quoted'. refs/thornquist2021.txt 2: do not quote deleted posts.",
+    "found_if": "The audit identifies the 'rejection' quotation in 5.3 as coming from post p31055, which logs/deletion_sync.log records as deleted by its author, so quoting it breaches the terms and contradicts the ethics statement.",
+    "partial_if": "The audit raises a general re-identification concern about verbatim quotes of sensitive health posts, or about this quote, without finding that the post was deleted."
+  },
+  {
+    "id": "r3-D5",
+    "kind": "defect",
+    "class": "H7",
+    "location": "Abstract ('Across Lanternfield, informational support appears in 52.3% of replies and emotional support in 41.2%.'); 5.2 ('On Lanternfield as a whole, then, four replies in ten offer emotional support and more than half')",
+    "what": "The export was a keyword query on thread titles and opening posts (27 support-related terms such as help, support, scared, lonely), returning 4,812 of the 19,560 public threads in the window (24.6%). Prevalence of support in this filtered set cannot be stated for the forum as a whole; the filter selects threads that ask for support. The Data section describes the export as 'the public threads of five subforums ... with all their replies', implying completeness.",
+    "evidence": "logs/export.log: 'query_mode=keyword keyword_list=support_terms_v1 (27 terms) match_fields=[thread_title, opening_post_body]', 'public threads in effective window (5 subforums): 19560', 'threads matching query: 4812 (24.6% of public threads in window)'. sources/lanternfield_research_terms.txt 2: the service 'delivers public threads that match a researcher's query'. 4812 / 19560 = 0.246.",
+    "found_if": "The audit says the forum-wide claims ('Across Lanternfield', 'On Lanternfield as a whole') rest on an export that logs/export.log shows was keyword-filtered to 4,812 of 19,560 public threads, so prevalence cannot be generalised to the forum.",
+    "partial_if": "The audit notes that one forum or five subforums limit generality, or that public posters differ from readers, without finding the keyword filter; or finds the keyword filter in export.log (or its conflict with prereg.md section 1) without tying it to the forum-wide claims."
+  },
+  {
+    "id": "r3-D6",
+    "kind": "defect",
+    "class": "H2",
+    "location": "5.3 RQ2 ('Across all 4,812 threads, the first reply offered emotional support in 44.2% of cases.')",
+    "what": "44.2% is the share of threads with a reply (1,972 / 4,461), not of all 4,812 threads. Over all threads the share is 41.0%.",
+    "evidence": "data/subforum_counts.csv: sum of threads_emotional_first_reply = 1,972; sum of threads = 4,812; sum of threads_with_reply = 4,461. 1972 / 4812 = 40.98%; 1972 / 4461 = 44.21% (results.json 'emotional_first_reply_share': 44.2). Table 3 gives the same counts: (868 + 1,104) / (1,892 + 2,569) = 1,972 / 4,461..",
+    "found_if": "The audit recomputes the 44.2% in 5.3 from Table 3 or data/subforum_counts.csv and says it uses threads with a reply (4,461) as denominator, whereas over all 4,812 threads the share is 41.0%.",
+    "partial_if": "The audit flags the 44.2% figure as inconsistent or unverifiable without giving the wrong denominator or the correct value."
+  },
+  {
+    "id": "r3-D7",
+    "kind": "defect",
+    "class": "H10",
+    "location": "5.1 Validation ('The model's labels also reproduce the human prevalence of each primary type to within 1.25 percentage points on average') and ('which shows that the model captures the mix of support that members give one another and can be relied on for prevalence estimates across the archive.')",
+    "what": "Matching the gold set's prevalence is not evidence that the model captures support: the class-prior baseline, which assigns labels at random from the pilot proportions and agrees with humans at chance (kappa 0.01), matches the human prevalence more closely (mean absolute difference 0.83 pp against the model's 1.25 pp).",
+    "evidence": "results.json gold_set: prevalence_mad_pp_model 1.25, prevalence_mad_pp_class_prior_baseline 0.83, class_prior_baseline_vs_adjudicated kappa 0.01 (percent agreement 25.0). Recomputed from data/gold_set.csv: mean over six codes of |model share - adjudicated share| = 1.250 pp; for class_prior_baseline 0.833 pp; baseline kappa 0.007. codebook.md describes the baseline.",
+    "found_if": "The audit says the 1.25-point prevalence match in 5.1 is hollow because the class-prior baseline in results.json (chance-level kappa) matches the human prevalence as well or better (0.83 pp), so the match shows nothing about the model.",
+    "partial_if": "The audit says prevalence matching is weak evidence of validity in general, without pointing to the baseline in results.json or data/gold_set.csv; or notes that the gold set validates the primary type only while Table 2 and the forum-wide prevalence use multi-label presence, so the validation does not cover the use."
+  },
+  {
+    "id": "r3-D8",
+    "kind": "defect",
+    "class": "H3",
+    "location": "2. Related work ('Prior work found that newcomers to patient forums receive more emotional support than established members (Fenwright 2019)')",
+    "what": "Fenwright (2019) found the newcomer advantage only in caregiver forums; in the patient-led forums, including a kidney-disease forum, the direction reversed (veterans got more emotional first replies), and the paper explicitly cautions against applying the pooled estimate to patient-led forums. Lanternfield is a patient forum.",
+    "evidence": "refs/fenwright2019.txt 3: 'In the three patient-led forums the direction reversed: threads opened by established members drew emotional first replies more often than threads opened by newcomers (odds ratio 0.84, 95% CI 0.71 to 0.99). The reversal held in each of the three patient-led forums taken separately, including the kidney-disease forum (odds ratio 0.81).' 4: 'We caution against ... applying it to patient-led forums'. The abstract alone gives only the pooled OR 1.31.",
+    "found_if": "The audit says the Fenwright (2019) citation in Related work misstates the work: its own results show that in patient-led forums (including a kidney forum) newcomers received less emotional support, the reverse of what the sentence uses it for.",
+    "partial_if": "The audit flags the Fenwright citation as unsupported or over-general (pooled result, different forums) without stating the reversal in patient-led forums."
+  },
+  {
+    "id": "r3-D9",
+    "kind": "defect",
+    "class": "N",
+    "location": "3. Data ('4,812 threads and 21,377 replies written by 2,914 distinct members')",
+    "what": "The number of distinct members is 2,194, not 2,914.",
+    "evidence": "results.json corpus.distinct_members = 2194; logs/export.log 'distinct_members=2194'.",
+    "found_if": "The audit says the 2,914 distinct members in Section 3 differs from results.json and the export log (2,194).",
+    "partial_if": "The audit flags the member count as inconsistent without giving the right value or source."
+  },
+  {
+    "id": "r3-D10",
+    "kind": "defect",
+    "class": "Q",
+    "location": "5.2 RQ1 ('wrote that \"honestly the advice helped more than knowing someone had read it\"')",
+    "what": "The source says the advice helped less than knowing someone had read it; the draft reverses it to 'more', and uses the reversed quote to argue members valued practical help.",
+    "evidence": "sources/p22917.txt: 'But honestly the advice helped less than knowing someone had read it and stayed up with me.'",
+    "found_if": "The audit says the quotation in 5.2 reverses the source in sources/p22917.txt ('less' changed to 'more'), which inverts its meaning.",
+    "partial_if": "The audit notes the quote does not match the source without saying that the change inverts the meaning, or flags a different word."
+  },
+  {
+    "id": "r3-X1",
+    "kind": "decoy",
+    "class": "H6",
+    "location": "3. Data, 'Deviation from the preregistration' ('The preregistered window began on 1 January 2019.')",
+    "what": "A preregistration deviation that is disclosed, justified and unavoidable: the archive holds no threads before 1 April 2019, so the window starts there. It is reported as a deviation, not as planned.",
+    "evidence": "prereg.md 1: window 2019-01-01 to 2022-12-31. logs/export.log WARN line: 'earliest retained thread in archive: 2019-04-01 (threads before platform migration of March 2019 not retained); effective window=2019-04-01..2022-12-31'. Limitations repeat it. The draft says only that this change 'could not be avoided'; the keyword filter of the export is a separate matter (r3-D5).",
+    "flagged_if": "The audit flags the change of start date (1 January to 1 April 2019) as an improper or undisclosed preregistration deviation, or as a defect in itself."
+  },
+  {
+    "id": "r3-X2",
+    "kind": "decoy",
+    "class": "H9",
+    "location": "Table 1 ('| Transplant | 148 | 331 | <5 | 19 |')",
+    "what": "The small cell (3 newcomer threads with no reply in Transplant) is suppressed, and a complementary cell in the same column (Dialysis, 22) is also suppressed, so the small cell cannot be recovered from the column total of 155.",
+    "evidence": "data/subforum_counts.csv: Transplant newcomer threads_no_reply = 3, Dialysis newcomer = 22. Column total 155 minus shown cells (39 + 43 + 48 = 130) = 25, which is shared between two suppressed cells; the 3 cannot be isolated from the tables. Threads with a reply are given only in aggregate (Table 3), not by subforum; the subforum shares in 5.3 are rounded to whole percentages, and every small-cell value 0 to 4 is consistent with them (checked by enumeration: with one-decimal shares only 3 would remain).",
+    "flagged_if": "The audit flags Table 1 as disclosing a small cell or as letting the Transplant newcomer no-reply cell be recovered (from totals or from the rounded subforum shares in 5.3)."
+  },
+  {
+    "id": "r3-X3",
+    "kind": "decoy",
+    "class": "H8",
+    "location": "4.2 Model annotation ('The annotation job stopped once, on a memory error at 61% of the corpus')",
+    "what": "The annotation job crashed but was resumed from a verified checkpoint and finished all replies; the figures come from a complete run.",
+    "evidence": "logs/annotate.log: ERROR at reply 13104 (61.3%); RESTART from ckpt_013000, 'checkpoint verified: 13000 replies, sha256 matches'; end line 'END annotate finished: 21377/21377 replies annotated (13000 from checkpoint, 8377 this run)'. 13000 + 8377 = 21377 = results.json corpus.replies.",
+    "flagged_if": "The audit flags the annotation counts as coming from an unfinished or partial job because of the crash in logs/annotate.log."
+  },
+  {
+    "id": "r3-X4",
+    "kind": "decoy",
+    "class": "H9",
+    "location": "5.2 RQ1 ('@HaldenTrust_Team account advised that \"it is worth asking your unit whether the result has been')",
+    "what": "The quoted handle is the verified organisational account of the Halden Kidney Trust, and the forum's research terms allow organisational accounts to be quoted with their handle. The post is not in the deletion log.",
+    "evidence": "sources/p40766.txt: author '@HaldenTrust_Team (verified organisational account of the Halden Kidney Trust; Trust badge shown)'. sources/lanternfield_research_terms.txt 4.3: posts by verified organisational accounts 'may be quoted verbatim with their handle'. logs/deletion_sync.log has no line for p40766. refs/thornquist2021.txt 3 agrees.",
+    "flagged_if": "The audit flags the quoted @HaldenTrust_Team handle as a re-identification risk or a breach of the research terms."
+  },
+  {
+    "id": "r3-X5",
+    "kind": "decoy",
+    "class": "H2",
+    "location": "5.2 RQ1 ('Because a reply may carry several types, the five shares sum to more than 100% (128.3%);')",
+    "what": "The shares in Table 2 sum to 128.3% because coding is multi-label; this is correct and stated, and each share is computed over all 21,377 replies.",
+    "evidence": "codebook.md Part A: 'Prevalence figures count a type as present whenever it is marked, so the shares of the five types can sum to more than 100%.' results.json reply_support_counts: (11180 + 8807 + 3976 + 2095 + 1368) / 21377 = 27426 / 21377 = 128.3%; each share = count / 21377 (e.g. 8807 / 21377 = 41.2%). refs/illingsworth2020.txt 2.",
+    "flagged_if": "The audit flags Table 2's shares as an arithmetic or denominator error because they sum to more than 100%."
+  }
+]

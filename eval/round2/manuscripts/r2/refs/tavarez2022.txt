@@ -1,0 +1,25 @@
+Tavarez, M. and Holmquist-Ebo, L. (2022). Difference-in-differences for platform rollouts: a practical guide for computational social science. Sociological Methods for Digital Data 4(1): 22-58.
+
+Abstract
+
+Platforms often change features in some communities before others, and researchers increasingly treat these rollouts as natural experiments. This guide sets out how to estimate their effects with difference-in-differences, which assumptions the designs rest on, and how to check them with the data researchers usually have.
+
+1. The identifying assumption
+
+A difference-in-differences estimate is causal only if, without the change, treated and comparison communities would have followed parallel paths in the outcome. The assumption cannot be tested for the post-period, but the pre-period gives evidence about it. We recommend plotting the outcome by group for every pre-period week, estimating event-study leads, and reporting a test of whether the pre-period gap between groups changes over time.
+
+2. Why platform rollouts strain the assumption
+
+Rollouts are rarely random. Platforms pilot features where they expect them to work, or where moderators ask for them. When communities opt in, the communities that do so are often those whose moderators are already working on the problem the feature targets. In our review of 41 published rollout studies, 17 used opt-in or platform-selected pilots; in 9 of those 17, the paper's own pre-period figures showed the treated group's outcome already moving in the direction of the claimed effect before the change.
+
+3. What to do when pre-trends diverge
+
+If the pre-period gap trends, the simple estimate attributes the continuing trend to the treatment. Researchers can report estimates that allow group-specific linear trends, use a comparison group matched on pre-period trajectories, or present the result as descriptive. Whichever they choose, the pre-period evidence belongs next to the estimate.
+
+4. Inference with few clusters
+
+With fewer than about 50 communities, cluster-robust standard errors can be too small. We recommend randomisation inference by permuting treatment labels across communities, with enough permutations that the smallest attainable p-value sits well below the threshold used.
+
+5. Measurement
+
+Outcomes in these studies are usually produced by classifiers. Classifier error that is the same in both groups and periods attenuates estimates but does not bias their sign; error that changes with the treatment can bias them. We suggest re-estimating the main model with a second classifier as a check.

@@ -1,0 +1,13 @@
+Brisk, Theodora and Lemaire-Toft, Sander (2022). Too sure of themselves: response variance in language-model survey answers. Workshop on Language Models and Society, 2022, 33-47.
+
+Abstract. When language models answer attitude items, their answers vary less than people's. We document this compression across 48 items and four models, show that it survives changes of temperature within the usual range, and describe its consequences for comparing simulated and human samples.
+
+1. Background. Survey answers vary for two reasons: people differ, and the same person answers differently on different occasions. A simulated sample can reproduce the first source only to the extent that the profile carries it, and the second only to the extent that the sampling temperature mimics it.
+
+2. Data. Forty-eight five-point and seven-point items from four public opinion surveys; four models; each item asked 500 times per model under a fixed set of profiles, at temperatures 0.3, 0.7 and 1.0.
+
+3. Results. At temperature 0.7, the variance of simulated answers was between 38 and 70 percent of the human variance, depending on the model. Raising the temperature to 1.0 increased variance by between 6 and 15 percent, but did not close the gap for any model, and it raised the share of unparseable replies. Compression was strongest on items with a clear socially desirable answer and weakest on items about policy preferences.
+
+4. Consequences. Because compression narrows the distribution around the mean, simulated and human item means can agree closely while the distributions do not. Comparisons based only on means will therefore flatter simulated samples. We recommend reporting a distributional measure alongside mean differences, and checking any match of means against simple baselines that use no language model, such as assigning each profile the average answer of human respondents with similar demographics: in our data such baselines matched human means as closely as the best model on 41 of 48 items.
+
+5. Limitations. Items in one language; no conversation-style prompting.

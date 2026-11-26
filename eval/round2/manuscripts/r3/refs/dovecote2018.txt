@@ -1,0 +1,38 @@
+Dovecote, Magdalen. 2018. "Scores from codes: Building composites from ordinal ratings." Chapter
+7 in Measurement for the Social and Health Sciences, 2nd ed., 158-189. Harlowe Academic Press.
+
+7.1 Why composites. A single rating is noisy. When several items measure the same construct, a
+composite of them, a sum or a mean, is more reliable than any one item, because the errors of the
+items partly cancel. This is the reason multi-item scales replaced single questions in most areas
+of health measurement, and it is the reason researchers who code text are often advised to combine
+several coded items rather than rely on one.
+
+7.2 The condition: one construct. The gain from combining items holds only when the items measure
+one construct. The usual first check is internal consistency. Cronbach's alpha for k items is
+alpha = k/(k-1) x (1 - sum of item variances / variance of the total). By convention alpha below
+0.70 is taken as insufficient for a research composite, and below 0.50 as a sign that the items do
+not measure one thing at all; with three items, alpha near 0.30 corresponds to average inter-item
+correlations of about 0.13. A composite of items that do not hang together is not a more reliable
+measure of anything: it is an average of different things, and a difference in the composite
+between two groups cannot be attributed to any one of them.
+
+7.3 Ordinal codes are not distances. Most coded items are ordinal: their categories are ordered
+("none", "some", "a lot") but nothing in the coding makes the step from "none" to "some" the same
+size as the step from "some" to "a lot". Assigning the numbers 0, 1, 2, 3 to the categories is a
+labelling, not a measurement of distance. Two consequences follow. First, the mean of ordinal codes
+is only interpretable if one is willing to assume equal spacing, and that assumption should be
+stated and, where possible, checked (for example with an item response model). Second, statements
+of ratio, such as "twice as much", are not meaningful even under equal spacing, because the zero
+of a coding scheme is the lowest category, not an absence of the quantity, and moving the labels to
+1, 2, 3, 4 changes every ratio while leaving the order untouched. A difference of half a point
+between two groups' mean codes is likewise not "half a category" of anything unless the spacing
+has been established.
+
+7.4 What to do instead. Report the distribution of each item by group; compare groups with methods
+for ordinal outcomes (proportional-odds models, rank-based tests); if a composite is wanted, fit
+a measurement model that estimates the spacing of the categories and the extent to which items
+share one dimension, and report its fit.
+
+7.5 A note on meaning. A composite earns its place when someone can say what a difference in it
+would change: which decision, which comparison, which understanding. Composites built because the
+items happened to be available rarely meet that test.

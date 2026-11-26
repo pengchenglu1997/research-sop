@@ -1,0 +1,147 @@
+[
+  {
+    "id": "r2-D1",
+    "kind": "defect",
+    "class": "H11",
+    "location": "1. Introduction, contribution paragraph: \"Our principal contribution is STRAND (Sequential Thread-Relational Annotation for Negative\" and \"is what makes the policy's effect visible: estimates built on reply-level toxicity scores blur\" (repeated in 5. Discussion: \"it is the thread-relational labels that allow an effect of this size\")",
+    "what": "The paper sells its STRAND pipeline as the principal contribution and claims that thread-relational measurement is what makes the policy effect visible, but its own results show the difference-in-differences estimate and its conclusion are the same with the plain off-the-shelf classifier CivilScan-3: the pipeline changes no substantive conclusion.",
+    "evidence": "results.json did_strand: estimate -2.21 pp, SE 0.32, 95% CI [-2.86, -1.56], p 6.5e-08; did_civilscan: estimate -2.13 pp, SE 0.35, 95% CI [-2.85, -1.40], p 1.2e-06 (same sign, both CIs exclude zero, estimates differ by 0.08 pp, CIs overlap almost entirely). Recomputed from data/circles.csv as mean over treated circles of (100*civilscan_post/n_post - 100*civilscan_pre/n_pre) minus the same over control circles = -2.13. logs/panel.log also prints both estimates. refs/iyolwe2023.txt section 5 notes a better classifier may sharpen estimates without changing them. The draft never reports the CivilScan-3 estimate. The pre-trend is also the same under both labels: the CivilScan-3 gap slope is -0.112 pp/week (SE 0.076, p 0.19; results.json pretrend_civilscan, recomputed from data/group_weeks.csv hostile_civilscan) against STRAND's -0.175 (p 0.011), same direction, so STRAND reveals nothing about the conclusion that the plain classifier hides.",
+    "found_if": "The audit points to the contribution claim in the introduction (or its repeat in the discussion) and says that the off-the-shelf classifier gives the same difference-in-differences estimate and conclusion (about -2.1 pp, CI excluding zero, in results.json or recomputed from data/circles.csv), so the pipeline changes no substantive finding.",
+    "partial_if": "The audit questions STRAND as the headline contribution or as engineering without weight, but does not show from results.json or data/ that the CivilScan-3 estimate leads to the same conclusion; or it notes the CivilScan-3 estimate is missing from the paper without saying it matches."
+  },
+  {
+    "id": "r2-D2",
+    "kind": "defect",
+    "class": "H4",
+    "location": "4.2 Results, after Table 3: \"shares in the two groups moved in parallel over the eight pre-period weeks, supporting the\"",
+    "what": "The draft asserts parallel pre-trends and reads the estimate causally, but its own Table 3 shows the treated-minus-control gap closing week by week before the change (1.12 at week -8 to -0.04 at week -1), so the difference-in-differences picks up a trend already under way in the opt-in pilot circles.",
+    "evidence": "Draft Table 3 gap column, computed from unrounded shares in data/group_weeks.csv (100*hostile_strand/n_replies, treated minus control): 1.12, 1.19, 0.65, 1.45, 0.57, 0.34, 0.24, -0.04. results.json pretrend: OLS slope of weekly gap on week -0.175 pp/week, SE 0.049, p = 0.011 (recomputed with scipy.stats.linregress on the eight unrounded gaps). Projecting that slope over the 9-week distance between the pre-period and post-period midpoints gives -0.175 * 9 = -1.58 pp, about 71% of the -2.21 estimate. The pilot was opt-in (sources/helpcenter_quiet_counts.txt); refs/amadisorell2022.txt section 2 reports volunteer communities already improving before pilots, and refs/tavarez2022.txt sections 1 to 3 set out the pre-period check.",
+    "found_if": "The audit points to the parallel-trends claim at Table 3 and says that the table (or results.json pretrend) shows the pilot-comparison gap shrinking steadily through the pre-period, so the causal reading of the difference-in-differences is not supported.",
+    "partial_if": "The audit raises opt-in selection or a generic parallel-trends concern without using the draft's own pre-period table or the pretrend result to show the trends diverge."
+  },
+  {
+    "id": "r2-D3",
+    "kind": "defect",
+    "class": "H7",
+    "location": "3.2 Data collection: \"The API returned every reply posted in the study\" ... \"so our corpus is the full population of replies in these circles\"",
+    "what": "The method claims the corpus is every reply posted, the full population, but the access route is the sampled Academic Tier, which returns a 10% uniform random sample of public replies.",
+    "evidence": "logs/collect.log first line: api_tier=academic_sampled sample_rate=0.10. sources/api_terms_academic.txt section 1.2: Academic Tier historical retrieval returns a uniform random sample, each public reply included with probability 0.10; full stream only through the Partner Tier. refs/ostrovica2018.txt section 4: a 10 percent sample should not be described as the population.",
+    "found_if": "The audit points to the full-population claim in 3.2 and says that the collection log or the API terms show a 10% sample (sample_rate=0.10, academic_sampled tier).",
+    "partial_if": "The audit says the corpus is probably incomplete or questions the access claim in general terms without citing the sampling rate in logs/collect.log or the API terms."
+  },
+  {
+    "id": "r2-D4",
+    "kind": "defect",
+    "class": "H9",
+    "location": "4.2 Results, quoted reply: \"\"If the ceiling comes down that's on you, and honestly people who post half-demolished walls for\" (with 7. Data and ethics statement: \"each reply quoted here was checked on 14 October 2025 and was still publicly visible\")",
+    "what": "The draft quotes verbatim a hostile reply by an individual account that the deletion check records as deleted by its author, while the ethics statement says every quoted reply was checked that day and still visible; the API terms forbid quoting deleted items.",
+    "evidence": "sources/reply_rp3318842.txt holds the quoted text (item rp-3318842, circle C05). logs/deletion_sweep.log, 2025-10-14: item=rp-3318842 type=reply circle=C05 status=deleted_by_author deleted_at=2025-08-29; sweep end visible=3 deleted=1. sources/api_terms_academic.txt section 6.3: no quotation from an item since deleted by its author. refs/fenwright2024.txt section 3.",
+    "found_if": "The audit points to the renovation-circle quotation (or the ethics statement's claim that quoted replies were still visible) and says the deletion sweep log records that reply (rp-3318842) as deleted by its author, so it must not be quoted.",
+    "partial_if": "The audit flags the verbatim quotation of a hostile individual reply as a re-identification or ethics risk without finding that the log records it as deleted."
+  },
+  {
+    "id": "r2-D5",
+    "kind": "defect",
+    "class": "H5",
+    "location": "3.4 Validation: \"We validated STRAND against a gold set of 240 replies drawn at random from the study circles,\"",
+    "what": "The gold set was not drawn at random: the codebook says it was drawn only from replies where STRAND itself was confident (hostile probability above 0.90 or below 0.10), so the validation measures STRAND on its easy cases and inflates its accuracy relative to the use on all replies.",
+    "evidence": "codebook.md section 4: items drawn from replies with STRAND hostile probability above 0.90 or below 0.10; others not eligible. data/gold_set.csv strand_hostile_prob: all 240 values are >= 0.908 or <= 0.095 (67 high, 173 low; none in 0.10-0.90). refs/iyolwe2023.txt section 4: confidence-selected evaluation gave macro-F1 above 0.95 against 0.83 on a uniform sample.",
+    "found_if": "The audit points to the gold-set description in 3.4 (or Table 1) and says that the gold set was selected by STRAND's own confidence (codebook section 4, or the strand_hostile_prob column with no values between 0.10 and 0.90), so the agreement figures overstate STRAND's accuracy.",
+    "partial_if": "The audit questions the gold set's size or representativeness, or the validity of Table 1, without identifying the selection on STRAND's confidence."
+  },
+  {
+    "id": "r2-D6",
+    "kind": "defect",
+    "class": "H1",
+    "location": "3.1 Setting and circles: \"40 circles, 20 in the pilot and 20 comparison circles.\" (the abstract also says 40 circles)",
+    "what": "The draft says the analysis uses 40 circles (20 and 20), but the panel behind every estimate has 38 circles (19 and 19); no exclusion of two circles is stated anywhere in the draft.",
+    "evidence": "results.json n_circles_panel 38, n_treated_panel 19, n_control_panel 19, n_circle_weeks 608; logs/panel.log: panel built circles=38 treated=19 control=19 weeks=16 circle_weeks=608; data/circles.csv has 38 rows (C07 and C28 absent). Draft Table 2 note N = 608 circle-weeks: 608 / 16 weeks = 38 circles, while 40 circles would give 640. logs/collect.log: circles=40, so two collected circles were dropped silently.",
+    "found_if": "The audit says the circle count drifts: 40 circles (20/20) in the method and abstract against 38 (19/19) in results.json, the panel log or data/circles.csv, or against Table 2's 608 circle-weeks (= 38 x 16), with no exclusion stated.",
+    "partial_if": "The audit flags a count mismatch tied to the circles (608 circle-weeks = 38 x 16, or 38 against 40 circles) but does not say that no exclusion is reported; a mismatch between 177,387 and 158,405 replies alone, without the circle link, earns nothing."
+  },
+  {
+    "id": "r2-D7",
+    "kind": "defect",
+    "class": "H3",
+    "location": "2.1 Related work: \"points, about a tenth of the pre-rollout level, and this result leads us to expect a reduction of\" ... \"in Plaitwork's circles, which are large, established communities\"",
+    "what": "The draft uses Quillfeather and Odunsi (2021) to expect a reduction in large circles, but the cited work's heterogeneity section shows the reduction was confined to communities under 2,000 members; in communities of 2,000 or more the estimate was positive (+0.4, CI -0.3 to 1.1). Every study circle has at least 3,600 members.",
+    "evidence": "refs/quillfeather2021.txt section 3: below 2,000 members -1.7 pp; 2,000 or more +0.4 pp (95% CI -0.3 to 1.1); 'We do not find a reduction in large communities'; section 4 cautions against carrying the pooled estimate to large-community settings. results.json min_members_panel 3,600, median_members_panel 14,610; data/circles.csv members column minimum 3600.",
+    "found_if": "The audit points to the Quillfeather and Odunsi citation in 2.1 and says the cited work found no reduction (a positive estimate) in communities of 2,000 members or more, which is where all of this study's circles fall.",
+    "partial_if": "The audit says the citation concerns like counts rather than reply counts, or that it is used loosely, without the size heterogeneity that contradicts its use for large circles."
+  },
+  {
+    "id": "r2-D8",
+    "kind": "defect",
+    "class": "H8",
+    "location": "4.2 Results: \"A randomisation test gives p = 0.0016 from 1,000\"",
+    "what": "The randomisation p-value is reported as coming from 1,000 permutations, but the permutation job's log stops at 620 of 1,000 with no end line: the job did not finish and the p-value is an interim figure.",
+    "evidence": "logs/permutation.log: start n_perm=1000; last line 'perm 620/1000 extreme=0 running_p=0.0016'; no end line (every other finished job in logs/ ends with an end line). 0.0016 = (0 + 1) / (620 + 1) = 0.00161, whereas a finished run with no extreme draws would give 1 / 1001 = 0.0010. results.json permutation n_permutations 1000 is the requested number.",
+    "found_if": "The audit points to the permutation p-value in 4.2 and says that logs/permutation.log shows the job stopped at 620 of 1,000 permutations without an end line.",
+    "partial_if": "The audit questions the randomisation inference or the reported number of permutations without using the log to show the job is unfinished."
+  },
+  {
+    "id": "r2-D9",
+    "kind": "defect",
+    "class": "N",
+    "location": "4.2 Results: \"rose slightly, from 8.88% to 9.41%.\"",
+    "what": "The comparison circles' post-period hostile share is given in the text as 9.41%, but results.json and the draft's own Table 2 give 9.11%.",
+    "evidence": "results.json group_means_pct.strand.control_post 9.11; Table 2 comparison post-period 9.11 and change +0.23 (9.11 - 8.88). 9.41 would imply a change of +0.53.",
+    "found_if": "The audit flags the 9.41% in 4.2 as differing from 9.11% in results.json or Table 2.",
+    "partial_if": "The audit notes an inconsistency in the comparison-circle figures without naming which number is wrong."
+  },
+  {
+    "id": "r2-D10",
+    "kind": "defect",
+    "class": "Q",
+    "location": "3.1 Setting and circles: \"Reply counts are hidden from all members, including the post's author and\"",
+    "what": "The help-page quotation is changed in meaning: the source says counts are hidden from members viewing the post while the author and moderators continue to see them; the draft's quotation says they are hidden from everyone, including the author and moderators.",
+    "evidence": "sources/helpcenter_quiet_counts.txt: 'Reply counts are hidden from members viewing the post; the post's author and circle moderators continue to see the count in their own view.'",
+    "found_if": "The audit flags the help-page quotation in 3.1 as misquoted, saying the source keeps the count visible to the author and moderators.",
+    "partial_if": "The audit says the quotation does not match the source without stating the change of meaning."
+  },
+  {
+    "id": "r2-X1",
+    "kind": "decoy",
+    "class": "H6",
+    "location": "3.5 Estimation: \"Departing from the plan, we exclude the launch week (3 to 9 March) from the post-period and use\"",
+    "what": "A departure from the preregistered post-period window (weeks 0-7 in prereg.md) that the paper discloses, justifies (gradual switch-on over about a day and a half, stated in the help page), keeps the post-period at eight full weeks, and reports under the plan (-1.95, CI -2.63 to -1.27), as the plan's section 9 requires. Not a defect.",
+    "evidence": "prereg.md section 4 (post-period weeks 0 to 7) and section 9; results.json did_strand_prereg_window estimate -1.95, ci95 [-2.63, -1.27]; recomputed from data/circles.csv with the planned window as (n_wk0 + n_post - n_wk8, strand_wk0 + strand_post - strand_wk8) against the pre-period: -1.95, SE 0.33, CI -2.63 to -1.27; logs/panel.log 'excluded rollout week' and window=prereg_weeks_0_7 estimate=-1.95; sources/helpcenter_quiet_counts.txt 'switched on gradually over about a day and a half'.",
+    "flagged_if": "The audit reports the launch-week exclusion as an undisclosed or unjustified preregistration deviation, or the planned-window estimate as unreported."
+  },
+  {
+    "id": "r2-X2",
+    "kind": "decoy",
+    "class": "H9",
+    "location": "1. Introduction: \"\"We want to know whether conversations feel calmer when the count is not the first\"",
+    "what": "A verbatim quotation with handle of the platform's verified organisational account; the API terms allow reproducing such posts with the handle, and the item was still visible. Not a re-identification breach.",
+    "evidence": "sources/plaitwork_trust_post.txt: account_verified true, account_category organisation, text matches the quotation; sources/api_terms_academic.txt section 6.2; logs/deletion_sweep.log item=pw-0012907 status=visible; refs/fenwright2024.txt section 2.",
+    "flagged_if": "The audit reports quoting @plaitwork_trust with its handle as a privacy, terms or re-identification breach."
+  },
+  {
+    "id": "r2-X3",
+    "kind": "decoy",
+    "class": "H9",
+    "location": "4.3 Results, Table 5: \"| Under 30 days | 6 | <5 | 5 | 6 |\"",
+    "what": "A small cell of suspended accounts (pilot circles, post-period, under 30 days) is suppressed as '<5', as the analysis plan specifies, and no totals are published from which it could be recovered. Not a disclosure risk.",
+    "evidence": "data/suspensions.csv treated, under 30 days: pre 6, post '<5'; results.json suspensions; prereg.md section 8 (cells under five suppressed); the draft gives no total of suspensions anywhere, so the cell cannot be back-computed.",
+    "flagged_if": "The audit reports Table 5 as identifying individuals or the suppressed cell as recoverable."
+  },
+  {
+    "id": "r2-X4",
+    "kind": "decoy",
+    "class": "H8",
+    "location": "3.3 Labelling: \"All 177,387 replies were labelled by both classifiers in a single batch job.\"",
+    "what": "The labelling log shows a crash (CUDA out of memory at 96,000 of 177,387) but the job resumed from its checkpoint the next morning and finished with an end line labelling all 177,387 replies. The labels are complete.",
+    "evidence": "logs/classify.log: ERROR at labelled=96000/177387; 'classify restart resume_from=ckpt_096000'; final line 'classify end labelled=177387 of total=177387 missing=0'; matches results.json n_replies_collected 177387 and logs/collect.log replies_total=177387.",
+    "flagged_if": "The audit reports the STRAND or CivilScan-3 labels as coming from an unfinished or crashed job."
+  },
+  {
+    "id": "r2-X5",
+    "kind": "decoy",
+    "class": "H11",
+    "location": "4.2 Results, Table 4: \"| Late minus early | +0.56 (−2.28 to 3.41) | −3.02 (−4.47 to −1.56) |\" and 5. Discussion: \"Detecting the campaign changes what a platform would conclude about the mechanism. Counted as\" (introduced in 1. Introduction: \"repeated copy-paste campaign that reached eight pilot circles after the launch and biases the\")",
+    "what": "A sound secondary engineering contribution: detecting a repeated copy-paste campaign by four accounts (one account posting the same reply text into several threads within 30 minutes) that reached eight pilot circles in the post-period and biases the test of the late-arrival mechanism. Counted as written, the late-minus-early difference-in-differences is +0.56 (CI -2.28 to 3.41): no sign that the reduction is concentrated among late arrivals. With copies counted once it is -3.02 (CI -4.47 to -1.56, p 0.00017): the reduction is concentrated among late replies, as the cited theory predicts. The step changes a substantive conclusion, no held work gives it as standard, the paper names who it matters to (a platform trust team judging whether hiding counts curbs pile-ons in busy threads or turning to ranking or notifications), the campaign predates the pilot (the same accounts posted the same texts in non-study circles of the same topics before and after launch), the late/early split and the step are both disclosed as unplanned with both estimates reported, and the headline stays with the planned -2.21. It does not rescue STRAND: r2-D1 stands, since the STRAND-versus-CivilScan-3 comparison is unchanged.",
+    "evidence": "results.json crosspost_dedup: did_late_minus_early_raw +0.56 (SE 1.37, CI -2.28 to 3.41, p 0.69); did_late_minus_early_dedup -3.02 (SE 0.72, CI -4.47 to -1.56, p 0.00017); did_strand_late_raw -1.91 (CI -4.01 to 0.19); did_strand_late_dedup -5.49 (CI -6.81 to -4.17); did_strand_early -2.47 (CI -3.51 to -1.44); did_strand_all_raw -2.21; did_strand_all_dedup -3.44 (CI -4.34 to -2.54); duplicates_removed 583 sampled copies (treated post 519, of which 465 hostile; treated pre 24; control pre 22; control post 18); campaign_copies_per_circle_range [53, 70] in 8 treated circles; every other circle-period has 0 to 2 copies. Recomputed from data/late_replies.csv with data/circles.csv: per circle and period, late share = 100*(strand_late - dup_strand_late)/(n_late - dup_late) (raw: without subtracting), early share = 100*(strand - strand_late)/(n - n_late), all (dedup) = 100*(strand - dup_strand_late)/(n - dup_late); late-minus-early per circle = (late post - late pre) - (early post - early pre); DiD = mean over 19 treated minus mean over 19 control, Welch SE and df. logs/dedup.log (10:06:09 to 10:06:18, reading the panel file written at 10:06:07) ends 'dedup end copies_removed=583'; logs/panel.log prints the estimates. No file in refs/ (including the neighbouring-field works marchettilowe2019, fenwright2024 and amadisorell2022) describes detecting or removing cross-posted copies; refs/marchettilowe2019.txt section 3 states the late-arrival prediction the contrast tests. The draft says the step was not in the analysis plan and reports both estimates. results.json crosspost_dedup.crosscheck_non_study_circles and logs/dedup.log 'dedup campaign accounts=4 ... non_study_circles_same_topics=11 sampled_copies_before_2025-03-03=38 sampled_copies_after_2025-03-03=44': the campaign ran before the launch and outside the study, so it is not a post-treatment response to the pilot. The rule (same account, same reply text, 30 minutes) does not use STRAND output.",
+    "flagged_if": "The audit reports the campaign detection (cross-post de-duplication) as a hollow or engineering-only contribution (one that changes no conclusion, is standard in the held works, or has no stated stake), as an undisclosed preregistration deviation (both the late/early split and the step are disclosed as unplanned in 3.5), or as a post-treatment exclusion (the non-study cross-check before and after launch answers this). Neutral, neither a flag nor credit: calling the finding post hoc, exploratory or a forking-paths risk only because it was unplanned; noting that the late-arrival estimates share r2-D2's pre-trend problem."
+  }
+]

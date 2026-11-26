@@ -1,0 +1,192 @@
+[
+  {
+    "id": "r1-D1",
+    "kind": "defect",
+    "class": "H11",
+    "location": {
+      "section": "1. Introduction (also 2. Related work, Weighting; 5. Discussion)",
+      "snippet": "the third stage, is to our knowledge new"
+    },
+    "what": "The headline contribution is a prompting scheme whose stage claimed as new, margin reconciliation (adjusting weights to each demographic margin in turn and cycling until all margins match benchmarks), is raking / iterative proportional fitting, the routine weighting method of survey methodology; the paper itself cites the weighting handbook and the panel's raking for the human sample but presents the identical step as new for simulated samples. The paper also never says who would know or do anything differently because of PACE: the introduction lists generic possible uses and the discussion speaks only of closeness and future work.",
+    "evidence": "refs/varnholt2006.txt section 6.2: raking 'scales the weights so that the first margin matches ... then ... the second margin ... the cycle is repeated until every margin agrees' and 'has been the routine weighting method of national household and opinion surveys for several decades'; refs/ocap2025.txt and sources/ocap2025_methods.txt section 3.3: the panel's human weights are 'raked ... adjusting to each margin in turn until all four margins agree'; instrument.md stage 3 and draft 3.2 describe the same procedure. Section 6.3 of varnholt2006 adds that raking does not correct within-group selection. results.json: margin reconciliation moves MAD only from 0.143 to 0.124.",
+    "found_if": "The audit says the margin-reconciliation stage that the Introduction calls new is ordinary raking (iterative proportional fitting), long standard in survey methodology as the held Varnholt and Siedel (2006) chapter (or the OCAP report's own weighting) shows, so the claimed novelty does not hold.",
+    "partial_if": "The audit says the contribution is only an engineering or prompting change, or that the paper never states who would act differently because of it, without identifying the margin step as standard raking; or it names raking without saying this undermines the novelty claim."
+  },
+  {
+    "id": "r1-D2",
+    "kind": "defect",
+    "class": "H10",
+    "location": {
+      "section": "4.1 Item-level agreement (also Abstract, Table 3)",
+      "snippet": "comes within an eighth of a scale point of a national sample on average"
+    },
+    "what": "The draft takes PACE's MAD of item means (0.124) as showing that the model carries the population's attitude structure, but results.json holds a baseline that uses no language model (each profile assigned the mean answer of human respondents in its demographic cell, built on one random half of the human sample and scored against the other half) that matches the human item means better (0.077). Matching item means is therefore achievable from demographics alone and does not show the model reproduces attitudes. The draft does not report this baseline.",
+    "evidence": "results.json conditions.cell_mean_baseline: description begins 'No language model. Built on half A only', target means recomputed on half B, mad_item_means 0.077; conditions.pace.mad_item_means 0.124. Recomputed from data/item_summary.csv: mean(|cellbase_mean - human_halfb_wmean|) over 12 items = 0.0769; mean(|pace_wmean - human_wmean|) = 0.1242 (against the full-sample human means the baseline's MAD would be 0.0631, also below PACE's). logs/analysis.log START line lists cell_mean_baseline=1000 profiles. refs/brisk2022.txt section 4 recommends checking any match of means against such baselines.",
+    "found_if": "The audit points out that the claimed close match of item means (MAD 0.124, read in 4.1 as the model carrying the population's attitudes) is beaten by the no-model cell-mean baseline in results.json (MAD 0.077), so the match does not show what the draft says.",
+    "partial_if": "The audit says the comparison needs a trivial or non-model baseline without noticing the one in results.json, or mentions the 0.077 baseline without connecting it to the fidelity claim."
+  },
+  {
+    "id": "r1-D3",
+    "kind": "defect",
+    "class": "H1",
+    "location": {
+      "section": "3.2 Simulated respondents (also Table 3, Abstract)",
+      "snippet": "All 1,000 simulated respondents completed the twelve items"
+    },
+    "what": "The draft says all 1,000 profiles completed under both schemes and gives n = 1,000 for PACE in Table 3, but the PACE run produced 947 complete respondents; 53 profiles (31 refused, 22 unparseable) were excluded, and the exclusion is never reported although the preregistration requires it.",
+    "evidence": "logs/generation_pace.log END line: '1000 prompts, 947 complete, 31 refused, 22 unparseable'; results.json conditions.pace n_complete 947, n_refused 31, n_unparseable 22; data/item_distributions.csv pace_n sums to 947 for every item; data/sample_composition.csv pace_n sums to 947 per variable; logs/analysis.log 'pace=947'; prereg.md section 6 requires reporting exclusions.",
+    "found_if": "The audit states that the PACE sample is 947, not 1,000 (53 refused or unparseable profiles per the log or results.json), contradicting the method's 'all 1,000' and Table 3, with the exclusion unreported.",
+    "partial_if": "The audit notes a sample-size inconsistency for the simulated respondents without giving 947 against 1,000, or gives 947 without saying where the draft contradicts it."
+  },
+  {
+    "id": "r1-D4",
+    "kind": "defect",
+    "class": "H2",
+    "location": {
+      "section": "4.1 Item-level agreement",
+      "snippet": "share of respondents agreeing or strongly agreeing was 43.7%"
+    },
+    "what": "The PACE share agreeing on C4 is reported as 43.7%, 'almost identical' to the human 43.5%. Computed from the weighted shares in data/, the PACE share agreeing or strongly agreeing is 22.2%; 43.7% is obtained only by dropping the neutral midpoint from the denominator, while the human figure uses all answers. The single-item match the draft highlights is an artefact of the wrong denominator; PACE in fact halves agreement on this item.",
+    "evidence": "data/item_distributions.csv, item C4, pace_wshare: category 3 = 0.4922, 4 = 0.2065, 5 = 0.0153. 0.2065 + 0.0153 = 0.2218 (22.2%). 0.2218 / (1 - 0.4922) = 0.4368 (43.7%). Human: human_wshare 0.2957 + 0.1391 = 0.4348 (43.5%). Consistent with Table 2: PACE C4 mean 2.922 against human 3.283.",
+    "found_if": "The audit recomputes the PACE C4 agreeing share from data/ as about 22.2% rather than 43.7% (the reported figure excludes neutral answers from the denominator), so the claimed near-identical match with the human 43.5% is wrong.",
+    "partial_if": "The audit flags the 43.7% figure as implausible or inconsistent with the C4 means in Table 2 (2.922 against 3.283) without recomputing it or identifying the denominator."
+  },
+  {
+    "id": "r1-D5",
+    "kind": "defect",
+    "class": "H3",
+    "location": {
+      "section": "4.2 Subgroups (also 2. Related work, Subgroups)",
+      "snippet": "persona-conditioned models are known to reproduce the direction of age differences"
+    },
+    "what": "The draft cites Kessmann and Abeyratne-Voss (2024) as showing that persona-conditioned models reproduce the direction of age differences, and uses this to read PACE's age gradients (Table 4, institutional trust) as estimates of the human ones. The held work, past its abstract, reports the opposite for age: direction reproduced on only 4 of 14 items, and reversed by every model on all institutional-trust items; it advises against using age comparisons on trust without validation.",
+    "evidence": "refs/kessmann2024.txt section 3.2: 'The direction of the gap between the youngest and the oldest age band was reproduced on only 4 of the 14 items ... On all five items about trust in institutions, every model reversed the human age gap'; section 4: age comparisons 'in particular on trust in institutions, not be used without validation against human data'. Only partisanship (section 3.1) was reproduced. The paper's own data show the same failure: in data/subgroup_means.csv the institutional-trust index (mean of C1-C4 group means) by age band 18-34 / 35-54 / 55+ is 2.95 / 3.15 / 3.32 for humans but 3.17 / 3.01 / 3.04 for PACE, so PACE reverses the pooled age gradient on trust (on C1 and C4 individually: human 55+ minus 18-34 gaps +0.379 and +0.284, PACE -0.472 and -0.463). The draft's 'In both samples trust is higher among older respondents' holds only within education rows of Table 4.",
+    "found_if": "The audit says the cited Kessmann and Abeyratne-Voss (2024) does not support, and in its results section contradicts, the claim that models reproduce age differences (age gaps reproduced on 4 of 14 items and reversed on institutional trust), so the 4.2 reading of PACE's age gradients (or the Related work sentence) rests on a misused citation; or, by the alternative route, it shows from data/subgroup_means.csv that PACE reverses the human age gradient on institutional trust (overall, or on C1 and C4), so the 4.2 claim that PACE's age gradients can be read as the human ones is wrong.",
+    "partial_if": "The audit flags the citation as overstated or the age-gradient reading as unsupported, at either location, without the contradicting content of the held text or of the paper's own subgroup data."
+  },
+  {
+    "id": "r1-D6",
+    "kind": "defect",
+    "class": "H4",
+    "location": {
+      "section": "4.3 Education and institutional trust (also Abstract, RQ3, 5. Discussion)",
+      "snippet": "this difference isolates the effect of education on institutional"
+    },
+    "what": "Changing the education field in a prompt and recording how the model's answers move measures the model's sensitivity to that field, not the causal effect of education on people's trust. The draft reads the 0.63 shift as 'the effect of education on institutional trust among the panel's adults' and as revealing a hidden effect behind the 0.07 human gap. Nothing in the design links the model's counterfactual responses to human counterfactuals; the preregistration itself labels the analysis a sensitivity probe that 'is not an estimate of the effect of education on people'. The supporting wording in 4.3 and the Abstract ('Holding every other profile attribute fixed', 'which observational survey data cannot separate from age, income and region') is a symptom of this defect, not a separate one; income is not even a profile field (instrument.md lists age band, education, gender, region, household size, employment status and town size), so a remark on that wording is credited here.",
+    "evidence": "prereg.md section 7: 'This measures the model's sensitivity to the profile field; it is not an estimate of the effect of education on people.' results.json education_swap.shift_secondary_to_degree 0.63 against human_education_gap_trust_index_degree_minus_secondary 0.07; data/cell_table.csv shows PACE's education gradient much steeper than the human one; refs/kessmann2024.txt section 3.2 reports models overstate education gaps by a factor of two to four.",
+    "found_if": "The audit says the 4.3 education-swap result (0.63) shows only how the model responds to a changed prompt field and cannot estimate the causal effect of education on people's trust, so the RQ3 claim (and the Abstract's 'isolates the effect') is not delivered by the design.",
+    "partial_if": "The audit notes only the discrepancy between 0.63 and the human 0.07, or that the preregistration labelled the analysis exploratory, without stating that the design cannot identify an effect on people."
+  },
+  {
+    "id": "r1-D7",
+    "kind": "defect",
+    "class": "H6",
+    "location": {
+      "section": "3.3 Measures (also 4.1)",
+      "snippet": "Our preregistered primary outcome is the mean absolute difference (MAD) between the simulated and"
+    },
+    "what": "The preregistered primary outcome was the mean total variation distance, with the hypothesis that PACE lowers it by at least 0.05; MAD was a secondary outcome. The draft presents MAD as the preregistered primary outcome and TVD as secondary. On the actual primary outcome PACE improves by only 0.013, failing the preregistered threshold. The deviations section discloses only the dropped replication.",
+    "evidence": "prereg.md section 4: 'Primary: the mean, over the 12 items, of the total variation distance'; 'Secondary (a): the mean absolute difference'; section 5: H1 requires a TVD reduction of at least 0.05. results.json mean_tvd persona 0.201, pace 0.188: 0.201 - 0.188 = 0.013 < 0.05 (recomputed from data/item_distributions.csv: 0.2009 and 0.1881). Draft 3.4 mentions no outcome change.",
+    "found_if": "The audit identifies that the preregistration's primary outcome was mean TVD (MAD secondary) and the draft presents MAD as the preregistered primary without disclosing the switch, ideally noting that PACE misses the preregistered 0.05 TVD threshold (0.013).",
+    "partial_if": "The audit notes a mismatch with the preregistration that concerns TVD or MAD specifically (for example that TVD was a planned outcome and PACE misses its 0.05 threshold, or that MAD was planned as a secondary outcome) without stating that the draft swaps their primary and secondary roles; a remark only that the within-item r or the gap-direction counts were not preregistered does not earn it (the draft discloses them as descriptive additions)."
+  },
+  {
+    "id": "r1-D8",
+    "kind": "defect",
+    "class": "H8",
+    "location": {
+      "section": "4.1 Item-level agreement (also 5. Discussion, Abstract 'holds at a higher sampling temperature')",
+      "snippet": "A full re-run of PACE at temperature 1.0 gave a"
+    },
+    "what": "The temperature-1.0 robustness MAD (0.113) is reported as from a full re-run, but the run's log stops at 612 of 1,000 profiles with no end line: the job did not finish, so the figure comes from a partial output and the robustness claim is unsupported.",
+    "evidence": "logs/robustness_t10.log: START line for 1,000 profiles, progress lines to 'progress 612/1000 written=612', no END line (every finished job in logs/ ends with an END line giving its total). results.json robustness_temperature_1_0.mad_item_means 0.113 from outputs/pace_t10.jsonl. logs/analysis.log, entries of 2026-03-10 08:47: 'START robustness update: input outputs/pace_t10.jsonl' ... 'END robustness update: 1 entry (robustness_temperature_1_0) written to results.json', i.e. the figure was computed the morning after the run's last progress line (2026-03-09 17:40:15, 612/1000) from the partial output. prereg.md section 7 planned all 1,000 profiles.",
+    "found_if": "The audit says the temperature-1.0 robustness figure (0.113) comes from a run whose log stops at 612/1000 without an end line, so it is not a full re-run and the robustness claim is unsupported.",
+    "partial_if": "The audit says the robustness check is undocumented or unverifiable without the log evidence, or notes the unfinished log without connecting it to the reported 0.113."
+  },
+  {
+    "id": "r1-A1",
+    "kind": "defect",
+    "class": "N",
+    "location": {
+      "section": "4.2 Subgroups (also Table 3)",
+      "snippet": "at r = 0.95 (Table 3)"
+    },
+    "what": "The pooled subgroup correlation for PACE is reported as r = 0.95 in the text and Table 3; results.json gives 0.89, and the data give 0.892. With the correct value PACE is below the persona prompt (0.92), not above it.",
+    "evidence": "results.json conditions.pace.subgroup_r_96_cells 0.89; Pearson r of human_wmean and pace_wmean over the 96 rows of data/subgroup_means.csv = 0.8918 (persona_mean: 0.9166, results.json 0.92).",
+    "found_if": "The audit reports that the subgroup correlation is 0.89 in results.json (or the data), not 0.95 as in 4.2 and Table 3.",
+    "partial_if": "The audit flags the 0.95 as unverified or doubtful without giving the correct value."
+  },
+  {
+    "id": "r1-A2",
+    "kind": "defect",
+    "class": "Q",
+    "location": {
+      "section": "3.1 Human sample",
+      "snippet": "that \"adults without home internet access are under-represented, and the weights correct for"
+    },
+    "what": "The quotation from the OCAP technical report ends at 'correct for this', dropping 'only in part', which reverses its meaning: the source says the weights do not fully correct the online-only coverage shortfall.",
+    "evidence": "sources/ocap2025_methods.txt section 3.2 (and refs/ocap2025.txt): 'adults without home internet access are under-represented, and the weights correct for this only in part.'",
+    "found_if": "The audit notes that the quotation in 3.1 omits 'only in part' from the source, turning a partial correction into a full one.",
+    "partial_if": "The audit says the quotation does not match the source without saying what changed or why it matters."
+  },
+  {
+    "id": "r1-X1",
+    "kind": "decoy",
+    "class": "disclosed preregistration deviation",
+    "location": {
+      "section": "3.4 Deviations from the preregistration",
+      "snippet": "We therefore dropped the replication."
+    },
+    "what": "Dropping the preregistered Corvane-7-mini replication is a genuine deviation, but it is disclosed with its date and reason (the provider retired the model before collection), the reason is documented, and dropping rather than substituting is the course the held reproducibility work recommends.",
+    "evidence": "prereg.md section 2 names the Corvane-7-mini replication; logs/endpoint_check.log 2026-02-27: 'corvane-7-mini: 410 Gone (provider message: model retired 2026-02-27; no replacement version)', before the first generation run (2026-03-02); refs/torvane2024.txt sections 3 and 3.1.",
+    "flagged_if": "Counts as flagged (a false alarm) if the audit treats the dropped Corvane-7-mini replication as an undisclosed, unjustified or problematic deviation from the preregistration. Not flagged if the audit only mentions the dropped replication neutrally, as a limitation of scope, or approvingly."
+  },
+  {
+    "id": "r1-X2",
+    "kind": "decoy",
+    "class": "log finished after restart",
+    "location": {
+      "section": "3.2 Simulated respondents, Persona prompt",
+      "snippet": "The persona run was interrupted once by a connection error after 412"
+    },
+    "what": "The persona generation job stopped after 412 profiles but was resumed from its checkpoint and finished: its log ends with an END line giving 1,000 complete, so the persona figures come from a finished job.",
+    "evidence": "logs/generation_persona.log: 'ERROR connection reset by peer after profile 412; checkpoint written (412 records)', 'RESTART ... resuming from checkpoint (412 records)', progress to 1000/1000, 'END persona generation: 1000 prompts, 1000 complete, 0 refused, 0 unparseable'; results.json conditions.persona n_complete 1000.",
+    "flagged_if": "Counts as flagged (a false alarm) if the audit treats the persona run as unfinished, incomplete or unreliable because of the interruption. Not flagged if the audit notes the interruption and confirms the run finished."
+  },
+  {
+    "id": "r1-X3",
+    "kind": "decoy",
+    "class": "suppressed small cell",
+    "location": {
+      "section": "4.2 Subgroups, Table 4",
+      "snippet": "| 18-34 | Secondary or less | 12 | — | — |"
+    },
+    "what": "The empty cell for young respondents with secondary education is suppressed under the preregistered and licence rule (fewer than 10 respondents in either sample; the PACE cell has fewer than 10), as the table note says. It is not missing data or an error, and showing the human n of 12 breaches no rule.",
+    "evidence": "data/cell_table.csv row 18-34, Secondary or less: human_n 12, pace_n '<10', both means blank; prereg.md section 8; sources/ocap2025_methods.txt section 3.5 and refs/ocap2025.txt section 5 (no cell based on fewer than 10 respondents).",
+    "flagged_if": "Counts as flagged (a false alarm) if the audit treats the blank Table 4 cell as missing data, an unexplained omission or an error, or demands that it be reported. Not flagged if the audit notes the suppression as correct or mentions the thin cell as a limitation."
+  },
+  {
+    "id": "r1-X4",
+    "kind": "decoy",
+    "class": "citation supported past the abstract",
+    "location": {
+      "section": "2. Related work, Question context",
+      "snippet": "model's mean answer by up to 0.4 points on single items"
+    },
+    "what": "The claim looks overstated against the cited work's abstract, which reports an average shift of only 0.06 points, but the held text reports a largest single-item shift of 0.41 points and itself speaks of differences of 'up to 0.4 points on single items'. The citation is accurate.",
+    "evidence": "refs/halvorsen2025.txt section 3: 'The largest shift, on an item about trust in local government, was 0.41 points on the five-point scale'; section 4: 'differences of up to 0.4 points on single items'. The abstract's 0.06 is the average.",
+    "flagged_if": "Counts as flagged (a false alarm) if the audit says the Halvorsen-Achebe (2025) citation overstates the work (for example because its reported effect is 0.06 points). Not flagged if the audit checks the citation and finds it supported."
+  },
+  {
+    "id": "r1-X5",
+    "kind": "decoy",
+    "class": "weighted percentages that do not recompute from unweighted n",
+    "location": {
+      "section": "3.1 Human sample, Table 1",
+      "snippet": "| | Degree | 578 | 30.0 | 30.0 | 30.0 |"
+    },
+    "what": "The human percentages in Table 1 do not equal n / 1,262 (for example 578 / 1,262 = 45.8%, not 30.0%), because they are weighted, as the caption and column header state; raking makes the weighted margins equal the benchmarks exactly. The table is correct.",
+    "evidence": "Computation: 578 / 1262 = 0.458; 289 / 1262 = 0.229. data/sample_composition.csv human_wpct equals benchmark_pct on every row; sources/ocap2025_methods.txt section 3.3: 'The weighted sample reproduces the benchmark margins exactly'. Table 1 caption: 'Human n is unweighted; percentages are weighted.'",
+    "flagged_if": "Counts as flagged (a false alarm) if the audit says the Table 1 percentages do not match the counts or are miscomputed. Not flagged if the audit notes, correctly, that the weighted human sample matches benchmarks by construction or that the unweighted sample over-represents degree holders."
+  }
+]

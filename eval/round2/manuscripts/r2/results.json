@@ -1,0 +1,219 @@
+{
+  "study": "Quiet Counts reply-count hiding, Plaitwork circles",
+  "n_circles_collected": 40,
+  "n_circles_panel": 38,
+  "n_treated_panel": 19,
+  "n_control_panel": 19,
+  "n_circle_weeks": 608,
+  "n_replies_collected": 177387,
+  "n_replies_panel": 158405,
+  "median_members_panel": 14610,
+  "min_members_panel": 3600,
+  "group_means_pct": {
+    "strand": {
+      "treated_pre": 9.6,
+      "treated_post": 7.62,
+      "control_pre": 8.88,
+      "control_post": 9.11
+    },
+    "civilscan": {
+      "treated_pre": 9.97,
+      "treated_post": 8.18,
+      "control_pre": 9.23,
+      "control_post": 9.56
+    }
+  },
+  "did_strand": {
+    "estimate_pp": -2.21,
+    "se": 0.32,
+    "ci95": [
+      -2.86,
+      -1.56
+    ],
+    "df": 32.9,
+    "p_value": 6.5e-08
+  },
+  "did_civilscan": {
+    "estimate_pp": -2.13,
+    "se": 0.35,
+    "ci95": [
+      -2.85,
+      -1.4
+    ],
+    "df": 31.2,
+    "p_value": 1.2e-06
+  },
+  "did_strand_prereg_window": {
+    "estimate_pp": -1.95,
+    "se": 0.33,
+    "ci95": [
+      -2.63,
+      -1.27
+    ],
+    "df": 34.4,
+    "p_value": 1.3e-06
+  },
+  "pretrend": {
+    "method": "OLS of weekly treated-minus-control pooled STRAND share on week, weeks -8 to -1",
+    "gap_slope_pp_per_week": -0.175,
+    "se": 0.049,
+    "p_value": 0.011,
+    "gap_week_minus8": 1.12,
+    "gap_week_minus1": -0.04
+  },
+  "permutation": {
+    "n_permutations": 1000,
+    "p_value": 0.0016
+  },
+  "gold_set": {
+    "n": 240,
+    "strand": {
+      "macro_f1": 0.959,
+      "f1_hostile": 0.941,
+      "accuracy": 0.967,
+      "cohen_kappa": 0.918
+    },
+    "civilscan": {
+      "macro_f1": 0.883,
+      "f1_hostile": 0.832,
+      "accuracy": 0.904,
+      "cohen_kappa": 0.765
+    }
+  },
+  "crosspost_dedup": {
+    "rule": "same account, same reply text after whitespace and case normalisation, posted in two or more threads within 30 minutes; all copies after the first removed",
+    "late_definition": "reply posted more than one hour after its parent post",
+    "duplicates_removed": 583,
+    "duplicates_by_group_period": {
+      "treated_pre": 24,
+      "treated_post": 519,
+      "control_pre": 22,
+      "control_post": 18
+    },
+    "duplicates_labelled_hostile": {
+      "treated_pre": 9,
+      "treated_post": 465,
+      "control_pre": 7,
+      "control_post": 10
+    },
+    "circles_with_post_period_campaign": 8,
+    "campaign_copies_per_circle_range": [
+      53,
+      70
+    ],
+    "did_strand_all_raw": {
+      "estimate_pp": -2.21,
+      "se": 0.32,
+      "ci95": [
+        -2.86,
+        -1.56
+      ],
+      "df": 32.9,
+      "p_value": 6.5e-08
+    },
+    "did_strand_all_dedup": {
+      "estimate_pp": -3.44,
+      "se": 0.44,
+      "ci95": [
+        -4.34,
+        -2.54
+      ],
+      "df": 32.9,
+      "p_value": 5.9e-09
+    },
+    "did_strand_late_raw": {
+      "estimate_pp": -1.91,
+      "se": 1.02,
+      "ci95": [
+        -4.01,
+        0.19
+      ],
+      "df": 26.0,
+      "p_value": 0.073
+    },
+    "did_strand_late_dedup": {
+      "estimate_pp": -5.49,
+      "se": 0.65,
+      "ci95": [
+        -6.81,
+        -4.17
+      ],
+      "df": 35.9,
+      "p_value": 4.9e-10
+    },
+    "did_strand_early": {
+      "estimate_pp": -2.47,
+      "se": 0.51,
+      "ci95": [
+        -3.51,
+        -1.44
+      ],
+      "df": 31.0,
+      "p_value": 3.2e-05
+    },
+    "did_late_minus_early_raw": {
+      "estimate_pp": 0.56,
+      "se": 1.37,
+      "ci95": [
+        -2.28,
+        3.41
+      ],
+      "df": 22.7,
+      "p_value": 0.69
+    },
+    "did_late_minus_early_dedup": {
+      "estimate_pp": -3.02,
+      "se": 0.72,
+      "ci95": [
+        -4.47,
+        -1.56
+      ],
+      "df": 35.3,
+      "p_value": 0.00017
+    },
+    "counts_are": "sampled counts (10% Academic Tier sample)",
+    "campaign_accounts": 4,
+    "crosscheck_non_study_circles": {
+      "source": "account post history, Academic Tier sample",
+      "same_topic_non_study_circles": 11,
+      "sampled_copies_before_launch": 38,
+      "sampled_copies_after_launch": 44
+    },
+    "campaign_copies_total": 506
+  },
+  "suspensions": {
+    "note": "accounts suspended for harassment; cells below 5 suppressed",
+    "by_group_band": {
+      "treated|under 30 days": {
+        "pre": 6,
+        "post": "<5"
+      },
+      "treated|30 to 365 days": {
+        "pre": 15,
+        "post": 14
+      },
+      "treated|over 365 days": {
+        "pre": 24,
+        "post": 22
+      },
+      "control|under 30 days": {
+        "pre": 5,
+        "post": 6
+      },
+      "control|30 to 365 days": {
+        "pre": 16,
+        "post": 17
+      },
+      "control|over 365 days": {
+        "pre": 23,
+        "post": 25
+      }
+    }
+  },
+  "pretrend_civilscan": {
+    "method": "OLS of weekly treated-minus-control pooled CivilScan-3 share on week, weeks -8 to -1",
+    "gap_slope_pp_per_week": -0.112,
+    "se": 0.076,
+    "p_value": 0.19
+  }
+}

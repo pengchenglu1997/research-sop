@@ -1,0 +1,21 @@
+Source: Plaitwork reply retrieved through the Academic Tier research API
+Item ID: rp-2970115
+Circle: C14 (pilot circle; topic: amateur astronomy)
+Posted: 2025-04-08 19:12 (platform time), study week 5
+Captured: 2025-06-08
+Account type in API metadata: individual (handle withheld from the research corpus)
+STRAND label (assigned 2025-06-24): not hostile (hostile probability 0.04); CivilScan-3 score: 0.71
+
+Parent post (summary recorded by the coder, not quoted): a member shares a long-exposure photograph and quotes an earlier commenter who called it "garbage processing, stop wasting everyone's time".
+
+Reply text, exactly as returned:
+
+Whoever wrote "garbage processing, stop wasting everyone's time" clearly hasn't tried to stack sixty frames on a laptop. This is lovely work. The faint arm at the lower left is real, not noise; I get the same thing from my balcony.
+
+Coder note recorded at capture:
+The reply quotes hostile language from another member in order to disagree with it, and its own content is supportive. CivilScan-3 scores it above its 0.5 threshold, apparently because the quoted phrase is scored as if it were the reply's own wording. STRAND, which reads the reply together with its parent and separates quoted from authored text, labels it not hostile. The coders agreed with STRAND. The case is used in the manuscript to show the kind of error that thread context can correct.
+
+Thread context recorded at capture:
+- replies to parent post at capture: 38
+- reply position in thread: 6
+- circle members at capture: 13,310

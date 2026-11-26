@@ -1,0 +1,13 @@
+Hallqvist, D., and Moreau-Ilunga, P. (2022). After the label: engagement with state-affiliated accounts on Quillr. Journal of Digital Political Communication, 6(1), 55-78.
+
+Abstract. In 2020 the microblogging platform Quillr began labelling accounts of state-affiliated media in one mid-sized European country. We compare engagement with the 38 labelled accounts in the eight weeks before and after the change, using 912,000 engagement events (likes, reposts and replies) collected through the platform's public interface. Engagement per post fell by 18% after the label appeared. We discuss what this before-after comparison can and cannot show.
+
+Data. We collected all posts by the 38 labelled accounts and all engagement events on them during the 16 weeks, together with posts and engagement of 120 private news accounts in the same country. Because the label was introduced in this one country only, and on the same day for all labelled accounts, we have no group of state-affiliated accounts that went unlabelled.
+
+Results. Mean engagement per post with labelled accounts fell from 412 to 338 events (-18%). Engagement with private news accounts in the same country fell by 6% over the same weeks. Replies fell more than likes (-24% against -15%). The share of replies containing words such as "propaganda" rose from 3.1% to 4.0%.
+
+What the comparison can show. Two other things changed in the weeks around the label. The platform adjusted its ranking of political content, by its own announcement, nine days after the label appeared, and a national holiday period began in the fourth week after it. The fall among private news accounts suggests that part of the drop has nothing to do with the label, but private accounts are not a good stand-in for state accounts, whose audiences differ. A design with state-affiliated accounts that were not labelled, observed over the same weeks, would separate the label from these other changes. Our data could not rule out a label effect anywhere between zero and a fall of about 20% once the private-account trend is taken into account, and effects smaller than 10% would be invisible to us.
+
+What we cannot say. We cannot say where the lost engagement went. Engagement is the only outcome we observe, and only on the 158 accounts in our collection.
+
+Limitations. One country, one platform, eight weeks each side. Engagement is not exposure: we do not observe how many people saw a post without engaging.

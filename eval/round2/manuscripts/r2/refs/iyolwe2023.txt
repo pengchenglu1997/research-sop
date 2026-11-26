@@ -1,0 +1,25 @@
+Iyolwe, N., Stratham, P. and Penhallow, G. (2023). Reading the room: thread-aware hostility detection for social media replies. Proceedings of the Symposium on Thread and Dialogue Modelling, 1408-1421.
+
+Abstract
+
+Most hostility classifiers score a reply on its own. We present a thread-aware model that reads each reply together with its parent and the two preceding replies. On a new benchmark of 9,200 replies in context, the model improves macro-F1 over a strong single-message baseline from 0.76 to 0.83.
+
+1. Model
+
+The model encodes the parent, the two preceding replies and the target reply as separate segments. The target reply is encoded as written, including any text it quotes from other messages. A final layer predicts a binary hostile label with a calibrated probability.
+
+2. Benchmark
+
+The benchmark was sampled uniformly at random from 300 threads on three platforms, and annotators labelled each reply after reading the thread. We release the item identifiers and labels.
+
+3. Results
+
+Gains were largest for replies whose hostility depends on the thread, such as remarks about how many people have disagreed with the poster. Gains were small for replies whose hostility is explicit, and for replies that quote their parent, which the model, reading the target as written, still often scores by the quoted words. Separating quoted from authored text is left to future work.
+
+4. Calibration and sampling
+
+We stress that the benchmark is a uniform sample. In early development we evaluated on items where the model was confident, and macro-F1 on those items was above 0.95; on the uniform sample it was 0.83. Evaluation sets chosen by the model's own confidence measure the easy cases and overstate accuracy.
+
+5. Downstream use
+
+We have not tested whether the gains change estimates in downstream social science analyses. Where classifier errors are stable across the groups and periods compared, a better classifier may sharpen estimates without changing them. We leave this question to future work.

@@ -1,0 +1,38 @@
+Marchbank, Tobiah, and Ines Quennell. 2022. "Language models as annotators of peer support:
+Agreement, drift and validation design." Computational Communication Notes 4: 77-101.
+
+Abstract. We compare three instruction-tuned language models with trained human coders on 3,000
+replies from two peer-support forums, coded for five support types. The best model reached kappa
+= 0.78 against adjudicated human labels on primary type, within the range of human-human
+agreement on the same items (0.74 to 0.82). Agreement was stable across forums but fell for
+replies under 15 words. We also examine how validation design changes the agreement a study
+reports.
+
+1. Models and prompting. Each model received the codebook as a system message with worked
+examples and returned structured output. Temperature was fixed at 0. Agreement on primary type
+was highest for informational and emotional support and lowest for esteem support.
+
+2. Validation design matters. In a second experiment we asked six coders to label the same 400
+replies twice, four weeks apart, under two designs. In the blind design, coders labelled each
+reply from the codebook alone. In the review design, which several annotation tools offer by
+default, coders saw the model's proposed label and confirmed or corrected it. Under the review
+design, model-human agreement rose from kappa = 0.71 to 0.89, and human-human agreement rose from
+0.76 to 0.88, because coders accepted the proposed label in most borderline cases. The two designs
+did not differ on clear cases; the whole gain came from the replies on which blind coders
+disagreed with each other.
+
+We conclude that agreement measured under a review design is not evidence that a model labels as
+humans would; it measures how often coders accept the model's suggestion. Validation sets should
+be coded blind to model output, and agreement figures from review-mode coding should not be
+compared with human-human agreement from blind coding.
+
+3. Short replies. Replies under 15 words, mostly short affective tokens, were the main source of
+model error; models tended to code them as no support where humans coded emotional support.
+
+4. Drift. Re-running the same prompt on the same items three months later changed 2.1% of primary
+labels for the hosted models and none for the locally run open-weight model, which is why we
+recommend fixing and archiving the model version.
+
+5. Recommendations. (a) Fix the model version and prompt before seeing the analysis data. (b) Code
+the gold set blind to model output. (c) Report agreement by support type, not only overall. (d)
+Report results for short replies separately.

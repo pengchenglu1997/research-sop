@@ -1,0 +1,13 @@
+Osei-Brandvold, A. (2024). Beyond the list: mapping state-linked media that platform labels miss. New Media Governance, 12(4), 389-412.
+
+Abstract. Platform labels for state-affiliated media rest on lists of outlets that a platform's policy team classes as state-controlled. I ask what those lists leave out. Using public funding records, corporate registries and ownership filings in twelve countries, I map 640 outlets with documented state funding or ownership that are active on at least one of three large platforms. Of these, 71% carried no state-affiliation label on any platform at the time of mapping.
+
+Method. An outlet entered the map if public records showed that a government body owned it, held a controlling share through a holding company, or provided more than half of its funding in the last three years. For each outlet I recorded the form of the link (direct ownership, holding company, ministry grant, agency), its presence on each platform, and whether it was labelled there.
+
+Findings. Labels covered most outlets that a government owns directly and that present themselves as national broadcasters. They covered few of the others: outlets registered as private companies but funded by a ministry (12% labelled), regional broadcasters owned through a state holding company (19%), and channels run by state-funded cultural or tourism agencies (4%). Several unlabelled outlets carried the same segments as labelled ones, sometimes on the same day, and in three countries the unlabelled outlets had grown faster on the platforms than the labelled ones over the two years before mapping.
+
+Argument. Label policies define state affiliation by formal control, which is the form of link easiest for a policy team to verify. Governments that want an audience on a platform without a label have other forms of link available, and the map suggests they use them. A label that covers only formally controlled outlets may therefore give viewers a false sense that unlabelled content is independent.
+
+What this study does not show. The map shows which outlets are labelled and which are not; it does not show what audiences do. The map also reflects what public records reveal, which varies by country; it is more complete where registries are open.
+
+Data availability. The map is released with this article, with the record behind each entry.

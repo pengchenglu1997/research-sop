@@ -1,0 +1,30 @@
+Velloso-Ruiz, Amparo, and Tamsin Wrexley. 2023. "Annotation at scale: Language-model coding in
+computational social science, 2019-2022." Annual Review of Computational Social Inquiry 2: 1-28.
+
+Abstract. Between 2019 and 2022 the share of computational social science papers that used a
+language model to label text rose from under 2% to 23% in the eight journals we survey. We
+describe what the models were asked to do, how their labels were checked, and what the papers did
+with them.
+
+1. Tasks. Of 318 papers that used a language model as an annotator, most coded stance, topic, or
+the presence of a category from an existing codebook. A smaller group, 41 papers, built new
+measures by combining several model-coded items into an index.
+
+2. Cost and speed. Papers that reported costs labelled text at between a twentieth and a
+hundredth of the cost of trained human coders. The time from codebook to labelled corpus fell from
+months to days, which most papers presented as the main advantage of the approach.
+
+3. Validation. Most papers (79%) compared model labels with human labels on a sample. Sample sizes
+ranged from 50 to 5,000 items, with a median of 300. Fewer than a third reported how the human
+labels were produced, for example whether coders saw model output. A minority (12%) compared the
+model with a simple reference such as a keyword list or majority-class labels.
+
+4. Uses. Labels were most often used to estimate the prevalence of a category in a corpus, to
+compare prevalence between groups or periods, or as outcomes in regressions. Papers that built
+indices rarely reported the reliability of the combined items.
+
+5. Reporting. We recommend that papers report the model version, the full prompt, the validation
+design, and agreement by category, and that they archive the labels.
+
+6. Scope. The survey covers English-language journals and conference proceedings; work published
+only as preprints is not included.

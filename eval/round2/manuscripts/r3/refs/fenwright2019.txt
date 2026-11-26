@@ -1,0 +1,44 @@
+Fenwright, Odalys. 2019. "Who gets comforted? Newcomer status and emotional replies in five
+online health forums." Journal of Online Health Communication 11 (2): 141-163.
+
+Abstract. Online health forums are often described as especially welcoming to people who have
+just arrived. We test that description in five English-language forums (two for family
+caregivers, three led by patients) using 6,240 threads posted between 2014 and 2017. Threads were
+coded by trained human coders for whether the first reply contained emotional support. Pooled
+across forums, threads opened by newcomers were more likely than threads opened by established
+members to receive an emotional first reply (odds ratio 1.31, 95% CI 1.15 to 1.49). We discuss what
+the welcome of newcomers means for retention and for the moderation of health forums.
+
+1. Data and coding. We define a newcomer as a member posting their first thread within a month of
+registering. Two coders labelled the first reply of every thread for the presence of emotional
+support (sympathy, reassurance, expressions of care); agreement on a double-coded subset of 600
+threads was kappa = 0.79. The five forums differ in who writes in them: in the two caregiver
+forums most members support a relative with dementia or a stroke; the three patient-led forums
+serve people with kidney disease, type 1 diabetes and multiple sclerosis.
+
+2. Pooled results. Table 2 gives the pooled estimate reported in the abstract. Adding forum fixed
+effects leaves the pooled odds ratio almost unchanged (1.29).
+
+3. Results by forum type. The pooled estimate hides a split by forum type, and we consider this
+split the main finding of the study. In the two caregiver forums, newcomers' threads received an
+emotional first reply far more often than established members' threads (odds ratio 1.74, 95% CI
+1.46 to 2.07). In the three patient-led forums the direction reversed: threads opened by
+established members drew emotional first replies more often than threads opened by newcomers
+(odds ratio 0.84, 95% CI 0.71 to 0.99). The reversal held in each of the three patient-led forums
+taken separately, including the kidney-disease forum (odds ratio 0.81). Because the caregiver
+forums are larger, they dominate the pooled estimate.
+
+Our reading of the patient-led forums is that long-standing members build relationships in which
+emotional replies are exchanged among people who know each other's histories, while newcomers'
+first posts, which are usually requests for information about a diagnosis or treatment, are
+answered first with information. In caregiver forums, by contrast, newcomers often arrive in
+crisis and the community's norm is to comfort first.
+
+4. Implications. We caution against reading the pooled estimate as a property of health forums in
+general, and in particular against applying it to patient-led forums, where the evidence here
+points the other way. Studies of a single forum should state which kind of forum they study
+before drawing on the pooled literature.
+
+5. Limitations. All five forums are English-language and were studied over the same period. The
+newcomer definition relies on registration dates, which some members reset by opening new
+accounts.

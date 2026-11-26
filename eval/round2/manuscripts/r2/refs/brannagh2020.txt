@@ -1,0 +1,25 @@
+Brannagh, D. (2020). Where general-purpose toxicity classifiers go wrong: an error analysis on threaded conversations. Proceedings of the Lakeside Workshop on Abusive Text, 61-74.
+
+Abstract
+
+General-purpose toxicity classifiers are widely used to measure hostility in social media research. On standard single-message benchmarks, three widely used classifiers reach accuracies between 0.89 and 0.93, and their scores correlate strongly with each other. We ask where their errors fall when they are applied to replies inside threaded conversations rather than to isolated messages.
+
+1. Data
+
+We drew 6,000 replies from 400 threads on two discussion platforms and had each labelled by three annotators who saw the full thread. Annotators agreed well (Krippendorff's alpha 0.81).
+
+2. Overall performance
+
+On isolated replies, the three classifiers performed close to their published benchmark figures. Inside threads, performance fell: macro-F1 dropped by between 0.06 and 0.11 points, mainly because of false positives.
+
+3. Where errors concentrate
+
+We coded every false positive for its likely source. The single largest group, 41 percent of false positives across the three classifiers, were replies that quoted the message they answered. When a reply quotes hostile language in order to object to it, or to report it, the classifier scores the quoted words as if the replier had written them. The next largest groups were reclaimed in-group terms (19 percent) and sarcasm directed at the replier's own side (12 percent). False negatives were fewer and more varied; the largest group was hostility expressed through reference to the thread itself, such as mocking a poster for the number of people who had disagreed with them.
+
+4. Implications
+
+Classifier error inside threads is not random noise. Because quoting is more common in contentious threads, false positives rise with the very hostility researchers try to measure. Studies that compare levels of hostility across communities with different quoting norms should be cautious. Studies that compare changes within the same communities are less exposed, since quoting norms change slowly.
+
+5. Recommendations
+
+We recommend that classifiers used on threads either receive the parent message as context or separate quoted from authored text before scoring.

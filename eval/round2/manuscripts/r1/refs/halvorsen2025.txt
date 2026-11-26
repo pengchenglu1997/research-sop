@@ -1,0 +1,13 @@
+Halvorsen-Achebe, Mirela (2025). Order of response options and language-model survey answers. Brannock Review of Survey Computation 4(1): 18-39.
+
+Abstract. Human respondents are known to be affected by the order in which response options are shown. We test whether language models answering survey items are affected in the same way. Across 30 five-point items and three hosted models, reversing the order of the options changed mean answers by small amounts on average (0.06 scale points), comparable to the effects documented for people answering on a screen.
+
+1. Design. Each item was asked under two orders: from "strongly disagree" to "strongly agree" and the reverse. Profiles were held fixed, and each item and order was asked 400 times per model.
+
+2. Average effects. Averaged over items and models, reversing the order moved the mean answer by 0.06 scale points towards the option shown first, and the direction of the shift matched the primacy effect found among human web respondents.
+
+3. Item-level effects. The average hides large differences between items. On items about trust in public bodies and about civic duties, effects were much larger. The largest shift, on an item about trust in local government, was 0.41 points on the five-point scale; six of the 30 items shifted by more than 0.25 points for at least one model. Items with a strong social norm showed the largest effects, and items about income redistribution the smallest.
+
+4. Recommendation. Any study that compares simulated answers with a fielded human questionnaire should show the options in the order the human respondents saw. Studies that randomise option order for the model, but not for the people, may introduce differences of up to 0.4 points on single items that have nothing to do with the attitudes being compared.
+
+5. Limitations. English-language items only; three models; options always shown as a vertical list.

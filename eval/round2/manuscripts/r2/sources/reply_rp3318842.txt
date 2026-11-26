@@ -1,0 +1,21 @@
+Source: Plaitwork reply retrieved through the Academic Tier research API
+Item ID: rp-3318842
+Circle: C05 (pilot circle; topic: home renovation)
+Posted: 2025-02-11 21:47 (platform time), study week -3
+Captured: 2025-06-04
+Account type in API metadata: individual (handle withheld from the research corpus)
+STRAND label (assigned 2025-06-24): hostile (hostile probability 0.97); CivilScan-3 score: 0.88
+
+Parent post (summary recorded by the coder, not quoted): a member asks whether a load-bearing wall can be partly opened for a pass-through, and says they have already started.
+
+Reply text, exactly as returned:
+
+Two hundred replies already telling you to stop and you're still asking. Nobody here owes you a free structural survey. If the ceiling comes down that's on you, and honestly people who post half-demolished walls for attention deserve whatever the inspector does to them.
+
+Coder note recorded at capture:
+The reply addresses the original poster directly, refers to the size of the thread ("two hundred replies") as a reason for its tone, and ends with a statement that the poster deserves harm. Both coders assigned the hostile label in the training round. The reply was one of the cases discussed during coder training as an example of hostility that points to the thread's visible size. It is stored here only as the text of a quotation used in the manuscript.
+
+Thread context recorded at capture:
+- replies to parent post at capture: 214 (count visible to the research API)
+- reply position in thread: 187
+- circle members at capture: 7,480

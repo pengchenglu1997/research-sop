@@ -1,0 +1,13 @@
+variable,category,human_n,human_wpct,benchmark_pct,pace_n,pace_wpct
+age,18-34,277,30.0,30.0,211,30.0
+age,35-54,429,34.0,34.0,324,34.0
+age,55+,556,36.0,36.0,412,36.0
+edu,Secondary or less,289,38.0,38.0,198,38.0
+edu,"Post-secondary, no degree",395,32.0,32.0,301,32.0
+edu,Degree,578,30.0,30.0,448,30.0
+gender,Women,679,51.0,51.0,514,51.0
+gender,Men,583,49.0,49.0,433,49.0
+region,North,285,24.0,24.0,218,24.0
+region,East,405,31.0,31.0,301,31.0
+region,South,333,27.0,27.0,255,27.0
+region,West,239,18.0,18.0,173,18.0

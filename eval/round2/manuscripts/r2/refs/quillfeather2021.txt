@@ -1,0 +1,23 @@
+Quillfeather, R. and Odunsi, T. (2021). Hiding like counts and hostile replies: evidence from a staggered rollout on a discussion platform. Journal of Online Community Research 9(2): 114-139.
+
+Abstract
+
+Visible engagement metrics are often blamed for pile-ons: a high count signals that a thread is where the action is, and newcomers arrive primed to take sides. We study a discussion platform that removed like counts from public view in 312 communities in three waves during 2019. Using the staggered timing of the waves and communities not yet treated as comparisons, we estimate the effect of hiding like counts on the share of replies that an off-the-shelf classifier labels hostile. Across all treated communities, hiding like counts reduced the hostile share by 0.9 percentage points, about a tenth of the pre-rollout mean.
+
+1. Setting and data
+
+The platform hosts topical communities that range from a few dozen to more than a hundred thousand members. The rollout was decided by the platform's product team, which assigned communities to waves by the first letter of the community's internal identifier, a rule we confirmed with the team. We collected 2.4 million replies through the platform's full-stream partner access, covering eight weeks before and twelve weeks after each wave.
+
+2. Estimation
+
+We estimate a stacked difference-in-differences model with community and week fixed effects and standard errors clustered by community. Event-study coefficients for the eight pre-rollout weeks are small and jointly indistinguishable from zero (p = 0.64), which is what an assignment rule unrelated to community conditions would lead one to expect.
+
+3. Heterogeneity by community size
+
+The pooled estimate hides a sharp difference by size. We split communities at 2,000 members, the platform's own threshold for assigning a paid community manager. In communities below 2,000 members, hiding like counts reduced the hostile share by 1.7 percentage points (95% CI 1.1 to 2.3). In communities of 2,000 members or more, the estimate was positive, 0.4 points, with a confidence interval from -0.3 to 1.1. The reduction in the pooled estimate is therefore carried by small communities, which make up 71 percent of treated communities but only 18 percent of replies. We do not find a reduction in large communities, and our data cannot rule out a small increase there.
+
+We read this as a sign that like counts work as a social signal mainly where members recognise one another. In large communities, where most repliers are strangers to the original poster, hostility may be driven by other features, such as ranking or notifications, that the rollout did not change.
+
+4. Limitations
+
+Our outcome rests on a general-purpose classifier whose errors may differ across communities. Our communities differ from those on platforms that hide reply counts rather than like counts, and we caution against carrying the pooled estimate to settings dominated by large communities.

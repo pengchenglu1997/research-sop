@@ -1,0 +1,13 @@
+Ruehl, Annika; Danquah-Ives, Kofi and Sorrentell, Maren (2023). Simulated respondents: conditioning language models on survey profiles. Proceedings of the Conference on Computation and Society 2023, 212-226.
+
+Abstract. We propose conditioning a large language model on the demographic profile of a real survey respondent and asking it the respondent's survey items, producing a simulated respondent for each human one. Across 20 attitude items from two national surveys, simulated item means fall within 0.3 scale points of the human means on most items. We describe the prompt format, the parsing rules and the main failure modes.
+
+1. Method. For each human respondent, the profile (age, gender, education, region, employment) is written into a short third-person description and placed in the system message: "You are answering a survey as the person described below." Each item is then asked in a separate request, so that the model's answer to one item cannot depend on its answer to another. We call this the persona prompt. Answers are parsed as the first number in the reply.
+
+2. Results. Across the 20 items, the mean absolute difference between simulated and human item means was 0.27 scale points (range 0.04 to 0.71). Simulated answers clustered more tightly than human ones: the standard deviation of simulated answers was on average 61 percent of the human standard deviation, and the midpoint and the category next to the human mode were over-chosen.
+
+3. Failure modes. (a) Compression: simulated distributions are too narrow, so that a good match of means can hide a poor match of distributions; we therefore recommend a distributional distance, such as the total variation distance, as the main comparison measure, with mean differences as a secondary summary. (b) Agreement bias: on agree-disagree items, simulated respondents agree more often than human ones. (c) Refusals: a small share of profiles, usually under 2 percent, are refused by the model.
+
+4. Discussion. Persona prompts are cheap and give item means close to human ones for many items. They should not be read as estimates for individuals: a simulated respondent's answers match the answers of the human respondent whose profile it carries only slightly more often than chance.
+
+5. Limitations. Two surveys, one model family; we did not vary temperature.

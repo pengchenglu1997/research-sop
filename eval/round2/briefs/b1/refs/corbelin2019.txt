@@ -1,0 +1,19 @@
+Corbelin, Agathe. 2019. Weighting and Error in Household Surveys: A Practitioner's Guide. 2nd ed. Halverton: Meridale Academic Press. Excerpts from Chapter 4, "Weighting to population margins", and Chapter 7, "Bias, variance and sample size".
+
+Chapter 4 (excerpt)
+
+Almost every household survey published today is weighted. The sample achieved never matches the population it was drawn from: some groups are easier to reach, some more willing to respond. The analyst corrects for this by giving each respondent a weight so that the weighted sample matches known population totals.
+
+The standard procedure, used by national statistical offices and by most academic and commercial surveys for several decades, is raking, also called iterative proportional fitting. The analyst chooses a set of variables for which population margins are known, usually from a census: typically age group, sex, education and region. The weights are adjusted to match the first margin, then the second, and so on, cycling until all margins match. Raking needs only the one-way margins, not the full cross-tabulation, which is why it is so widely used. Post-stratification, which matches the full cross-classification when it is known, is the special case with a single combined variable. Software for both has been part of standard statistical packages for many years.
+
+Raking is a correction for the composition of the sample. It cannot correct for differences within a cell. If the young graduates who answered a survey hold different views from the young graduates who did not, no weight built from age and education will fix that. Weighting removes the part of the error that the weighting variables explain, and only that part.
+
+Raking is applied in the same way to non-probability and quota samples, such as online opt-in panels, where it is likewise the routine first adjustment.
+
+Chapter 7 (excerpt)
+
+Students often learn that a larger sample gives a more accurate estimate. This is true of only one part of the error. The total error of a survey estimate is the sum of its variance, which comes from which units happened to be drawn and falls as the sample grows, and its bias, which comes from how units were selected, how they responded and how they were measured, and does not fall with sample size at all. A biased procedure applied to a larger sample gives a more precise estimate of the wrong value.
+
+A familiar consequence: a very large non-probability sample can produce a worse estimate than a small probability sample, because its bias dominates. Reporting a confidence interval computed from the large sample's size invites readers to treat it as accurate when it is merely precise.
+
+The same holds for estimates in small areas. When a survey has few respondents in a district, analysts are tempted to borrow strength from elsewhere, for instance by modelling district estimates from national patterns. This can reduce variance, but it pulls each district toward the pattern it borrows from, and the less the district resembles that pattern, the larger the bias. Small-area methods are judged by whether their bias in districts with known values is acceptable, not by how narrow their intervals are.

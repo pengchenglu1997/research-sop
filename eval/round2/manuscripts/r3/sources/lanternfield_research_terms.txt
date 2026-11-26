@@ -1,0 +1,36 @@
+Lanternfield Research Terms, version 4 (effective 1 September 2022)
+Issued by the Halden Kidney Trust, which operates the Lanternfield forum
+
+1. Scope. These terms govern the use of Lanternfield content by researchers who receive data
+through the Lanternfield research export service. Researchers must hold ethics approval from
+their institution and must name the export job in their approval documents.
+
+2. What the export contains. The export service delivers public threads that match a
+researcher's query, together with their replies and limited author metadata (account creation
+date and date of first thread). The service does not deliver private messages, content in
+members-only subforums, or threads already removed by moderators.
+
+3. Handles. Member handles are delivered so that researchers can link posts by the same author.
+They must be replaced with pseudonymous identifiers before analysis files are shared within a
+research team, and they must never appear in research outputs.
+
+4. Quotation.
+4.1 A post by a member may be quoted verbatim in a research output only while the post remains
+public on Lanternfield, and only without the member's handle. Before publication researchers must
+check that every quoted post is still public. A post that has been deleted by its author or
+removed by moderators must not be quoted or paraphrased closely enough to be found by search.
+4.2 Researchers should prefer short quotations and should not quote posts that describe a third
+party in identifiable detail.
+4.3 Posts by verified organisational accounts, which carry the Trust badge (including the Halden
+Kidney Trust's own team account and the accounts of partner charities), are public statements of
+those organisations. They may be quoted verbatim with their handle.
+
+5. Aggregate use and release.
+5.1 Aggregate statistics may include posts that were public at the time of export, even if they
+are later deleted, provided that no deleted post can be identified from the statistics.
+5.2 Datasets released with a research output must not contain handles or the text of posts, must
+use identifiers that cannot be mapped back to Lanternfield post addresses, and must exclude posts
+that are no longer public at the time of release.
+
+6. Deletion checks. Researchers must run the deletion check provided with the export service
+before publication and again before any data release.

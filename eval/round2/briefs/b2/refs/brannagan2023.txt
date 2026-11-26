@@ -1,0 +1,13 @@
+Brannagan, K., and Ferreira-Haukeland, O. (2023). What the research API gives you: comparing sampled API data with a full crawl on Pictor. Computational Social Science Methods, 4(3), 201-226.
+
+Abstract. Several platforms now offer researchers a sampled research API: rather than all public content, the API returns a random sample at a documented sampling fraction. We compare what the Pictor research API returned for 50 public accounts over six months with a full crawl of the same accounts. The sample was close to random within a day, but the documented fraction changed twice without notice, view counts depend on when a record is retrieved, and deleted content is missing in a way that is not random.
+
+The comparison. For 50 accounts, chosen to span sizes and topics, we crawled every public post daily and pulled the API sample for the same accounts and days. Within any one day, the posts the API returned did not differ from the crawl in length, topic or account size beyond what chance would produce. Across days, the share of posts returned was 2.0% as documented for most of the period, but 1.2% for 19 days in the third month and 3.1% for 11 days in the fifth. Neither change was announced, and the documentation was not updated. A researcher who did not hold a crawl would not have noticed.
+
+Counts. The API reports each post's view and like counts at the moment the record is retrieved. Counts keep growing for weeks after posting, so two posts retrieved at different ages are not comparable. In our crawl, a post's views at 30 days were on average 82% of its views at 60 days. We recommend recording retrieval time for every record and comparing counts only at a fixed age, or modelling age explicitly.
+
+Deletion. Posts deleted before retrieval are absent. Deleted posts were more often on political topics and more often from small accounts, so the sample of surviving posts under-represents exactly the content many studies are about.
+
+Practice in the field. Most studies we reviewed (31 of 44 using sampled APIs) report raw counts from the sample, with no adjustment for sampling. Some scale counts up by the documented fraction; a few compare shares within the sample. There is no shared practice in computational social science for working with such data, and the papers that adjust rarely say why they chose the adjustment they did.
+
+Limitations. One platform, 50 accounts, six months. Other platforms' APIs may sample differently, for instance by account rather than by post.

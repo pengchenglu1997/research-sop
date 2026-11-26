@@ -1,0 +1,39 @@
+Illingsworth, Corliss, and Rhian Pemberly. 2020. "A typology of support for online health
+communities: Five types and their decision rules." Health Communication Methods 6 (1): 22-47.
+
+Abstract. Research on online health communities uses many overlapping schemes for coding the
+support that members give one another. We consolidate them into five types, informational,
+emotional, esteem, network and tangible, and give decision rules for the cases on which coders
+most often disagree. In a test on 1,800 replies from four forums, two coders using the rules
+reached kappa = 0.81 on the primary type.
+
+1. Why consolidate. A review of 64 coding schemes found 31 distinct labels for what is, on
+inspection, the same handful of behaviours. Informational support (facts, advice, referrals) and
+emotional support (sympathy, care, reassurance) appear in nearly every scheme. Esteem support,
+which affirms the person's abilities or choices, is often merged with emotional support but
+behaves differently: it is given more often to members who report a decision they have already
+made. Network support, which offers belonging ("you are not alone here"), and tangible support,
+which offers to do something concrete, are rarer in online settings but are the types members
+most often mention when they explain why they stayed.
+
+2. Multi-label coding. Replies routinely mix types: a reply may explain a treatment and also
+express sympathy. We therefore recommend marking every type present and, separately, naming a
+primary type. Prevalence should be reported as the share of replies in which each type is present;
+these shares need not sum to 100%. Agreement should be reported on the primary type, where a
+single label per reply makes kappa interpretable.
+
+3. Decision rules. (a) Personal experience offered as company is network support; offered as a way
+to solve the problem it is informational. (b) Referring the person to a professional is
+informational, not tangible. (c) Short affective tokens ("hugs") are emotional. (d) Moderation
+notes and thanks without content are coded as no support.
+
+4. Test. Two coders labelled 1,800 replies from four forums (kidney disease, arthritis, epilepsy,
+long-term pain). Agreement on primary type was kappa = 0.81; agreement on the presence of each type
+ranged from kappa = 0.66 (esteem) to 0.88 (informational). Disagreements concentrated on the
+boundary between emotional and esteem support.
+
+5. What the typology does not do. It classifies kinds of support; it does not measure how much
+support a reply gives, how good it is, or whether it helps. We considered adding an intensity
+scale and decided against it, because coders' judgements of intensity in our pilot depended
+heavily on reply length and on the coder, and because the categories of the scales we tried did
+not behave as equally spaced steps.

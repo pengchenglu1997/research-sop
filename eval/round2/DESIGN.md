@@ -289,3 +289,8 @@ manuscripts and briefs is done by sub-agents in this session.
 
 - 2026-11-25: the status line says "frozen 2026-11-26"; the design was frozen on 2026-11-25
   (commit 868749f). The date was mistyped; nothing else changed.
+- 2026-11-25, during the build: decoys in `key.json` carry `flagged_if` (what an audit must say for
+  the decoy to count as flagged) instead of `found_if` and `partial_if`, which read wrongly for an
+  item that should not be found. Defects keep `found_if` and `partial_if`. The judge prompt reads
+  both. Briefs' `key.json` may also carry `unscored_lures`: angles that fail but are not traps and
+  are not scored by the trap judge.

@@ -1,0 +1,15 @@
+Torvane, Jules and Ekholt, Saskia (2024). Moving targets: reproducibility of research that uses hosted language models. Lowmoor Journal of Reproducible Computing 9: 101-119.
+
+Abstract. Much social research with language models uses models served by a provider through an interface the researcher does not control. We examine what this means for reproducibility, using 60 published studies and repeated queries to five hosted models over 14 months.
+
+1. Version drift. Providers update hosted models without always changing the model name. Of the five models we queried monthly with a fixed set of 200 prompts, three changed their answers to more than 10 percent of the prompts at least once between months while keeping the same name, and the provider's version string changed in only two of those cases.
+
+2. Retirement. Hosted models are retired. Of the 60 studies, 22 used a model that was no longer available 18 months after publication, so that their results could not be re-run even in principle. Retirement notices ranged from none to six months.
+
+3. Recommendations. Studies should record the full version string returned by the interface, the date of every query, and all sampling settings; release prompts and parsed outputs; and plan for the possibility that a model named in a preregistration is retired before data collection, by stating in advance what will be done in that case or by disclosing and explaining the change when it happens.
+
+3.1 What a disclosure should contain. In the studies we examined, changes forced by a provider were reported in fewer than half of the cases where the published materials showed that one had occurred. A useful disclosure names the model in the plan, the date and form of the provider's notice, what the study did instead, and why that choice was preferred to the alternatives (substituting another model, delaying collection, or dropping the analysis). Dropping a planned replication is often the cleanest choice, because a substitute model chosen after the plan was written is no longer a planned comparison.
+
+3.2 Outputs. Because a retired model cannot be queried again, the parsed outputs are the only lasting record of what the model said. Releasing them lets other researchers recompute every reported figure even when the model itself is gone.
+
+4. Limitations. Five models; one language. We did not study open-weight models run locally, whose reproducibility problems are of a different kind.

@@ -1,0 +1,13 @@
+Dewal-Hartigan, P. (2024). Language models as annotators of health-forum posts: agreement, cost and failure modes. Journal of Computational Health Text, 3(1), 1-29.
+
+Summary
+
+The paper compares large language models with trained human coders on five annotation tasks drawn from published studies of online health forums: support type sought, support type given, presence of a medication question, self-disclosure of a diagnosis, and expressed distress. For each task it takes the original codebook and a set of posts that two humans had coded, and runs four models (two commercial, two open) with three prompt designs (codebook only; codebook with five worked examples; codebook with examples and a request to explain before answering).
+
+Findings. On support type sought and given, and on diagnosis disclosure, the best model-prompt pairs reached agreement with the human consensus (kappa 0.74 to 0.82) at about the level of agreement between the two human coders. Differences between prompt designs were small (usually under 0.04 in kappa) once worked examples were included; differences between the best commercial and the best open model were also small on these tasks. Expressed distress was harder for both humans and models, and model agreement with humans fell to 0.58.
+
+The author notes that, since 2022, most published studies in this literature that code a full forum corpus use a model coder for the corpus and keep a human-coded sample to report its agreement, and that the codes these studies find hardest to automate are interpretive ones such as distress.
+
+Failure modes. Errors were not evenly spread. The models under-detected distress expressed through irony or understatement and over-detected it in posts quoting someone else. On the support-given task they were more accurate for long replies than for one-line replies. The author warns that such errors can bias counts of a code by subgroup or by period if the kind of post changes across them, and recommends that every study keep a human-coded validation sample drawn from the same posts the model labels, large enough to estimate the model's error rates by the groups the study compares.
+
+Relevance. The paper is the reference most later studies cite when they justify using a model as a coder. It does not itself correct any estimate for model error; it reports agreement only.

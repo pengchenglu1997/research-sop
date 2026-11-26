@@ -1,0 +1,21 @@
+Sandquist-Hode, Mirela and Kip Tavenor. 2024. "Thin Places: Factual Knowledge of Language Models About Small Administrative Areas." Proceedings of the Conference on Computation and Society 2024: 401-417.
+
+Abstract
+
+Language models answer factual questions about large cities well and about small towns badly, but the decline has not been measured systematically. We assemble 6,400 factual questions about 320 administrative areas in four countries, ranging from capital cities to rural districts of a few thousand people, and measure how accuracy changes with the size of the area and with the amount of text about it.
+
+Data
+
+For each area we wrote twenty questions with verifiable answers from official sources: who runs local services, recent local events, names of local institutions, and basic statistics such as population and main employers. Areas were sampled in four population bands. As a proxy for the amount of text about each area we counted mentions in a large public web crawl.
+
+Findings
+
+Accuracy fell steeply with area size: from 81% for areas over 500,000 people to 34% for areas under 20,000. Mention counts explained more of the variation than population did. Questions about recent local events were answered worst; for areas under 50,000 people, models answered correctly about local events from the two years before their stated training cutoff in only 19% of cases, and often described events from a similarly named place or a national event in place of the local one.
+
+When a model did not know a local fact, it rarely said so. It usually gave an answer that would be true of a typical area of that kind: a plausible service provider, a plausible employer. We call this substitution of the typical for the particular "generic filling".
+
+Discussion
+
+Our study is about facts, not opinions, and we make no claim about how models answer attitude questions about small areas. For users who rely on models for local information, the practical lesson is that a fluent answer about a small place is weak evidence that the model knows the place.
+
+We also note that local events covered by national media were answered much better than those covered only by local media (52% against 14% for areas under 50,000), which suggests that what a model knows about a place depends on whether the place's news travelled beyond it.

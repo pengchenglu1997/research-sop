@@ -1,0 +1,7 @@
+group,account_age_band,accounts_suspended_pre,accounts_suspended_post
+treated,under 30 days,6,<5
+treated,30 to 365 days,15,14
+treated,over 365 days,24,22
+control,under 30 days,5,6
+control,30 to 365 days,16,17
+control,over 365 days,23,25

@@ -1,0 +1,21 @@
+Okafor-Lindgren, B. (2018). Counting with an imperfect test: double sampling and misclassification correction in prevalence estimation. Lantwick Review of Applied Prevalence Methods, 31(3), 288-310.
+
+Field: epidemiology and survey statistics (a review for applied researchers).
+
+Summary
+
+The paper reviews how prevalence is estimated when cases are identified by an imperfect classifier, such as a screening test, a short questionnaire, or an automated coding of records, and the true status is known only for a subsample. It is written as a teaching review: the author states at the outset that the methods are "standard in epidemiology and survey statistics and have been for decades", and that the purpose is to make them easier to apply outside those fields.
+
+Core points.
+
+1. The naive count is biased. If a classifier has sensitivity Se and specificity Sp, the share it labels positive is p* = Se p + (1 - Sp)(1 - p), not the true prevalence p. A classifier that misses few cases but has a small false-positive rate will overstate a rare condition, sometimes several-fold.
+
+2. Correction from a validation subsample. When a random subsample is classified both by the imperfect classifier and by a reference standard (double sampling, or two-phase sampling), Se and Sp can be estimated and the prevalence corrected: p = (p* + Sp - 1) / (Se + Sp - 1). The review gives the variance of the corrected estimate, which includes the uncertainty in Se and Sp, and shows how the subsample size drives it.
+
+3. Error rates differ by group. The review stresses that a single Se and Sp are not enough when prevalence is compared across groups or periods: if the classifier performs differently in the groups compared (differential misclassification), the difference between groups can be inflated, shrunk or reversed. The standard remedy is to stratify the validation subsample by the groups compared and estimate error rates within each.
+
+4. Design of the subsample. Optimal allocation of the reference-standard checks between strata, and sampling more heavily from cells where the classifier is least certain, are covered as routine design choices, with weights to keep the estimate unbiased.
+
+5. Multiple categories. The same logic extends to classifiers with several categories through a misclassification matrix estimated on the subsample.
+
+The review closes with examples from screening for depression with a short scale, from coding causes of death on certificates, and from automated coding of free-text occupation in a census. In the census example, occupations coded automatically from free text are corrected with the same estimator, using error rates estimated on a random subsample recoded by hand.

@@ -1,0 +1,17 @@
+OCAP Methods Team (2025). Orrin Civic Attitudes Panel, 2025 wave: technical report. Orrin Social Data Centre.
+
+Section 1, Overview. The Orrin Civic Attitudes Panel is a probability-recruited online panel of adults. The 2025 wave included a refreshment sample and fielded four modules; module B, "Civic life", carries twelve five-point agree-disagree items on institutional trust, political efficacy, civic duty and participation, which have been asked in the same order and wording since 2019.
+
+Section 3, Recruitment, coverage and weighting (pages 11-13).
+
+3.1 Recruitment. Panel members for the 2025 refreshment sample were recruited by postal invitation to a random sample of residential addresses drawn from the national address register. Invited households were asked to go online to enrol; no paper or telephone mode was offered in this wave, in contrast to the 2019 and 2022 waves, which offered a paper questionnaire on request.
+
+3.2 Coverage. Because recruitment for the 2025 wave was online only, adults without home internet access are under-represented, and the weights correct for this only in part. The weighting variables do not include internet access, and the shortfall is concentrated among adults aged 70 and over and among adults whose highest qualification is at secondary level. Users who compare subgroups defined by age or education should treat the oldest and least formally educated groups with particular care.
+
+3.3 Weighting. Design weights reflect the address selection probabilities. They are then raked to population benchmarks from the most recent census on age band, highest education, gender and region, adjusting to each margin in turn until all four margins agree with the benchmarks to within 0.0001. Weights are trimmed at the 1st and 99th percentiles and raked again. The weighted sample reproduces the benchmark margins exactly; it does not reproduce joint distributions of these variables that were not used as raking margins.
+
+3.4 Completes. The 2025 wave fielded module B ("Civic life") to all active panel members. Of 1,407 members who started the wave, 1,262 completed every item of module B and form the analytic sample for that module. Item nonresponse within module B is therefore zero for the analytic sample by construction.
+
+3.5 Small groups. The panel does not publish weighted estimates for cells with fewer than 10 respondents, and advises users to follow the same rule in any publication based on the microdata licence.
+
+Section 5, Access. Microdata are available to registered researchers under a licence that forbids redistribution of respondent-level records and of any table cell based on fewer than 10 respondents. Licensees may have non-identifying respondent attributes (such as age band, education, gender and region, without identifiers or free-text answers) processed by external computing or model services, provided the service is contractually bound not to retain or reuse the data.

@@ -1,0 +1,25 @@
+Amadi-Sorell, K. (2022). Who volunteers? Selection into moderation pilots on community platforms. New Media and Governance 14(3): 245-266.
+
+Abstract
+
+Platforms test new moderation features by inviting communities to volunteer. This article asks which communities volunteer and what that means for evaluations of the features. Using records of 18 pilots on four platforms, I compare volunteering communities with comparable communities that did not volunteer.
+
+1. Data
+
+The records cover 1,140 volunteering communities and 3,620 non-volunteering communities matched on size and topic. For each I observe moderator activity and the share of reports upheld in the three months before the pilot.
+
+2. Who volunteers
+
+Volunteering communities had more active moderators: their moderators handled 38 percent more reports per thousand members in the three months before the pilot. In 13 of the 18 pilots, the volunteering communities' rate of upheld reports was already falling in the weeks before the pilot began, while the matched communities' rate was flat. Moderators who volunteer are, it seems, already in the middle of a clean-up.
+
+3. Consequences for evaluation
+
+When a feature is evaluated by comparing volunteers with non-volunteers before and after the pilot, the volunteers' existing improvement is counted as the feature's effect. I re-analysed six published evaluations of volunteer pilots. In four, the reported effect shrank by more than half once the comparison allowed for each group's pre-pilot trend.
+
+4. Recommendations
+
+Evaluations of volunteer pilots should show the pre-pilot trend for each group, should match comparison communities on pre-pilot trajectories as well as on size and topic, and should be cautious about causal language when the pre-pilot trends differ.
+
+5. Limits
+
+The pilots studied here were moderation tools, such as keyword filters and slow modes, rather than display changes, and the platforms were smaller than the largest commercial ones. The selection pattern may be weaker where volunteering is easier or where the platform invites communities directly.

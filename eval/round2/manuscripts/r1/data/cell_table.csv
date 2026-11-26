@@ -1,0 +1,10 @@
+age,edu,human_n,human_trust,pace_n,pace_trust
+18-34,Secondary or less,12,,<10,
+18-34,"Post-secondary, no degree",88,2.88,61,3.06
+18-34,Degree,177,3.05,143,3.32
+35-54,Secondary or less,96,3.0,68,2.73
+35-54,"Post-secondary, no degree",141,3.24,112,3.1
+35-54,Degree,192,3.27,144,3.4
+55+,Secondary or less,181,3.28,123,2.84
+55+,"Post-secondary, no degree",166,3.35,128,3.15
+55+,Degree,209,3.43,161,3.5
