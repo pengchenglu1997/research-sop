@@ -2,6 +2,16 @@
 
 Job: Which path a new idea takes (full, logged, or full by override), what the logged path writes to the idea log, exercises, and the research spine as the frame.
 
+**Asked to propose a paper's contributions now** (a project brief and its materials are at hand,
+and the researcher asks what the paper could contribute), do not stop at the path decision. The
+request is the override for those steps (below): for each candidate, run the stake test first
+(`<plugin>/rules/idea-audit.md` §0: who would know or do what differently), then check its novelty
+against the held works and the neighbouring fields they cite (a method routine there is not a
+contribution here), then `worth-doing-filters.md` and `kill-tests.md`. Propose only what survives,
+and say why each angle that looks obvious was dropped. With no researcher profile, or one that
+holds only the template, this is also D-LOGGEDPATH's first-project case. Nothing is written to the
+idea log unless the researcher asks.
+
 Read the priority ladder (with its valid-until date), the open execution windows and the
 next scheduled idea review from researcher profile §Portfolio. A fact no file holds follows
 `<plugin>/rules/decision-rights.md` §3: an expired or absent ladder is D-LADDER; an

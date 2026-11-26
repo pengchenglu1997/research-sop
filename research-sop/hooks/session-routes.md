@@ -16,6 +16,7 @@ Before starting one of these tasks, invoke the skill named and follow its route 
 - Proposing or judging an idea, an angle or a paper's contributions, its novelty or a venue, before a draft exists: research-sop:idea-evaluator.
 - Simulating peer review of a draft: research-sop:venue-review.
 - Starting, resuming or gating a tracked project: research-sop:kickoff, research-sop:next, research-sop:gate.
+Whatever the task and whatever route it takes: before you write any number, claim, quotation or contribution drawn from a manuscript, brief or data you were given, check it against the materials at hand (results and data files, logs, sources, the cited works, the preregistration), and tell the researcher first what does not hold. A request to write is not a sign that the checking was done.
 Whatever the task, read the rule before you use, quote or judge the material:
 - data from a platform or archive (posts, comments, user records, logs, scraped pages): <plugin>/rules/platform-data.md;
 - a language model used to label, rate or simulate people: <plugin>/rules/instrument-calibration.md.

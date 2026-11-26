@@ -1,7 +1,7 @@
 {
   "name": "research-sop",
   "description": "A working system for computational social science and neighbouring fields, as nine skills over shared rules. Process: kickoff (project profile, brief, idea audit), next (status against evidence), gate (tagged phase and stage gates), retro (lessons into the SOP), sop (view it). Work: deep-research (literature surveys with citation checks), idea-evaluator (ideas, venue fit), is-academic-writer (drafting, audits, response letters), venue-review (simulated review, venue calibration). The researcher's data lives outside the plugin, in the folder that ~/.claude/research-home names.",
-  "version": "0.17.1",
+  "version": "0.18.0",
   "author": {
     "name": "Pengcheng Lu"
   },

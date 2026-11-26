@@ -94,6 +94,33 @@ class CheckNumbers(unittest.TestCase):
         self.assertEqual(subprocess.run([sys.executable, str(SCRIPT), str(f), "--index", str(bad)],
                                         capture_output=True).returncode, 2)
 
+    def test_plain_results_files_when_there_is_no_index(self):
+        (self.tmp / "results.json").write_text(json.dumps(
+            {"did": {"estimate": -2.21, "ci": [-2.86, -1.56]}, "n_circles": 38, "note": "share 9.11 pct", "ok": True}),
+            encoding="utf-8")
+        (self.tmp / "data").mkdir()
+        (self.tmp / "data" / "counts.csv").write_text("group,n\npilot,608\n", encoding="utf-8")
+        f = self.tmp / "draft.md"
+        f.write_text("The estimate was -2.21 (CI -2.86 to -1.56).\nOur panel has 40 circles.\n"
+                     "It spans 608 circle-weeks.\nThe comparison share rose to 9.41%.\n", encoding="utf-8")
+        out = self.tmp / "out.json"
+        p = subprocess.run([sys.executable, str(SCRIPT), str(f), "--results", str(self.tmp / "results.json"),
+                            str(self.tmp / "data"), "--json", str(out)], capture_output=True, text=True, encoding="utf-8")
+        got = self.cats(json.loads(out.read_text(encoding="utf-8")))
+        self.assertIn(("-2.21", "matched"), got)
+        self.assertIn(("608", "matched"), got)            # from the CSV
+        self.assertIn(("40", "missing"), got)             # the data have 38
+        self.assertIn(("9.41%", "missing"), got)
+        self.assertEqual(p.returncode, 1)
+
+    def test_index_and_results_are_exclusive(self):
+        f = self.tmp / "g.md"
+        f.write_text("1\n", encoding="utf-8")
+        (self.tmp / "r.json").write_text("{}", encoding="utf-8")
+        p = subprocess.run([sys.executable, str(SCRIPT), str(f), "--index", str(self.index), "--results",
+                            str(self.tmp / "r.json")], capture_output=True)
+        self.assertEqual(p.returncode, 2)
+
 
 if __name__ == "__main__":
     unittest.main()

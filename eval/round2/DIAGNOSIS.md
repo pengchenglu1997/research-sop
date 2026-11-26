@@ -47,7 +47,7 @@ The order is the same in both columns. The one-sentence reminder made sessions o
 file; the plugin's route spent the session's effort on its own units; naming the skill explicitly
 made the session follow the route most closely and read the least.
 
-## 4. What this points to (not yet tried)
+## 4. What this points to (drafted in 0.18.0, `CHANGELOG.md`; not yet tested)
 
 - **The always-on context should carry the habit, not only the routes.** The reminder sentence
   ("puts their name to nothing they have not checked") did best. A comparable line in the

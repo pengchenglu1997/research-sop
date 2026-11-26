@@ -52,6 +52,6 @@ the kit ever said.
   The rule is `<plugin>/rules/paper-state.md`. The same applies to a withdrawal, with `withdrawn`.
 - ✅/❌ Statements written in the venue's categories
 - ✅/❌ Figures pass the `figure-audit.md` audit; vector export; alt text where the venue asks for it
-- ✅/❌ Every number traces to `results_index.md`; citation pass clean
+- ✅/❌ Every number traces to `results_index.md`, or, where there is none, to the results, data and log files at hand (`check_numbers.py --results`, then the missing ones by hand); citation pass clean
 - ✅/❌ Submitted 24 h before the deadline; confirmation saved to `outputs/`
 - ✅/❌ `RESEARCH_STATUS.md` decision log updated; `/research-sop:retro` scheduled for the decision

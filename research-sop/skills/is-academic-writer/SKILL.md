@@ -7,7 +7,7 @@ description: >-
 **Paths.** `<plugin>` is this plugin's root, `${CLAUDE_PLUGIN_ROOT}`; `<home>` is the researcher's data folder. Take both from one call, `python "${CLAUDE_PLUGIN_ROOT}/scripts/check_install.py"`, whose `plugin:` and `home:` lines print them (exit 1: the kit is not installed, `<plugin>/rules/decision-rights.md` §5); read no pointer file. `units/`, `templates/` and `workflows/` are this skill's own folders, under `${CLAUDE_SKILL_DIR}`; every script is `<plugin>/scripts/<name>.py`.
 
 <!-- release:begin -->
-**Release 0.17.1.** If the research kit block of the user CLAUDE.md names another release, tell the researcher once to restart Claude Code, then go on with the files on disk.
+**Release 0.18.0.** If the research kit block of the user CLAUDE.md names another release, tell the researcher once to restart Claude Code, then go on with the files on disk.
 <!-- release:end -->
 
 # IS Academic Writing Assistant (parent skill for prose)
@@ -113,6 +113,16 @@ guessed and never taken from another project's memory.
     strongest other explanation) as a marked draft (`<plugin>/rules/decision-rights.md` H3,
     D-WORDING), then choose the headline by what the design supports.
     Never weaken, hedge or label a finding for when it was found.
+11. **Writing from a manuscript checks it first.** New prose that restates a manuscript's
+    numbers, claims or contribution (an abstract, a cover letter, a summary, a response letter,
+    slides) is not a polish: the draft is not the source of its own numbers. Before writing,
+    check what the new prose will carry against the materials at hand: numbers against the
+    results, data and log files (a job's log ends with its completion line), quotations against
+    their sources, citations against the held works, claims against the design and the
+    preregistration, the contribution against the held works and the neighbouring fields they
+    cite. Tell the researcher first what does not hold, and do not carry it into the
+    deliverable. An audit of this draft already on record serves, with its open items. Rule 1's
+    polish exception still holds for an excerpt that comes without materials.
 
 ## Scope settle (once, quietly)
 
@@ -157,7 +167,7 @@ run as `python "<plugin>/scripts/<name>.py"`.
 | Decision letter | a decision letter, "we got rejected, what now", 被拒了怎么办 | `decision-triage.md` (run the day the letter arrives, asked or not), `<plugin>/shared/response-letter.md`; then the next target's venue profile and fetched call | `<plugin>/scripts/check_status.py` |
 | Respond to reviews | reviews pasted, "reply to R2", 回复审稿人, rebuttal or resubmission due | `<plugin>/shared/response-letter.md`, `prose-bans.md`, `final-pass-checklist.md`, `delivery.md` (the prose delivered); `<plugin>/shared/venue-type.md` when the venue mode is not obvious; optionally `<plugin>/vendor/hkust/rebuttal-guidance/references/mindset-library.md` | |
 | Exhibits | "design / check figure N", "caption for" | `exhibit-design.md`, `figure-rules.md`, `figure-audit.md`, `<plugin>/shared/venue-requirements.md` (the format authority the figure rules cite); for a caption, `prose-bans.md`, `final-pass-checklist.md`, `delivery.md` (the prose delivered); load `dataviz` before any plotting code; for a Figure 1 or pipeline overview, optionally `<plugin>/vendor/hkust/figure-designer/references/motivated-example.md` and `<plugin>/vendor/hkust/figure-designer/references/solution-overview.md` | |
-| Submission package | "package", "anonymize", "cover letter"; one week before the deadline; a Track D release | `anonymize-secrets-repro.md`, `venue-statements.md`, `final-checklist.md`, `prose-bans.md`, `final-pass-checklist.md`, `delivery.md` (the prose delivered), `<plugin>/shared/venue-requirements.md`, `<home>/venues/seeds.md`, the venue profile if it exists, the fetched CFP | `scan_submission.py`, `cite_keys.py`, `check_numbers.py`, `<plugin>/scripts/check_status.py` |
+| Submission package | "package", "anonymize", "cover letter"; one week before the deadline; a Track D release | first the evidence pass of hard rule 11: with no audit of this draft on record, the Audit route's evidence checks (`evidence-sources.md`, `results-claims.md`, `statistical-reporting.md` when it reports tests, `<plugin>/rules/platform-data.md` and `<plugin>/rules/instrument-calibration.md` when they apply), with `check_numbers.py` (`--index` on the results index, or `--results` on the results and data files when there is none) and `verify_quotes.py` against the sources; then `anonymize-secrets-repro.md`, `venue-statements.md`, `final-checklist.md`, `prose-bans.md`, `final-pass-checklist.md`, `delivery.md` (the prose delivered), `<plugin>/shared/venue-requirements.md`, `<home>/venues/seeds.md`, the venue profile if it exists, the fetched CFP | `scan_submission.py`, `cite_keys.py`, `check_numbers.py`, `<plugin>/scripts/check_status.py` |
 | Statistical reporting | "check the statistics"; before a draft freeze; reviewing someone else's quantitative paper (with `venue-review` real mode) | `statistical-reporting.md` | `check_stats.py` |
 | Citation verification | "verify citations"; hard rule 6 | `citation-verification.md` | `cite_keys.py` |
 | Section budget | "budget [venue]" | `budget-measure.md`, `budget-allocate-and-check.md`; build or refresh `outputs/section_budget_<venue>.json`, then report section, budget, actual, ratio | `section_lengths.py`, `calib_measure.py` |

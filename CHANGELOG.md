@@ -1,5 +1,22 @@
 # Changelog
 
+## 0.18.0
+
+The three fixes `eval/round2/DIAGNOSIS.md` points to. Not yet tested: round two's materials were
+used to diagnose them, so a test needs new ones.
+
+- The SessionStart routes carry the checking habit for every task: before writing any number,
+  claim, quotation or contribution drawn from a manuscript, brief or data, check it against the
+  materials at hand and tell the researcher first what does not hold.
+- `is-academic-writer` hard rule 11: writing from a manuscript (an abstract, a cover letter, a
+  summary, a response letter) is not a polish, and checks the manuscript first. The Submission
+  package route starts with that evidence pass instead of assuming an audit ran.
+- `check_numbers.py --results`: numbers in a draft against plain JSON and CSV results files, for
+  a folder with no results index; `final-checklist.md` falls back to it.
+- `idea-evaluator`, `distill-path.md`: asked to propose a paper's contributions, the session does
+  not stop at the path decision; it runs the stake test, novelty against the held and neighbouring
+  works, the worth-doing filters and the kill tests on each candidate.
+
 ## 0.17.1
 
 - The session routes and `idea-evaluator` also take proposing a paper's contributions from a

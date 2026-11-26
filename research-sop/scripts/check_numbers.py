@@ -36,6 +36,9 @@ Usage:
   python check_numbers.py <draft file or folder> [...] --index outputs/results_index.md
          [--ok-status FINDING[,DESCRIPTIVE,...]] [--value-columns "quantity,claim"]
          [--keep-years] [--json report.json] [--quiet]
+  python check_numbers.py draft.md --results results.json data/     (no results index: every
+         number in the JSON and CSV files counts as accepted; a derived figure, such as a share
+         computed from two counts, shows as missing and is checked by hand)
 Exit 0 when every checked number is matched, 1 when any is missing, status or superseded,
 2 on bad input.
 """
@@ -183,6 +186,51 @@ def read_index(path: Path, value_cols: list[str] | None):
     raise SystemExit(f"{path}: no Markdown table with a Status column")
 
 
+def read_results(paths: list[Path]):
+    """Rows from plain results files, for a folder with no results index: in a JSON file one row
+    per top-level key (all the numbers under it), in a CSV file one row per data line. They all
+    count as accepted (status FINDING): such files carry no status, so the check is only whether
+    each number in the draft appears in them. A line whose numbers come from different rows is
+    listed as isolated, as with an index."""
+    rows = []
+    for p in paths:
+        if p.is_dir():
+            files = sorted(q for q in p.rglob("*") if q.suffix.lower() in (".json", ".csv"))
+        else:
+            files = [p]
+        for f in files:
+            if f.suffix.lower() == ".json":
+                try:
+                    data = json.loads(f.read_text(encoding="utf-8"))
+                except ValueError as e:
+                    raise SystemExit(f"{f}: not JSON ({e})")
+                tops = data.items() if isinstance(data, dict) else enumerate(data if isinstance(data, list) else [data])
+                for top, sub in tops:
+                    nums, stack = [], [sub]
+                    while stack:
+                        v = stack.pop()
+                        if isinstance(v, dict):
+                            stack += list(v.values())
+                        elif isinstance(v, list):
+                            stack += v
+                        elif isinstance(v, (int, float)) and not isinstance(v, bool):
+                            nums += [n for n, _ in numbers_in(repr(v))]
+                        elif isinstance(v, str):
+                            nums += [n for n, _ in numbers_in(v)]
+                    if nums:
+                        rows.append((f"{f.name}.{top}", "FINDING", False, nums))
+            elif f.suffix.lower() == ".csv":
+                for i, line in enumerate(f.read_text(encoding="utf-8").splitlines()[1:], 2):
+                    nums = [n for cell in line.split(",") for n, _ in numbers_in(cell)]
+                    if nums:
+                        rows.append((f"{f.name}:{i}", "FINDING", False, nums))
+            else:
+                raise SystemExit(f"{f}: --results takes JSON or CSV files, or a folder of them")
+    if not rows:
+        raise SystemExit("--results: no numbers found")
+    return rows
+
+
 def classify(n: Num, rows, ok: set[str]):
     exact, rounded = [], []
     for rid, status, sup, nums in rows:
@@ -269,7 +317,10 @@ def isolate(here: list[dict]) -> None:
 def main(argv: list[str] | None = None) -> int:
     ap = argparse.ArgumentParser(description=__doc__.splitlines()[0])
     ap.add_argument("drafts", nargs="+")
-    ap.add_argument("--index", required=True, type=Path)
+    src = ap.add_mutually_exclusive_group(required=True)
+    src.add_argument("--index", type=Path)
+    src.add_argument("--results", nargs="+", type=Path,
+                     help="plain results files (JSON, CSV, or a folder of them) when there is no results index")
     ap.add_argument("--ok-status", default="FINDING", help="comma-separated statuses that count as accepted (prefix match)")
     ap.add_argument("--value-columns", help="comma-separated header words naming the value columns")
     ap.add_argument("--keep-years", action="store_true", help="check four-digit years too")
@@ -280,11 +331,17 @@ def main(argv: list[str] | None = None) -> int:
         sys.stdout.reconfigure(encoding="utf-8", errors="replace")
     except (AttributeError, ValueError):
         pass
-    if not a.index.is_file():
+    if a.index is not None and not a.index.is_file():
         print(f"check_numbers: no index at {a.index}", file=sys.stderr)
         return 2
+    if a.results and not all(p.exists() for p in a.results):
+        print(f"check_numbers: no such results file among {[str(p) for p in a.results]}", file=sys.stderr)
+        return 2
     try:
-        rows = read_index(a.index, [c.strip() for c in a.value_columns.split(",")] if a.value_columns else None)
+        if a.results:
+            rows = read_results(a.results)
+        else:
+            rows = read_index(a.index, [c.strip() for c in a.value_columns.split(",")] if a.value_columns else None)
         found = check(draft_files(a.drafts), rows, {s.strip().upper() for s in a.ok_status.split(",") if s.strip()}, a.keep_years)
     except SystemExit as e:
         print(f"check_numbers: {e}", file=sys.stderr)
