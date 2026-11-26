@@ -1,0 +1,36 @@
+Citekey: danvoss2018
+Authors: Danvoss, K. and Amaro-Kessing, T.
+Year: 2018
+Title: Threat in the headline: security framing and support for restrictive immigration policy
+In: Studies in Attitude Change, 14(2), 77-101.
+
+Abstract. In a preregistered survey experiment with 2,412 adults from an online panel, we randomly
+assigned respondents to read a news article about asylum applications presented in a security frame
+(emphasising border control and crime) or the same facts in a neutral frame. Respondents who read
+the security-framed article reported more support for restrictive immigration policy, by 0.31
+points on a seven-point scale (95% CI 0.18 to 0.44).
+
+Design. The two articles were written by a former news editor and differed only in the headline,
+the first paragraph and the choice of two quoted sources. Support for restrictive policy was
+measured with four items averaged into an index (seven-point scale). Respondents were recruited
+with quotas on age, gender and region.
+
+Results. The main effect reported in the abstract is robust to the inclusion of covariates
+(0.29, 95% CI 0.17 to 0.41) and to excluding respondents who failed the attention check (0.33).
+The effect on the single item about border spending was the largest (0.44), and the effect on the
+item about the number of admissions the smallest (0.19).
+
+Heterogeneity. We had preregistered one moderator, party attachment. The increase was concentrated
+among respondents without a party attachment, who made up 38% of the sample: among them the
+security frame raised support by 0.75 points (95% CI 0.52 to 0.98). Among respondents who identified
+with a party, the effect was indistinguishable from zero (0.04, 95% CI -0.11 to 0.19). Among those
+identifying with a party of the left, the effect was negative (-0.18, 95% CI -0.35 to -0.01): these
+respondents reported less support for restrictive policy after reading the security-framed article
+than after reading the neutral one. The interaction of frame and party attachment was significant
+(p < .001).
+
+Discussion. The pooled effect reflects respondents without a party attachment. Partisans appear to
+read the security frame through their party's position: those on the right were already near the
+top of the scale, and those on the left moved away from the frame's implied position. Our design
+measures the effect of one article read once, shortly before the outcome was measured; repeated
+exposure in everyday reading may differ.

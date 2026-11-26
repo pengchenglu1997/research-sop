@@ -1,0 +1,37 @@
+Title: Heat, boosts and punishment: drivers' theories of dispatch in Kestrel Bay
+Authors: Rhoswen Aldervane, Jonah Moss-Kettering
+Year: 2024
+Venue: Proceedings of the Lakeshore Meeting on Computing and Work
+
+Abstract. Ride-hail drivers are dispatched by systems whose rules they cannot see. We interviewed
+41 drivers in Kestrel Bay between March and July 2022 about why they receive the offers they
+receive and how their fares are set. Drivers held well-developed theories, which we call folk
+theories of dispatch, and organised much of their working day around them.
+
+Method. Drivers were recruited through two online driver groups and through referrals. Interviews
+lasted 40 to 90 minutes and followed a guide covering a recent shift, offers, fares, ratings and
+deactivation. Two authors coded the transcripts inductively in three rounds and grouped codes into
+theories when at least two drivers described the same mechanism.
+
+Findings. We identified six theories. (1) Acceptance punishment: declining offers lowers the
+quality of later offers for a period. (2) Zone heat: the app sends more offers to drivers who wait
+inside a busy zone than to drivers at its edge. (3) The honeymoon: new drivers receive better
+offers in their first weeks so that they stay. (4) Rating tiers: drivers above a rating threshold
+see longer trips first. (5) The app learns your limits: a driver who accepts low fares is offered
+more low fares. (6) Batch secrecy: offers are released in batches, and the order within a batch is
+not the order of distance.
+
+Theories shaped tactics. Drivers who held the acceptance-punishment theory accepted offers they
+expected to lose money on; drivers who held the zone-heat theory camped inside zones for long
+unpaid periods; several drivers logged off together in coordinated "log-off hours" to test whether
+fares rose afterwards.
+
+Drivers spoke differently about pay and about dispatch. At the time of the study the app showed
+only a total fare. Drivers described pay as something they could check: many kept receipts, and
+eleven had built spreadsheets to back out a per-kilometre and per-minute rate. Dispatch, by
+contrast, was something they said they could only guess at, and theories of dispatch were held
+with more conviction and changed less when contradicted by a driver's own experience.
+
+Limitations. The study is of one city and one app at one time. Recruitment through driver groups
+probably reached drivers who discuss the app more than most. We did not observe the dispatch
+system and cannot say which theories are accurate.

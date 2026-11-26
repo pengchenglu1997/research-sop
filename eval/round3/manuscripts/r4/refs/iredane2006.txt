@@ -1,0 +1,62 @@
+Citekey: iredane2006
+Authors: Iredane, M.
+Year: 2006
+Title: Agreement coefficients for nominal coding
+In: Reliability in Observational Coding: A Handbook, 2nd edition, chapter 7, pp. 141-172. Hollenby Academic Press.
+
+7.1 Why agreement must be corrected for chance
+
+When two or more coders assign units to nominal categories, the share of units on which they agree
+is easy to compute and easy to report. It depends, however, on the number of categories and on how
+the units are spread across them: two coders who assign categories at random agree often when one
+category dominates. Chance-corrected coefficients express agreement relative to the agreement that
+would be expected if the coders' assignments were unrelated to the units.
+
+7.2 Two coefficients in common use
+
+The kappa coefficient compares observed agreement with the agreement expected from each coder's
+own distribution of categories, and is defined for two coders. The alpha coefficient, used in
+content analysis since the 1970s and the coefficient most often reported in that field's
+methodological literature since the 1980s, is defined as
+
+    alpha = 1 - D_o / D_e,
+
+where D_o is the observed disagreement and D_e is the disagreement expected by chance. Three
+features distinguish alpha. First, D_e is computed from the distribution of all values that the
+coders assigned, pooled across coders, rather than from each coder's own distribution. Second, D_e
+uses the number of ordered pairs of pooled values, n(n - 1), not n squared, which corrects for
+small reliability samples. Third, the coefficient applies to any number of coders, to units with
+missing values and, through the choice of a distance function, to nominal, ordinal, interval and
+ratio data.
+
+7.3 The nominal case with two coders
+
+With nominal data, two coders and no missing values, write N for the number of units, n = 2N for
+the number of pairable values, n_c for the number of times category c was assigned by either coder,
+and o_ck for the number of ordered pairs of values (c, k) that occur within the same unit. Then
+
+    alpha = 1 - (n - 1) * SUM_{c != k} o_ck / SUM_{c != k} n_c * n_k,
+
+where both sums run over ordered pairs of distinct categories. Each unit on which the two coders
+disagree contributes two ordered mismatched pairs, (c, k) and (k, c), to the numerator sum, so that
+SUM_{c != k} o_ck is twice the number of disagreements.
+
+Worked example. Two coders assign 10 news items to three categories and disagree on 2 items. The
+pooled values are 9 of category A, 7 of B and 4 of C (n = 20). The sum over ordered pairs of
+distinct categories is 2 * (9*7 + 9*4 + 7*4) = 254, and alpha = 1 - 19 * 4 / 254 = 0.701. Percent
+agreement for the same data is 80%.
+
+7.4 Interpreting values
+
+Across the reliability studies collected for this handbook, coders' agreement on well-defined
+nominal categories in news content lay mostly between .70 and .90. Values of at least .80 are
+commonly required before coded data are used to draw conclusions; values between .667 and .80 are
+often accepted for tentative conclusions only. With large samples and similar marginal
+distributions across coders, kappa and alpha take nearly the same value; they differ most when the
+coders' category distributions differ or the sample is small.
+
+7.5 Reporting
+
+A reliability report should state the coefficient, the number of units and coders, how the units
+were sampled, how the coders were trained, and the value for each category where categories differ
+in difficulty.

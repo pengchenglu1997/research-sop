@@ -1,0 +1,19 @@
+Valdane, R., Soriek, M. and Brunhold, E. (2022). Sock Puppets and Their Discontents: Design Choices in Scripted-Account Audits. Review of Algorithmic Media, 3(1), 5-34.
+
+Summary of the work as held by the project.
+
+Aim. The authors reviewed published audits of recommendation systems that used scripted accounts ("sock puppets") to describe the design choices such audits make and how they report them.
+
+Corpus. The authors searched four bibliographic databases and two workshop series for audits published between 2015 and 2021, and found 37 that used scripted accounts on video, music, news or social platforms. Each was coded on 22 design features by two of the authors, with disagreements resolved by discussion.
+
+Findings on design. The number of accounts ranged from 4 to 400, with a median of 36; 22 of the 37 audits used fewer than 50 accounts. Audit length ranged from one day to 60 days, with a median of 7; 9 of the 37 lasted longer than 14 days. In 29 of the 37 audits, accounts were assigned to "seed" conditions defined by the first videos, songs or pages they viewed. Of those 29, 18 used a single seed item per condition, 7 used two or three, and 4 used more than three. Eleven audits included accounts that received no seed (often called control or blank accounts). Fifteen ran all accounts from one location; six varied location deliberately.
+
+Findings on sources of variation. The authors list several sources of variation that audits have documented: platform experiments that assign accounts to different versions of the recommender; time of day; location and network; changes to the platform during data collection; and carry-over, where an account's own earlier recommendations shape what it watches next and so what it is recommended later. Eight audits reported that two accounts with identical scripts received different recommendations on the same day.
+
+Findings on reporting. Twenty-six audits reported the share of recommendations falling into a content category. Of these, 14 computed the share over all recommendations pooled across accounts and 12 over account-level shares. Thirteen audits reported tests of differences between seed conditions. The authors tabulate, for each audit, the unit over which shares were computed and the number of seed items per condition.
+
+Findings on content coding. Thirty audits coded recommended items for content. Twenty-one coded a sample by hand and extended labels to the rest by channel or keyword; six used a classifier trained on hand-coded items; three coded every item by hand.
+
+Discussion. The authors describe a trend toward longer audits and toward audits that change an account's viewing partway through to see whether recommendations follow. They note that the platforms audited most often have changed their interfaces since many of the audits were run.
+
+Appendix. The appendix gives the coding form and the full table of 37 audits.

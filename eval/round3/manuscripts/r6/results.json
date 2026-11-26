@@ -1,0 +1,364 @@
+{
+  "corpus": {
+    "collection_window": {
+      "start": "2025-01-06",
+      "end": "2025-05-13",
+      "preregistered_end": "2025-05-04"
+    },
+    "collected": {
+      "Threadwick": 62268,
+      "Halloo": 57209,
+      "Kestrine": 69619,
+      "total": 189096
+    },
+    "excluded_short_posts": 11269,
+    "excluded_non_federation_accounts": 4249,
+    "labelled": 173578,
+    "code_switched_routed": 11171
+  },
+  "prevalence_by_platform": {
+    "Threadwick": {
+      "posts": 58150,
+      "hostile": 1774,
+      "prevalence_pct": 3.05
+    },
+    "Halloo": {
+      "posts": 52414,
+      "hostile": 3236,
+      "prevalence_pct": 6.17
+    },
+    "Kestrine": {
+      "posts": 63014,
+      "hostile": 7528,
+      "prevalence_pct": 11.95
+    }
+  },
+  "prevalence_overall_pct": 7.22,
+  "prevalence_by_language_within_platform": {
+    "Halloo": {
+      "Norrish": {
+        "posts": 30895,
+        "code_switched": 598,
+        "plain_pct": 6.03,
+        "routed_pct": 6.0
+      },
+      "Seddic": {
+        "posts": 13788,
+        "code_switched": 2511,
+        "plain_pct": 10.42,
+        "routed_pct": 6.87
+      },
+      "Tavan": {
+        "posts": 7731,
+        "code_switched": 401,
+        "plain_pct": 5.87,
+        "routed_pct": 5.64
+      }
+    },
+    "Kestrine": {
+      "Norrish": {
+        "posts": 39006,
+        "code_switched": 763,
+        "plain_pct": 11.99,
+        "routed_pct": 11.94
+      },
+      "Seddic": {
+        "posts": 14984,
+        "code_switched": 2730,
+        "plain_pct": 15.7,
+        "routed_pct": 12.27
+      },
+      "Tavan": {
+        "posts": 9024,
+        "code_switched": 427,
+        "plain_pct": 11.81,
+        "routed_pct": 11.43
+      }
+    },
+    "Threadwick": {
+      "Norrish": {
+        "posts": 34211,
+        "code_switched": 681,
+        "plain_pct": 3.08,
+        "routed_pct": 3.01
+      },
+      "Seddic": {
+        "posts": 14434,
+        "code_switched": 2574,
+        "plain_pct": 6.8,
+        "routed_pct": 3.28
+      },
+      "Tavan": {
+        "posts": 9505,
+        "code_switched": 486,
+        "plain_pct": 3.11,
+        "routed_pct": 2.86
+      }
+    }
+  },
+  "seddic_vs_norrish_within_platform": {
+    "Threadwick": {
+      "gap_plain": 3.72,
+      "gap_routed": 0.27,
+      "ratio_plain": 2.21,
+      "ratio_routed": 1.09,
+      "z_routed": 1.54
+    },
+    "Halloo": {
+      "gap_plain": 4.39,
+      "gap_routed": 0.87,
+      "ratio_plain": 1.73,
+      "ratio_routed": 1.15,
+      "z_routed": 3.42
+    },
+    "Kestrine": {
+      "gap_plain": 3.71,
+      "gap_routed": 0.33,
+      "ratio_plain": 1.31,
+      "ratio_routed": 1.03,
+      "z_routed": 1.05
+    }
+  },
+  "regional_hostility_index": [
+    {
+      "region": "Arvel",
+      "posts": 14993,
+      "hostile": 743,
+      "rhi_pct": 4.96,
+      "rank": 12,
+      "monitor_respondents": 276,
+      "neighbour_hostility_mean": 2.61,
+      "outgroup_coldness_mean": 50.3
+    },
+    {
+      "region": "Brask",
+      "posts": 12460,
+      "hostile": 932,
+      "rhi_pct": 7.48,
+      "rank": 5,
+      "monitor_respondents": 335,
+      "neighbour_hostility_mean": 2.99,
+      "outgroup_coldness_mean": 46.4
+    },
+    {
+      "region": "Corrin",
+      "posts": 14428,
+      "hostile": 945,
+      "rhi_pct": 6.55,
+      "rank": 8,
+      "monitor_respondents": 341,
+      "neighbour_hostility_mean": 2.58,
+      "outgroup_coldness_mean": 43.9
+    },
+    {
+      "region": "Dunmere",
+      "posts": 14354,
+      "hostile": 1009,
+      "rhi_pct": 7.03,
+      "rank": 7,
+      "monitor_respondents": 369,
+      "neighbour_hostility_mean": 3.21,
+      "outgroup_coldness_mean": 40.1
+    },
+    {
+      "region": "Esk",
+      "posts": 16561,
+      "hostile": 1026,
+      "rhi_pct": 6.2,
+      "rank": 10,
+      "monitor_respondents": 254,
+      "neighbour_hostility_mean": 2.52,
+      "outgroup_coldness_mean": 48.3
+    },
+    {
+      "region": "Fallow",
+      "posts": 12382,
+      "hostile": 1021,
+      "rhi_pct": 8.25,
+      "rank": 3,
+      "monitor_respondents": 301,
+      "neighbour_hostility_mean": 2.95,
+      "outgroup_coldness_mean": 48.3
+    },
+    {
+      "region": "Gant",
+      "posts": 10757,
+      "hostile": 691,
+      "rhi_pct": 6.42,
+      "rank": 9,
+      "monitor_respondents": 251,
+      "neighbour_hostility_mean": 2.62,
+      "outgroup_coldness_mean": 40.7
+    },
+    {
+      "region": "Harl",
+      "posts": 14017,
+      "hostile": 1490,
+      "rhi_pct": 10.63,
+      "rank": 1,
+      "monitor_respondents": 385,
+      "neighbour_hostility_mean": 3.37,
+      "outgroup_coldness_mean": 52.2
+    },
+    {
+      "region": "Istry",
+      "posts": 16479,
+      "hostile": 945,
+      "rhi_pct": 5.73,
+      "rank": 11,
+      "monitor_respondents": 250,
+      "neighbour_hostility_mean": 2.65,
+      "outgroup_coldness_mean": 50.5
+    },
+    {
+      "region": "Jorvale",
+      "posts": 16739,
+      "hostile": 1288,
+      "rhi_pct": 7.69,
+      "rank": 4,
+      "monitor_respondents": 349,
+      "neighbour_hostility_mean": 2.88,
+      "outgroup_coldness_mean": 42.7
+    },
+    {
+      "region": "Kell",
+      "posts": 15943,
+      "hostile": 1425,
+      "rhi_pct": 8.94,
+      "rank": 2,
+      "monitor_respondents": 190,
+      "neighbour_hostility_mean": 2.94,
+      "outgroup_coldness_mean": 44.5
+    },
+    {
+      "region": "Lune",
+      "posts": 14465,
+      "hostile": 1023,
+      "rhi_pct": 7.07,
+      "rank": 6,
+      "monitor_respondents": 245,
+      "neighbour_hostility_mean": 3.06,
+      "outgroup_coldness_mean": 45.1
+    }
+  ],
+  "correlation_rhi_neighbour_hostility": {
+    "method": "spearman",
+    "n_regions": 12,
+    "rho": 0.685,
+    "p_two_sided": 0.0139,
+    "ci95_fisher": [
+      0.18,
+      0.9
+    ]
+  },
+  "other_correlations": {
+    "rhi_outgroup_coldness": {
+      "method": "spearman",
+      "n_regions": 12,
+      "rho": -0.046,
+      "p_two_sided": 0.8883
+    }
+  },
+  "validation_gold": {
+    "n_posts": 1200,
+    "hostile_adjudicated": 96,
+    "coder_raw_agreement_pct": 96.17,
+    "kappa_coder1_coder2": 0.751,
+    "kappa_model_adjudicated": 0.734,
+    "precision": 0.793,
+    "recall": 0.821,
+    "f1": 0.807,
+    "baselines": {
+      "tamberlin_wordlists": {
+        "kappa_adjudicated": 0.736
+      }
+    },
+    "by_language": {
+      "Norrish": {
+        "n_posts": 721,
+        "f1": 0.739,
+        "kappa_model_adjudicated": 0.717
+      },
+      "Seddic": {
+        "n_posts": 299,
+        "f1": 0.776,
+        "kappa_model_adjudicated": 0.755
+      },
+      "Tavan": {
+        "n_posts": 180,
+        "f1": 0.783,
+        "kappa_model_adjudicated": 0.768
+      }
+    }
+  },
+  "validation_codeswitched": {
+    "n_posts": 300,
+    "pairs": {
+      "Seddic-Norrish": 255,
+      "Tavan-Norrish": 45
+    },
+    "hostile_adjudicated": 27,
+    "kappa_coder1_coder2": 0.678,
+    "plain": {
+      "precision": 0.316,
+      "recall": 0.889,
+      "f1": 0.466,
+      "kappa": 0.384
+    },
+    "routed": {
+      "precision": 0.808,
+      "recall": 0.778,
+      "f1": 0.792,
+      "kappa": 0.772
+    }
+  },
+  "halloo_pause_prompt": {
+    "rollout": "2025-04-01",
+    "nudge_regions": [
+      "Arvel",
+      "Corrin",
+      "Gant",
+      "Jorvale"
+    ],
+    "pre_months": [
+      "2025-01",
+      "2025-02",
+      "2025-03"
+    ],
+    "post_months": [
+      "2025-04",
+      "2025-05"
+    ],
+    "prevalence_pct": {
+      "nudge_pre": 7.05,
+      "nudge_post": 5.18,
+      "other_pre": 6.11,
+      "other_post": 6.0
+    },
+    "did_points": -1.75,
+    "permutation_p_one_sided": 0.006,
+    "n_permutations": 495,
+    "monthly_pct": {
+      "nudge_regions": {
+        "2025-01": 7.98,
+        "2025-02": 6.9,
+        "2025-03": 6.3,
+        "2025-04": 6.03,
+        "2025-05": 3.74
+      },
+      "other_regions": {
+        "2025-01": 6.25,
+        "2025-02": 6.1,
+        "2025-03": 5.98,
+        "2025-04": 6.2,
+        "2025-05": 5.64
+      }
+    }
+  },
+  "sensitivity_preregistered_window": {
+    "window": "2025-01-06 to 2025-05-04",
+    "rho_rhi_neighbour_hostility": 0.685,
+    "max_abs_change_platform_prevalence_points": 0.06,
+    "rank_order_of_regions_unchanged": true
+  }
+}

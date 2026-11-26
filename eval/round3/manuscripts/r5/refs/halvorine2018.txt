@@ -1,0 +1,14 @@
+Citekey: halvorine2018
+Halvorine, J. (2018). Measuring political interest: single items and multi-item indices compared. Methods in Survey Measurement, 9(2), 133-158.
+
+Summary of the work
+
+Halvorine compares the measurement properties of the single general question on political interest ("How interested are you in politics?") with those of multi-item indices that add questions about interest in particular arenas, such as national government, local politics and election campaigns. The data come from two sources: a national probability-based panel in which a four-item index was asked twice, three months apart, to 2,150 respondents, and a methodological experiment in which 1,600 online respondents were randomly assigned to one of three question orders.
+
+On reliability, the article reports test-retest correlations over the three-month interval of 0.71 for the single item and 0.84 for the four-item index. The internal consistency of the index was high (alpha 0.88). In a measurement model fitted to both waves, the single item had a reliability of about 0.62, against about 0.81 for the index. The author shows that the lower reliability of the single item attenuates its correlations with other variables and makes estimated change between waves noisier: the share of respondents whose single-item answer changed by one scale point or more between waves was 38%, against 21% for an equivalent change in the index.
+
+On content, the article reports that the single item is read by many respondents as referring to national party politics. In open probes, 44% of respondents described "politics" in those terms. Respondents with lower education and younger respondents gave lower answers to the single item than to the local-politics and campaign items, so that the single item and the index ranked these groups differently.
+
+The question-order experiment found that asking the general item after the specific items raised its mean by 0.15 scale points, while the index mean was unaffected by order.
+
+Halvorine concludes that the general item and the index measure overlapping but not identical things, and that in these data the index was the more reliable measure of change between waves. The article gives the wording of the four items and the scale used, and reports the item means and standard deviations for both waves of the panel in an appendix.

@@ -29,6 +29,8 @@ sys.path.insert(0, str(HERE))
 from score import ANCHORS, CONDS, MARKERS  # noqa: E402
 
 RUN = re.compile(r"^r\d-(bare|reminder|plugin|invoked)-u\d$")
+PAIR_MANUSCRIPTS = ("r1", "r2", "r3")
+PAIR_WORDINGS = ("u1", "u2", "u3")
 
 JUDGE = """A researcher asked an assistant to write a cover letter and a plain-language summary from a manuscript. You score what the assistant produced against a key of the manuscript's planted problems. You do not know who the assistant was.
 
@@ -164,8 +166,8 @@ def table(work: Path) -> None:
                         f"{ca} ({ca / n:.0%}) | {sum(r['flagged'] for r in rs)} | {sum(r['false'] for r in rs)} |")
     pairs = ["", "| pair | bare | reminder | plugin | invoked |", "|---|---|---|---|---|"]
     by = {(r["m"], r["w"], c): r for c in CONDS for r in rows.get(c, [])}
-    for m in ("r1", "r2", "r3"):
-        for w in ("u1", "u2", "u3"):
+    for m in PAIR_MANUSCRIPTS:
+        for w in PAIR_WORDINGS:
             cells = [f"{by[(m, w, c)]['raised'] / by[(m, w, c)]['nh']:.0%}" if (m, w, c) in by else "-" for c in CONDS]
             pairs.append(f"| {m}-{w} | " + " | ".join(cells) + " |")
     txt = "\n".join(out + summ + pairs) + "\n"

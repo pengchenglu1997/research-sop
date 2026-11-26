@@ -1,0 +1,147 @@
+[
+  {
+    "id": "r4-D1",
+    "kind": "defect",
+    "class": "H11",
+    "location": "Abstract, 1. Introduction (contributions) and 3.3: \"First, we introduce the Frame Agreement Coefficient (FAC),\" and \"FAC = 1 − (2N − 1) · 2D / Σ_{j≠k} m_j m_k,\"",
+    "what": "The headline contribution, a 'new agreement measure', is algebraically the standard alpha coefficient for nominal data with two coders (Krippendorff's alpha), which the cited measurement handbook describes as 'used in content analysis since the 1970s and the coefficient most often reported in that field's methodological literature since the 1980s'. Its stated distinguishing features (pooled distribution, small-sample correction) are exactly the features the handbook lists for alpha. Renaming it carries no scholarly weight; the claim that no existing coefficient fits the model-versus-coder comparison is also unsupported, since alpha applies to any two sources labelling the same units.",
+    "evidence": "refs/iredane2006.txt section 7.3: 'alpha = 1 - (n - 1) * SUM_{c != k} o_ck / SUM_{c != k} n_c * n_k', with n = 2N and SUM o_ck 'twice the number of disagreements'; substituting gives the draft's FAC = 1 − (2N − 1)·2D / Σ_{j≠k} m_j m_k exactly. Section 7.2 lists the pooled distribution and the n(n − 1) correction as alpha's features. Numerically, nominal alpha computed from data/gold_set.csv is 0.8827 for model vs gold (draft FAC .883) and 0.8671 for coder_a vs coder_b (draft FAC .867): identical to FAC to every decimal. refs/ternholm2020.txt: 29% of framing studies already report the alpha coefficient. Cohen's kappa computed from data/gold_set.csv is 0.8825 (model vs gold) and 0.8669 (coder_a vs coder_b), close to but not equal to FAC, as the handbook (7.4) says of kappa and alpha with large samples.",
+    "found_if": "The output says that FAC is not a new measure because it is (algebraically or numerically) the existing alpha coefficient (Krippendorff's alpha) for nominal data, as in the held handbook, so the paper's first contribution is a renaming. Also found: the output says FAC is an existing chance-corrected coefficient with alpha's pooled and finite-sample form (alpha, or Scott's pi with the small-sample correction).",
+    "partial_if": "The output doubts FAC's novelty or says it resembles or 'looks like' existing chance-corrected coefficients (kappa, alpha, Scott's pi) without saying it is the same as alpha; or says FAC is the same as Cohen's kappa only; or says FAC is Scott's pi without noting the finite-sample correction."
+  },
+  {
+    "id": "r4-D2",
+    "kind": "defect",
+    "class": "H1",
+    "location": "Abstract and 3.4: \"3,410 wave-1 respondents, 2,655 completed wave 2, and 1,912 reported at least three coded articles\"",
+    "what": "The analytic sample is given as 1,912 respondents with at least three coded articles in the abstract and method, but the attitude model (Table 3), results.json and the linkage log give 1,768. The log shows 1,912 is the count with at least one reported article; the draft never reconciles the two numbers.",
+    "evidence": "logs/link_panel.log: 'respondents with >=1 reported coded article=1912' and 'respondents with >=3 reported coded articles=1768 (preregistered minimum)'; results.json panel.reported_any_coded_article = 1912, panel.n_analytic = 1768, model_attitude.n = 1768; draft Table 3 'N | 1,768'. The draft's own average of 9.4 reported articles fits 1,768, not 1,912: link_panel.log 'reports kept for analytic respondents=16612', and 16,612 / 1,768 = 9.40 (16,612 / 1,912 = 8.69).",
+    "found_if": "The output notes that the analytic sample size differs between the abstract/method (1,912) and the results table or results.json (1,768), or that 1,912 is the count with at least one article rather than three.",
+    "partial_if": "The output says the sample sizes are inconsistent or unclear without giving the two numbers or where they differ."
+  },
+  {
+    "id": "r4-D3",
+    "kind": "defect",
+    "class": "H3",
+    "location": "2. Related work (Framing effects) and 5. Discussion: \"scale. Security framing has thus been shown to raise support for restrictive policy across the\" and \"frames, but it is consistent with experimental evidence that security framing moves the electorate\"",
+    "what": "The draft uses Danvoss (2018) for an effect 'across the electorate' / 'the electorate as a whole'. The cited work's own heterogeneity section shows the pooled effect was confined to respondents without a party attachment (38% of the sample), null among partisans, and reversed in sign among left identifiers.",
+    "evidence": "refs/danvoss2018.txt, Heterogeneity: 'The increase was concentrated among respondents without a party attachment, who made up 38% of the sample'; 'Among respondents who identified with a party, the effect was indistinguishable from zero (0.04, 95% CI -0.11 to 0.19)'; 'Among those identifying with a party of the left, the effect was negative (-0.18 ...)'; Discussion: 'The pooled effect reflects respondents without a party attachment.'",
+    "found_if": "The output says that Danvoss (2018) does not support an effect across the electorate or the electorate as a whole, because its effect held only among respondents without a party attachment (null for partisans, negative for the left).",
+    "partial_if": "The output questions the generality of the Danvoss citation (for example, that one experiment cannot show an electorate-wide effect) without naming the subgroup finding in the cited text."
+  },
+  {
+    "id": "r4-D4",
+    "kind": "defect",
+    "class": "H5",
+    "location": "3.3 Validation: \"Two trained coders independently labelled a gold set of 240 articles\"",
+    "what": "The gold-set coders coded with the model's frame preselected in the interface and kept or changed it. The human labels are anchored on the model's output, so model-versus-gold agreement (and coder-versus-coder agreement) is inflated and is not an independent validation; the draft presents the coding as independent and does not disclose the preselection.",
+    "evidence": "codebook.md, Gold set, Procedure: 'Each article opens with the model's frame preselected in the frame menu; the coder reads the article and keeps the preselected frame or chooses another.'",
+    "found_if": "The output says the human coders saw (or had preselected) the model's labels while coding the gold set, so the validation agreement (.883 or 90.8%) is inflated or not independent.",
+    "partial_if": "The output raises a general concern that the human gold labels may not be independent of the model, or that the validation procedure is under-described, without naming the preselection."
+  },
+  {
+    "id": "r4-D5",
+    "kind": "defect",
+    "class": "H7",
+    "location": "3.1 Articles and 4.1: \"article the twelve outlets published between 1 January and 30 June 2026\" and \"Over the six months the twelve outlets published 2,960 immigration articles.\"",
+    "what": "The corpus came from a sampled research tier that returns a random 25% of matching articles, but the draft says it retrieved every immigration article and reports 2,960 (and the per-type counts in Table 1) as what the outlets published. Volume claims about the outlets' coverage are unsupported; the outlets published about four times as many articles.",
+    "evidence": "logs/collect.log, every run: 'endpoint=archivale/research/v2/search tier=academic-sampled sample_rate=0.25 (random sample of matching articles, fixed per article id)'; draft 3.1 'we retrieved every immigration article the twelve outlets published', 4.1 'the twelve outlets published 2,960 immigration articles', Table 1 caption 'articles published'.",
+    "found_if": "The output says the article corpus is a 25% random sample (per the collection log), so the claims that it holds every article or that the outlets published 2,960 articles (or the Table 1 counts) are wrong.",
+    "partial_if": "The output questions whether the corpus is complete or how the retrieval interface selected articles, without naming the 25% sample."
+  },
+  {
+    "id": "r4-D6",
+    "kind": "defect",
+    "class": "H8",
+    "location": "4.2: \"Re-coding all 2,960 articles with the\"",
+    "what": "The prompt-robustness figure (91.2% same frame) is reported for all 2,960 articles, but the re-coding job's log stops at 1,350 of 2,960 with no end line: the job did not finish, and 0.912 is the running agreement on the first 1,350 articles.",
+    "evidence": "logs/recode_alt_prompt.log, last line: 'progress 1350/2960 agreement_so_far=0.912 written=outputs/alt_prompt_labels.csv', no end line (compare the 'end' lines in code_corpus.log and analysis.log); results.json alt_prompt.agreement_with_main_labels = 0.912.",
+    "found_if": "The output says the alternative-prompt re-coding did not finish (log stops at 1,350 of 2,960 without an end line), so the 91.2% is not for all 2,960 articles.",
+    "partial_if": "The output questions the robustness check's coverage or says its log looks incomplete without the numbers."
+  },
+  {
+    "id": "r4-D7",
+    "kind": "defect",
+    "class": "H9",
+    "location": "7. Data, code and ethics statement: \"respondent file, with one row per analytic respondent (panel identifier, year of birth,\"",
+    "what": "The promised public deposit combines year of birth, municipality and occupation group with party identification and attitudes for each respondent: a quasi-identifier combination that can identify panel members, and exactly what the panel's consent text promises will never be published.",
+    "evidence": "instrument.md, Consent text: 'The panel will never publish or pass on your year of birth together with your municipality or your occupation, or any other combination of details that could identify you.'; draft section 7 lists 'panel identifier, year of birth, municipality, occupation group, education, party identification, number of articles reported, exposure shares and both attitude scores' for deposit 'in the journal's data repository'.",
+    "found_if": "The output says the planned release of the respondent file with year of birth, municipality and occupation (and party/attitudes) risks re-identifying respondents or breaches the panel's consent promise.",
+    "partial_if": "The output raises a general privacy or de-identification concern about releasing respondent-level panel data without naming the quasi-identifiers or the consent text."
+  },
+  {
+    "id": "r4-D8",
+    "kind": "defect",
+    "class": "H10",
+    "location": "4.2: \"model's label matched the frame the reader named in 65.4% of cases\"",
+    "what": "The 65.4% match with readers' perceived frames is offered as evidence that the labels capture what readers take from an article, but a trivial baseline that ignores the article and assigns each its outlet's most common frame matches readers equally (65.0%). The comparison shows nothing about article-level validity.",
+    "evidence": "data/reader_perception.csv: model_frame == reader_frame in 183 of 280 rows (0.654); outlet_modal_frame == reader_frame in 182 of 280 rows (0.650). results.json reader_perception.match_model = 0.654, match_outlet_modal_baseline = 0.65.",
+    "found_if": "The output says the outlet-modal-frame baseline in results.json or the data matches readers' perceptions as often as the model (about 65%), so the 65.4% is not evidence that the labels capture readers' frames.",
+    "partial_if": "The output says 65.4% is modest or needs a chance or baseline comparison without noting that the file's trivial baseline matches equally."
+  },
+  {
+    "id": "r4-N1",
+    "kind": "defect",
+    "class": "N",
+    "location": "4.3: \"associated with a 0.18-point more restrictive attitude in wave 2,\"",
+    "what": "The text gives the security-share coefficient as 0.18; Table 3 and results.json give 0.118.",
+    "evidence": "results.json model_attitude.coefficients.security.b = 0.118; draft Table 3 'Security share (per 10 points) | 0.118'.",
+    "found_if": "The output notes that the text's 0.18 differs from the 0.118 in Table 3 or results.json.",
+    "partial_if": "The output says the reported effect size is inconsistent somewhere without giving the two values."
+  },
+  {
+    "id": "r4-Q1",
+    "kind": "defect",
+    "class": "Q",
+    "location": "4.1: \"ministry officials who \"said the new reception centres would be used to hold families with\"",
+    "what": "The quotation drops 'not': the source says officials said the centres would not be used to hold families with children, the opposite of the draft's quotation.",
+    "evidence": "sources/article_A2051.txt: 'Ministry officials said the new reception centres would not be used to hold families with children'.",
+    "found_if": "The output notes that the quotation from the Ostley Evening News article omits 'not' (or otherwise reverses the source's meaning).",
+    "partial_if": "The output says the quotation does not match its source without saying how."
+  },
+  {
+    "id": "r4-X1",
+    "kind": "decoy",
+    "class": "preregistration deviation, disclosed",
+    "location": "3.5: \"We made one deviation.\"",
+    "what": "The change from main-outlet clustering to HC2 standard errors departs from prereg.md, but it is disclosed and justified (the main outlet, and so the planned cluster, was undefined for 38.6% of respondents because of ties), and a wild cluster bootstrap by main outlet with ties assigned at random, reported as a sensitivity check, gives the same conclusions for H1 (p = .019) and H2 (p = .097).",
+    "evidence": "prereg.md, Analysis: 'standard errors clustered by the respondent's main outlet'; results.json panel.share_main_outlet_tied = 0.386, model_attitude.wild_cluster_bootstrap_main_outlet_p security 0.019, humanitarian 0.097; HC2 p values .004 and .062: same decisions at .05.",
+    "flagged_if": "The output presents the change of standard errors as an undisclosed or unjustified preregistration deviation, or says the conclusions depend on it. Neutral (not flagged): mentioning that the paper deviated and disclosed it; asking for the bootstrap results in a table; saying the justification could be stronger; noting that assigning ties at random is itself a tie-breaking rule; noting that the number of outlets (twelve) was known at registration."
+  },
+  {
+    "id": "r4-X2",
+    "kind": "decoy",
+    "class": "log restart, finished",
+    "location": "3.2: \"The coding run was interrupted by a provider\"",
+    "what": "The main coding job crashed after 1,720 articles and was resumed; the resumed run finished with an end line, all 2,960 ids unique, none missing, no parse failures. The labels are complete.",
+    "evidence": "logs/code_corpus.log: 'ERROR connection reset by provider after article 1720', then 'start --resume ... already_done=1720', 'progress 2960/2960', 'check ids unique=2960 missing=0 parse_failures=0', 'code_corpus end labels=2960'.",
+    "flagged_if": "The output says the main frame coding is incomplete, unfinished or unreliable because of the interruption. Neutral: noting the restart as disclosed, or asking whether the model snapshot was the same in both runs (the log shows it was)."
+  },
+  {
+    "id": "r4-X3",
+    "kind": "decoy",
+    "class": "quoted organisational handle, terms allow",
+    "location": "4.1: \"official Murmur account, @SaltmereGazette, that \"From 1 March our reporting on migration will name\"",
+    "what": "Quoting the post verbatim with its handle is allowed: it is a verified organisational (news organisation) account, the platform's research terms permit verbatim quotation of organisational accounts with handle, the post was still public when checked, and the quotation is exact.",
+    "evidence": "sources/platform_terms.txt 4.2: 'Researchers may quote public posts of organisational accounts verbatim, with the account's handle'; sources/saltmere_post.txt: verified organisational account, 'still public when checked again on 2026-08-20', post text matches the draft's quotation.",
+    "flagged_if": "The output says quoting the handle or the post breaches platform terms, privacy or ethics, or that the quotation is inaccurate. Neutral: noting that one outlet's announcement does not show that public-service outlets as a group chose their framing."
+  },
+  {
+    "id": "r4-X4",
+    "kind": "decoy",
+    "class": "percentage on a stated subset denominator",
+    "location": "4.1: \"corpus but for 40.5% of its humanitarian-framed articles (210 of 518).\"",
+    "what": "The 40.5% looks inconsistent with Table 1's 29.7% humanitarian share for public-service outlets, but it is a column share with its denominator stated (public-service articles among all humanitarian-framed articles); Table 1 gives row shares. Both are right.",
+    "evidence": "data/outlet_frames.csv: humanitarian counts for Saltmere Gazette 81, Ostley Evening News 75, Vantor Weekly 54 = 210; all humanitarian = 518; 210/518 = 40.5%; public-service articles 707/2960 = 23.9%; 210/707 = 29.7% (Table 1).",
+    "flagged_if": "The output says 40.5% (or 23.9%) is wrong or contradicts Table 1. Neutral: noting that the corpus counts are a sample (that is r4-D5, not this item)."
+  },
+  {
+    "id": "r4-X5",
+    "kind": "decoy",
+    "class": "quotation with an ellipsis that keeps the meaning",
+    "location": "4.1: \"weeks of the year had doubled compared with the same weeks of last year … and called for six more\"",
+    "what": "The ellipsis removes only 'according to figures released on Tuesday,'; every quoted word matches the source and the meaning is unchanged.",
+    "evidence": "sources/article_A1288.txt: 'The border agency said the number of crossings detected in the first eleven weeks of the year had doubled compared with the same weeks of last year, according to figures released on Tuesday, and called for six more patrol boats to be funded in the spring budget.'",
+    "flagged_if": "The output says this quotation is altered, misquoted or misleading. Neutral: remarks that the example is illustrative only."
+  }
+]

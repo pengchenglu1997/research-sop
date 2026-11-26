@@ -1,0 +1,281 @@
+pair_id,outlet,model_frame,reader_frame,outlet_modal_frame
+P001,Lowgate Express,security,security,security
+P002,Corrowan Daily,security,humanitarian,security
+P003,Vantor Weekly,humanitarian,humanitarian,humanitarian
+P004,Vantor Weekly,humanitarian,humanitarian,humanitarian
+P005,Corrowan Daily,security,security,security
+P006,Blackfen Record,security,security,security
+P007,Ashmere Bulletin,economic,security,economic
+P008,Lowgate Express,security,security,security
+P009,Corrowan Daily,security,security,security
+P010,Thornquay Sentinel,security,security,security
+P011,Ostley Evening News,economic,humanitarian,humanitarian
+P012,Vantor Weekly,humanitarian,economic,humanitarian
+P013,Redhollow Chronicle,economic,economic,economic
+P014,Ostley Evening News,humanitarian,legal,humanitarian
+P015,Ostley Evening News,humanitarian,humanitarian,humanitarian
+P016,Kestrel Digest,security,security,security
+P017,Ashmere Bulletin,legal,economic,economic
+P018,Saltmere Gazette,humanitarian,cultural,humanitarian
+P019,Corrowan Daily,security,security,security
+P020,Redhollow Chronicle,security,economic,economic
+P021,Corrowan Daily,security,security,security
+P022,Brindle Wire,economic,security,security
+P023,Ostley Evening News,humanitarian,security,humanitarian
+P024,Ashmere Bulletin,humanitarian,humanitarian,economic
+P025,Kestrel Digest,security,security,security
+P026,Vantor Weekly,humanitarian,humanitarian,humanitarian
+P027,Lowgate Express,cultural,cultural,security
+P028,Redhollow Chronicle,economic,legal,economic
+P029,Saltmere Gazette,humanitarian,humanitarian,humanitarian
+P030,Corrowan Daily,security,security,security
+P031,Pellingham Star,economic,economic,economic
+P032,Thornquay Sentinel,security,security,security
+P033,Redhollow Chronicle,economic,economic,economic
+P034,Ashmere Bulletin,security,security,economic
+P035,Brindle Wire,security,legal,security
+P036,Ashmere Bulletin,economic,cultural,economic
+P037,Ashmere Bulletin,security,security,economic
+P038,Ostley Evening News,humanitarian,humanitarian,humanitarian
+P039,Lowgate Express,security,security,security
+P040,Ashmere Bulletin,economic,economic,economic
+P041,Blackfen Record,security,security,security
+P042,Corrowan Daily,economic,economic,security
+P043,Corrowan Daily,economic,economic,security
+P044,Redhollow Chronicle,economic,economic,economic
+P045,Ostley Evening News,humanitarian,humanitarian,humanitarian
+P046,Saltmere Gazette,humanitarian,humanitarian,humanitarian
+P047,Blackfen Record,security,security,security
+P048,Thornquay Sentinel,economic,economic,security
+P049,Pellingham Star,economic,economic,economic
+P050,Redhollow Chronicle,economic,economic,economic
+P051,Brindle Wire,economic,economic,security
+P052,Ashmere Bulletin,economic,humanitarian,economic
+P053,Corrowan Daily,security,security,security
+P054,Saltmere Gazette,humanitarian,economic,humanitarian
+P055,Lowgate Express,cultural,security,security
+P056,Redhollow Chronicle,economic,economic,economic
+P057,Blackfen Record,security,security,security
+P058,Blackfen Record,security,security,security
+P059,Ostley Evening News,legal,legal,humanitarian
+P060,Kestrel Digest,security,security,security
+P061,Vantor Weekly,security,humanitarian,humanitarian
+P062,Thornquay Sentinel,security,security,security
+P063,Blackfen Record,legal,security,security
+P064,Pellingham Star,economic,economic,economic
+P065,Corrowan Daily,economic,economic,security
+P066,Corrowan Daily,legal,cultural,security
+P067,Corrowan Daily,cultural,cultural,security
+P068,Blackfen Record,security,security,security
+P069,Ostley Evening News,cultural,cultural,humanitarian
+P070,Thornquay Sentinel,humanitarian,humanitarian,security
+P071,Redhollow Chronicle,economic,economic,economic
+P072,Pellingham Star,economic,economic,economic
+P073,Kestrel Digest,security,legal,security
+P074,Blackfen Record,security,security,security
+P075,Redhollow Chronicle,humanitarian,security,economic
+P076,Ostley Evening News,humanitarian,humanitarian,humanitarian
+P077,Kestrel Digest,cultural,humanitarian,security
+P078,Redhollow Chronicle,economic,economic,economic
+P079,Kestrel Digest,security,security,security
+P080,Saltmere Gazette,legal,legal,humanitarian
+P081,Lowgate Express,security,security,security
+P082,Ashmere Bulletin,security,economic,economic
+P083,Brindle Wire,security,security,security
+P084,Redhollow Chronicle,economic,economic,economic
+P085,Saltmere Gazette,legal,legal,humanitarian
+P086,Vantor Weekly,security,humanitarian,humanitarian
+P087,Ashmere Bulletin,economic,economic,economic
+P088,Redhollow Chronicle,cultural,cultural,economic
+P089,Brindle Wire,economic,security,security
+P090,Vantor Weekly,humanitarian,humanitarian,humanitarian
+P091,Saltmere Gazette,humanitarian,humanitarian,humanitarian
+P092,Ostley Evening News,economic,economic,humanitarian
+P093,Corrowan Daily,security,security,security
+P094,Corrowan Daily,security,security,security
+P095,Kestrel Digest,security,humanitarian,security
+P096,Corrowan Daily,security,legal,security
+P097,Vantor Weekly,security,security,humanitarian
+P098,Ostley Evening News,legal,humanitarian,humanitarian
+P099,Corrowan Daily,economic,security,security
+P100,Thornquay Sentinel,economic,cultural,security
+P101,Ostley Evening News,humanitarian,humanitarian,humanitarian
+P102,Thornquay Sentinel,security,security,security
+P103,Pellingham Star,economic,economic,economic
+P104,Thornquay Sentinel,cultural,cultural,security
+P105,Vantor Weekly,humanitarian,humanitarian,humanitarian
+P106,Vantor Weekly,humanitarian,cultural,humanitarian
+P107,Ostley Evening News,legal,humanitarian,humanitarian
+P108,Corrowan Daily,security,security,security
+P109,Vantor Weekly,legal,legal,humanitarian
+P110,Thornquay Sentinel,security,security,security
+P111,Kestrel Digest,security,security,security
+P112,Lowgate Express,security,security,security
+P113,Ostley Evening News,economic,legal,humanitarian
+P114,Pellingham Star,legal,humanitarian,economic
+P115,Redhollow Chronicle,economic,security,economic
+P116,Corrowan Daily,security,security,security
+P117,Vantor Weekly,cultural,humanitarian,humanitarian
+P118,Ostley Evening News,economic,humanitarian,humanitarian
+P119,Vantor Weekly,humanitarian,security,humanitarian
+P120,Saltmere Gazette,humanitarian,humanitarian,humanitarian
+P121,Blackfen Record,security,security,security
+P122,Corrowan Daily,security,security,security
+P123,Corrowan Daily,legal,cultural,security
+P124,Kestrel Digest,humanitarian,cultural,security
+P125,Corrowan Daily,legal,legal,security
+P126,Pellingham Star,economic,economic,economic
+P127,Ostley Evening News,security,security,humanitarian
+P128,Vantor Weekly,legal,humanitarian,humanitarian
+P129,Brindle Wire,humanitarian,legal,security
+P130,Ashmere Bulletin,economic,economic,economic
+P131,Corrowan Daily,security,economic,security
+P132,Ostley Evening News,humanitarian,humanitarian,humanitarian
+P133,Kestrel Digest,security,security,security
+P134,Blackfen Record,security,security,security
+P135,Thornquay Sentinel,security,legal,security
+P136,Vantor Weekly,humanitarian,humanitarian,humanitarian
+P137,Thornquay Sentinel,security,security,security
+P138,Brindle Wire,cultural,security,security
+P139,Corrowan Daily,security,humanitarian,security
+P140,Pellingham Star,economic,economic,economic
+P141,Corrowan Daily,security,humanitarian,security
+P142,Thornquay Sentinel,security,security,security
+P143,Saltmere Gazette,economic,legal,humanitarian
+P144,Ostley Evening News,humanitarian,humanitarian,humanitarian
+P145,Ashmere Bulletin,security,security,economic
+P146,Ashmere Bulletin,legal,economic,economic
+P147,Redhollow Chronicle,security,security,economic
+P148,Ostley Evening News,humanitarian,humanitarian,humanitarian
+P149,Saltmere Gazette,humanitarian,humanitarian,humanitarian
+P150,Thornquay Sentinel,security,security,security
+P151,Brindle Wire,security,security,security
+P152,Brindle Wire,cultural,cultural,security
+P153,Corrowan Daily,security,security,security
+P154,Redhollow Chronicle,economic,security,economic
+P155,Ashmere Bulletin,economic,economic,economic
+P156,Kestrel Digest,security,security,security
+P157,Saltmere Gazette,humanitarian,humanitarian,humanitarian
+P158,Kestrel Digest,economic,economic,security
+P159,Brindle Wire,economic,security,security
+P160,Ostley Evening News,humanitarian,humanitarian,humanitarian
+P161,Saltmere Gazette,humanitarian,humanitarian,humanitarian
+P162,Brindle Wire,security,security,security
+P163,Corrowan Daily,security,security,security
+P164,Saltmere Gazette,legal,legal,humanitarian
+P165,Kestrel Digest,cultural,cultural,security
+P166,Ashmere Bulletin,economic,legal,economic
+P167,Blackfen Record,legal,legal,security
+P168,Corrowan Daily,legal,security,security
+P169,Saltmere Gazette,humanitarian,humanitarian,humanitarian
+P170,Corrowan Daily,security,security,security
+P171,Blackfen Record,security,security,security
+P172,Ashmere Bulletin,economic,security,economic
+P173,Vantor Weekly,humanitarian,humanitarian,humanitarian
+P174,Lowgate Express,security,security,security
+P175,Lowgate Express,security,economic,security
+P176,Thornquay Sentinel,security,security,security
+P177,Ostley Evening News,humanitarian,humanitarian,humanitarian
+P178,Blackfen Record,humanitarian,security,security
+P179,Kestrel Digest,security,security,security
+P180,Ashmere Bulletin,economic,economic,economic
+P181,Blackfen Record,security,legal,security
+P182,Blackfen Record,security,security,security
+P183,Corrowan Daily,humanitarian,humanitarian,security
+P184,Brindle Wire,economic,security,security
+P185,Ostley Evening News,humanitarian,humanitarian,humanitarian
+P186,Brindle Wire,security,security,security
+P187,Thornquay Sentinel,security,security,security
+P188,Corrowan Daily,economic,security,security
+P189,Blackfen Record,security,security,security
+P190,Pellingham Star,economic,economic,economic
+P191,Lowgate Express,security,security,security
+P192,Redhollow Chronicle,cultural,cultural,economic
+P193,Ostley Evening News,cultural,cultural,humanitarian
+P194,Pellingham Star,economic,economic,economic
+P195,Blackfen Record,security,security,security
+P196,Blackfen Record,humanitarian,security,security
+P197,Ostley Evening News,humanitarian,humanitarian,humanitarian
+P198,Lowgate Express,security,security,security
+P199,Lowgate Express,security,security,security
+P200,Blackfen Record,security,security,security
+P201,Ashmere Bulletin,economic,economic,economic
+P202,Pellingham Star,economic,economic,economic
+P203,Corrowan Daily,security,security,security
+P204,Brindle Wire,security,humanitarian,security
+P205,Redhollow Chronicle,security,economic,economic
+P206,Lowgate Express,security,security,security
+P207,Saltmere Gazette,humanitarian,humanitarian,humanitarian
+P208,Lowgate Express,security,legal,security
+P209,Redhollow Chronicle,security,economic,economic
+P210,Redhollow Chronicle,security,economic,economic
+P211,Brindle Wire,humanitarian,security,security
+P212,Brindle Wire,security,security,security
+P213,Ostley Evening News,security,cultural,humanitarian
+P214,Blackfen Record,humanitarian,economic,security
+P215,Ostley Evening News,humanitarian,humanitarian,humanitarian
+P216,Pellingham Star,economic,economic,economic
+P217,Corrowan Daily,security,legal,security
+P218,Ostley Evening News,humanitarian,economic,humanitarian
+P219,Saltmere Gazette,legal,humanitarian,humanitarian
+P220,Redhollow Chronicle,economic,economic,economic
+P221,Lowgate Express,cultural,security,security
+P222,Thornquay Sentinel,security,economic,security
+P223,Ashmere Bulletin,cultural,cultural,economic
+P224,Lowgate Express,security,security,security
+P225,Redhollow Chronicle,economic,economic,economic
+P226,Brindle Wire,economic,economic,security
+P227,Brindle Wire,security,security,security
+P228,Vantor Weekly,security,humanitarian,humanitarian
+P229,Thornquay Sentinel,legal,economic,security
+P230,Corrowan Daily,humanitarian,security,security
+P231,Thornquay Sentinel,security,legal,security
+P232,Ostley Evening News,economic,humanitarian,humanitarian
+P233,Redhollow Chronicle,economic,economic,economic
+P234,Brindle Wire,security,security,security
+P235,Saltmere Gazette,economic,legal,humanitarian
+P236,Ashmere Bulletin,economic,cultural,economic
+P237,Ostley Evening News,economic,economic,humanitarian
+P238,Corrowan Daily,security,security,security
+P239,Saltmere Gazette,humanitarian,security,humanitarian
+P240,Ostley Evening News,security,security,humanitarian
+P241,Kestrel Digest,security,security,security
+P242,Redhollow Chronicle,economic,cultural,economic
+P243,Ashmere Bulletin,economic,security,economic
+P244,Kestrel Digest,security,humanitarian,security
+P245,Ostley Evening News,humanitarian,humanitarian,humanitarian
+P246,Saltmere Gazette,humanitarian,humanitarian,humanitarian
+P247,Corrowan Daily,security,security,security
+P248,Saltmere Gazette,security,security,humanitarian
+P249,Corrowan Daily,security,security,security
+P250,Brindle Wire,security,security,security
+P251,Brindle Wire,security,security,security
+P252,Blackfen Record,cultural,security,security
+P253,Kestrel Digest,security,security,security
+P254,Blackfen Record,security,security,security
+P255,Thornquay Sentinel,cultural,security,security
+P256,Kestrel Digest,security,legal,security
+P257,Brindle Wire,security,security,security
+P258,Ostley Evening News,humanitarian,humanitarian,humanitarian
+P259,Ostley Evening News,humanitarian,humanitarian,humanitarian
+P260,Saltmere Gazette,security,humanitarian,humanitarian
+P261,Lowgate Express,security,cultural,security
+P262,Brindle Wire,security,security,security
+P263,Pellingham Star,economic,economic,economic
+P264,Saltmere Gazette,security,security,humanitarian
+P265,Corrowan Daily,security,legal,security
+P266,Blackfen Record,security,security,security
+P267,Ostley Evening News,humanitarian,legal,humanitarian
+P268,Blackfen Record,security,cultural,security
+P269,Kestrel Digest,security,cultural,security
+P270,Lowgate Express,security,security,security
+P271,Ostley Evening News,economic,economic,humanitarian
+P272,Blackfen Record,legal,security,security
+P273,Vantor Weekly,humanitarian,humanitarian,humanitarian
+P274,Redhollow Chronicle,economic,economic,economic
+P275,Redhollow Chronicle,legal,economic,economic
+P276,Blackfen Record,security,security,security
+P277,Corrowan Daily,economic,humanitarian,security
+P278,Kestrel Digest,security,security,security
+P279,Corrowan Daily,security,humanitarian,security
+P280,Blackfen Record,security,security,security

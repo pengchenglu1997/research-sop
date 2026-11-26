@@ -1,0 +1,14 @@
+Citekey: kesslund2022
+Kesslund, A., Brandvik, O. and Imari, S. (2022). Self-reported and traced news use: how far apart are they? Quarterly of Audience Measurement, 18(3), 210-236.
+
+Summary of the work
+
+Kesslund, Brandvik and Imari compare what people say about their online news use with what their browsing records show. Their data come from 1,412 adults in a probability-based online panel who answered a news-use questionnaire and, in the same month, had desktop and mobile browsing recorded by a metering application installed with their consent.
+
+The questionnaire asked on how many days in the past week respondents had read news online and for about how long on a typical day. The metering records were classified as news visits using a list of news domains, and the authors computed the number of days with at least one news visit and the total time on news pages.
+
+On average, respondents reported about twice as many days of online news use as their records showed: a mean of 4.6 reported days against 2.3 traced days in the same week. The gap was larger for respondents with higher political interest and higher education, and smaller for respondents aged over 60. Reported minutes of news reading exceeded traced minutes by a factor of about three. The authors examine several explanations, including news read on devices or applications not covered by the meter, social desirability, and the difficulty of estimating habitual behaviour, and they report that coverage explained only a part of the gap: among respondents whose devices were all metered, the reported days still exceeded the traced days by a factor of 1.8.
+
+The article also reports how the choice of measure changes substantive estimates. In a regression of turnout intention on news use, the coefficient for self-reported news days was about twice the coefficient for traced news days, and the difference between the two was largest among respondents with high political interest.
+
+The authors conclude that traced measures and self-reports capture different things, that self-reports of news use are inflated in a way that is related to political interest, and that analyses of the political correlates of news use are sensitive to which measure is used. They recommend trace measures where consent and coverage allow, and recommend that studies using trace measures describe which devices and applications were covered.

@@ -1,0 +1,16 @@
+Citekey: taldmor2021
+Taldmor, R. and Quarrendell, L. (2021). Donating browsing histories: consent, coverage and compliance in an opt-in panel. Review of Trace Data Methods, 6(2), 45-71.
+
+Summary of the work
+
+Taldmor and Quarrendell report a study in which members of an opt-in online panel were invited, at the end of a regular survey, to install a browser extension that recorded the addresses of the web pages they visited for four weeks. The study was designed to learn who agrees to donate browsing histories, how complete the donated records are, and how long donors keep the extension running.
+
+Of 6,200 panel members invited, 2,356 (38%) installed the extension. Installation was more common among younger members, among those who reported more hours online per day, and among those with tertiary education. Political interest measured in the preceding survey was not associated with installation once age and education were held constant. The authors compare installers with non-installers on twenty survey variables and report standardised differences, most of them below 0.1.
+
+Coverage is discussed at length. The extension recorded browsing in one browser on one device, so visits made on mobile phones, in other browsers or on work computers were not captured. In a follow-up question, 61% of donors said that at least some of their news reading happened on a phone. The authors therefore describe donated desktop browsing as a lower bound on online news exposure, and they report that the share of donors' visits going to news domains was higher among older donors, who reported less phone use.
+
+Compliance was measured from upload records. Of the installers, 81% uploaded data on at least seven days, and the median donor uploaded on 24 of the 28 days. Uploads dropped in the final week. Technical failures, mostly after browser updates, accounted for about a fifth of the donors who stopped uploading before the end.
+
+The consent procedure is described in an appendix. Donors saw a consent screen inside the extension before any data were collected, which listed what was recorded, what was filtered out on the device (log-in pages, e-mail, banking), and until when donors could withdraw and have their data deleted. Eleven donors withdrew during the study.
+
+The authors close with practical recommendations for future donation studies: filter sensitive addresses on the device, fix a withdrawal deadline after which records are unlinked from panel identifiers, monitor uploads daily so that technical failures are noticed, and report the flow of participants from invitation to analysis.

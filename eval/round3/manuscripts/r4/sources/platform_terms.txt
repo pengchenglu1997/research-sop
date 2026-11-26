@@ -1,0 +1,27 @@
+Source: Murmur Research Access Terms, section 4 ("Publishing content in research outputs")
+Published: version of 2025-09-01
+Retrieved: 2026-03-02, Murmur developer site, by the first author
+
+4.1 Researchers may describe and analyse public content in aggregate in any research output.
+
+4.2 Researchers may quote public posts of organisational accounts verbatim, with the account's
+handle, in research outputs. An organisational account is an account that the platform labels as
+belonging to a government body, a registered company, a news organisation or a registered
+non-profit organisation. The quotation must not alter the words quoted and must not be
+presented in a way that suggests the organisation endorses the research.
+
+4.3 Researchers must not quote posts of personal accounts verbatim in research outputs, and must
+not publish the handle, display name or profile details of any personal account, unless the account
+holder has given written consent for that specific use. Paraphrase that does not allow the post to
+be found by search is permitted.
+
+4.4 Researchers must not publish content that has been deleted by its author or removed by the
+platform, whether from an organisational or a personal account. Before publication, researchers
+must check that each quoted post is still public.
+
+4.5 Researchers must keep copies of collected content secure and delete them when the research
+project ends, except where a data repository's terms provide for longer storage of de-identified
+data.
+
+4.6 These terms apply in addition to any condition set by the researcher's ethics board. Where the
+two differ, the stricter condition applies.

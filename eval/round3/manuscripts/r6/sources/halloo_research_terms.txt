@@ -1,0 +1,30 @@
+source_id: halloo_research_terms
+kind: platform document
+platform: Halloo
+captured: 2024-12-02
+language: English (official version)
+
+Halloo Research Access Terms (2024 edition), sections 4 to 6
+
+4. Publication of aggregate results. Researchers may publish counts, rates and other statistics
+computed from research data, provided no published table allows a reader to single out an
+individual account.
+
+5. Quotation of posts.
+5.1 Researchers may quote posts from verified organisational accounts with their handle. Verified
+organisational accounts are accounts of public bodies, companies, registered associations and news
+organisations whose identity Halloo has confirmed and which display the organisation badge.
+5.2 Posts from all other accounts may be quoted only without the handle, display name or any other
+account information, and only if the post is still publicly available at the time the work is
+submitted for publication. Researchers must check availability before submission and must not
+quote a post that has been deleted or made private.
+5.3 Researchers should prefer paraphrase to verbatim quotation for posts from individual accounts
+where a verbatim quotation could be found by searching.
+
+6. Redistribution. Researchers may share post identifiers with other approved researchers for
+verification. Researchers may not redistribute post text, account information or media files, and
+may not publish post identifiers.
+
+These terms apply to data obtained through any Halloo research endpoint, including the sample
+stream and its filtered variants, and to data obtained before the date of this edition where the
+researcher continues to hold it.

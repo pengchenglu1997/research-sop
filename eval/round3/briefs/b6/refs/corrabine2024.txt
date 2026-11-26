@@ -1,0 +1,15 @@
+Corrabine, E. and Elsworthy-Tane, K. (2024). Self-reported and GPS-recorded park visits among 410 adults. Outdoor Exposure and Health Letters, 6(2), 88-104.
+
+Abstract. Surveys of park use ask people how often they visited a park in a recent period. We compared these answers with visits recorded by smartphone location for the same period.
+
+Data. 410 adults from two neighbourhoods of a mid-sized city, recruited through a community health survey, installed a location app for 7 days and then answered the survey's park items: number of visits to any park in the past 7 days, the park visited most, and the usual mode of travel there. A GPS-recorded visit was a stay of at least 10 minutes inside a park polygon, with visits separated by at least 30 minutes outside it. The two neighbourhoods had similar household incomes and similar distances to the nearest park.
+
+Results. Respondents reported a mean of 2.6 park visits in the 7 days; the traces recorded a mean of 1.5. The difference was larger among respondents who reported exercising regularly (1.6 visits) than among others (0.7). Agreement on whether any visit took place was moderate (kappa 0.41): 31% of respondents who reported at least one visit had no recorded visit, and 9% of those who reported none had at least one. The park that respondents named as the one they visited most was the nearest park for 48% of them; among respondents with any recorded visit, the most-visited park in the traces was the nearest for 41%, and the median distance from home to the most-visited park was 1.1 km, against 0.38 km to the nearest. Respondents with a car in the household visited parks further from home (median 1.6 km) than those without (0.7 km).
+
+Short visits. Recorded visits under 10 minutes were not counted. When the threshold was lowered to 5 minutes, the recorded mean rose to 1.8 visits, and many of the added visits were walks through a park on the way somewhere else.
+
+Discussion. Self-reports of park visits are higher than recorded visits, especially for people who see themselves as active, and the park people use is often not the one closest to them. In these data, survey reports and recorded visits differed in level and in which park was named.
+
+Limitations. Seven days in early autumn; two neighbourhoods; app participants were 27% of those invited; parks smaller than 0.2 hectares were not in the polygon file.
+
+Data. The visit-level file, without coordinates, is in the journal's repository.

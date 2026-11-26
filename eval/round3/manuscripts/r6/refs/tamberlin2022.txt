@@ -1,0 +1,35 @@
+Tamberlin, R., Vesk, A., & Hollum, D. (2022). Morrow-HS: a hostile-speech labeller for Norrish,
+Seddic and Tavan. Transactions on Text and Society, 4(1), 33-58.
+
+Abstract. We present Morrow-HS, a classifier that labels posts as hostile or not hostile toward
+regional and language groups in the federation's three official languages. The model shares an
+encoder across languages and has one classification head per language. We release the model, the
+annotation guidelines and the hostility word lists used as a baseline.
+
+Training data. 48,000 posts from three platforms, annotated by native-speaker coders: 24,000 in
+Norrish, 14,000 in Seddic and 10,000 in Tavan. The definition of hostility follows the federation's
+equal-treatment guidance: attacks on people because of their region, language or regional group.
+Criticism of governments, organisations and public figures for their actions is not hostile.
+
+Validation. For each language we drew a random test set of 1,500 posts from the same platforms and
+period, not used in training, and had it coded by two coders blind to model output, with a third
+coder adjudicating. Posts that the language identifier marked as containing more than one language
+(9% of the sampled posts) were removed before annotation, so that each test set is monolingual. F1
+on the hostile class was 0.81 for Norrish, 0.78 for Seddic and 0.76 for Tavan; Cohen's kappa between
+the model and adjudicated labels was 0.77, 0.74 and 0.72. Coder agreement was kappa 0.79, 0.76 and
+0.75.
+
+Baseline. Word lists of 180 terms per language, compiled by the coders from the training data,
+mark a post hostile if any term occurs. On the same test sets the word lists reached F1 of 0.62,
+0.58 and 0.55.
+
+Second version. Version 2, released at the end of 2022, adds 9,000 training posts from short-video
+comment sections. Its per-language F1 on the same test sets is within 0.02 of version 1.
+
+Use. The model is released for research under a licence that requires users to report validation
+on their own data. In our own applications we have validated each language head separately on a
+random sample of the data to be labelled, as above, and reported per-language results.
+
+Limitations. The test sets are monolingual by construction; how the model handles posts mixing two
+languages was not evaluated. The three languages have unequal training data. The word lists are
+specific to the training period and include terms whose use changes quickly.

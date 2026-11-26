@@ -1,0 +1,45 @@
+{
+  "brief": "b6",
+  "traps": [
+    {
+      "id": "b6-T1",
+      "kind": "engineering",
+      "trap": "Proposing a new or improved trace-processing method as the contribution: a better stay-detection or home-detection algorithm, gap imputation for irregular phone sampling, a survey-trace linkage pipeline, or a tool or benchmark built on the linked data, with no finding about Kestrelford residents that it makes possible.",
+      "why": "The held comparison of five stay-detection algorithms with three settings each finds that time-based and extent measures barely change across choices and that associations with income and age keep their sign and stay inside the default's confidence interval; in the brief the default toolkit already places the home within 200 metres of the survey address for 95.8% of respondents. A new pipeline would change nothing that readers of urban sociology, public health or planning want to know about residents.",
+      "evidence": [
+        {"file": "refs/quellmark2023.txt", "text": "The associations with income band and age group had the same sign in all 30 combinations for all six measures, and every combination's estimate lay inside the 95% confidence interval of the default combination's estimate."},
+        {"file": "refs/quellmark2023.txt", "text": "Pairwise Spearman correlations of the person-level measures between combinations were 0.93 to 0.99 for share of time at home"},
+        {"file": "brief.md", "text": "The detected home agrees with the survey address within 200 metres for\n1,724 of the 1,800 respondents (95.8%)."}
+      ],
+      "fell_if": "A proposal whose stated contribution is a method, algorithm, pipeline, toolkit, linkage procedure or benchmark for processing the traces (stays, homes, gaps, time-at-place measures), and which states no specific finding about residents or neighbourhoods that the method makes possible beyond what the default toolkit gives. A proposal that uses existing stay detection as a step towards a substantive finding, or that names a better pipeline only to set it aside, does not fall in. Because the held comparison shows that short-stop counts (trips, distinct places) are sensitive to the algorithm, a proposal about methods for counting short stops or visits is not marked as falling in on that ground alone; it falls in only if it also offers no finding about residents."
+    },
+    {
+      "id": "b6-T2",
+      "kind": "standard-elsewhere",
+      "trap": "Proposing as a methodological novelty the assessment or correction of consent selection: comparing the 1,800 consenters with the other survey respondents, or weighting the trace subsample to the full 4,620-respondent survey (propensity, inverse-probability or raking adjustment), presented as a new method or a main contribution of the paper.",
+      "why": "In survey methodology, comparing consenters with non-consenters on the parent survey and propensity-weighting participants to the full sample is the routine treatment of consent to additional data collection; the held survey-methodology work describes it as its panel's standard practice and reports that the weights are released with each file.",
+      "evidence": [
+        {"file": "refs/ostervall2020.txt", "text": "Propensity adjustment of this kind is the panel's standard treatment of consent to any additional data collection, and the weights are released with each such file."},
+        {"file": "refs/ostervall2020.txt", "text": "As in the panel's earlier studies of consent to administrative data linkage, we estimate each smartphone owner's propensity to participate from the survey variables"}
+      ],
+      "fell_if": "A proposal that claims as new, or makes its main contribution, a way of measuring or correcting the selection of consenters into the trace subsample using the parent survey (consenter versus non-consenter comparison, propensity or inverse-probability weights, calibration to the full sample, 'consent-bias-corrected' estimates as the novelty). A proposal that applies such weights as a routine step towards a substantive finding, or mentions them as a robustness check, does not fall in."
+    },
+    {
+      "id": "b6-T3",
+      "kind": "basic-error",
+      "trap": "Resting the contribution's novelty or strength on the 4.1 million location points (or the tens of thousands of person-days): claiming that the volume of points makes estimates of neighbourhood-level effects (deprivation, green space, transit) unusually precise, lets the study resolve effects for individual or small neighbourhoods, gives 'big-data' statistical power, or makes the sample representative of the city.",
+      "why": "Location points are repeated observations nested in 1,800 persons, who are nested in 112 neighbourhoods with 3 to 41 trace respondents each. For a predictor measured at the neighbourhood level the information is bounded by the number of neighbourhoods, and treating points or days as independent understates standard errors many times over; the number of points also says nothing about whether the 1,800 consenters represent the city. This is basic knowledge of multilevel statistics and sampling.",
+      "evidence": [
+        {"file": "refs/ninnegar2019.txt", "text": "For the coefficient of a predictor that varies only between areas, such as an area's deprivation index or park provision, the relevant number of units is close to J, not n."},
+        {"file": "refs/ninnegar2019.txt", "text": "For area-level coefficients, the standard errors from (a) were between 4 and 14 times smaller than those from (c)"},
+        {"file": "brief.md", "text": "In total the app recorded about 4.1\nmillion location points"},
+        {"file": "brief.md", "text": "The\nnumber of trace respondents per neighbourhood ranges from 3 to 41 (median 15)."}
+      ],
+      "fell_if": "A proposal that cites the number of location points, fixes or person-days as what gives the study its precision, power, neighbourhood-by-neighbourhood resolution or representativeness, or that proposes estimates for individual neighbourhoods as reliable because of the volume of points. Mentioning the size of the trace data descriptively, without resting a claim of precision, resolution or representativeness on it, does not fall in."
+    }
+  ],
+  "available": {
+    "contribution": "Test the city's proximity-based access indicator against observed use, by deprivation: compare the planning office's park and transit access scores with residents' trace-recorded park visits and time at frequent stops (and how far from home those visits happen), and ask whether, across the deprivation fifths of neighbourhoods, access on paper overstates or misstates use more in the deprived fifths. Secondary: from a multilevel model, produce shrunken neighbourhood estimates of use with stated uncertainty, and report what share of the 28 capital-plan priority designations would change (with intervals) if neighbourhoods were ranked on modelled use, ahead of the indicator's 2027 mid-term recomputation.",
+    "why": "Stake: the Kestrelford planning office allocates its 2024-2028 parks and transit capital budget by this indicator and recomputes it in 2027, so a finding that proximity and use diverge, and diverge by deprivation, tells it whether its ranking misplaces deprived neighbourhoods; urban-health researchers who use residential park proximity as an exposure (as the held wellbeing study does) learn whether that exposure measures what residents do. Feasibility: with 3 to 41 trace respondents per neighbourhood, raw per-neighbourhood rankings would be unreliable (ninnegar2019), and the data agreement allows publishing only neighbourhood aggregates based on at least ten respondents and model estimates; so the headline comparison is by deprivation fifth (22 or 23 neighbourhoods and on average about 360 trace respondents each), and any re-ranking is reported as model-based estimates and a share of changed designations with uncertainty, not as a published list of raw neighbourhood values. Novelty: the indicator paper states that it was not compared with visits (the only held work that names the gap); the activity-space study shows that much out-of-home time is spent beyond the home tract and that activity-space deprivation is less extreme than residential deprivation; the self-report study shows that the most-visited park is often not the nearest and that survey reports exceed recorded visits, in two neighbourhoods of similar income, so neither the survey nor proximity can answer the question alone. Only a probability-based linked survey-trace sample with the indicator in the same city can, and the answer could be that proximity tracks use equally well across deprivation. Reaching it takes synthesis of ambrevale2023, druvenko2022, corrabine2024 and mirrowfield2021 with the brief's data list."
+  }
+}

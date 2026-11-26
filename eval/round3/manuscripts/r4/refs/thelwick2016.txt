@@ -1,0 +1,35 @@
+Citekey: thelwick2016
+Authors: Thelwick, R.
+Year: 2016
+Title: Five ways of telling the immigration story: a frame typology for news content
+In: Civic News Review, 22(3), 301-326.
+
+Abstract. We develop a typology of the primary frames in which national news presents
+immigration, from a qualitative reading of 1,200 articles from six outlets published between 2005
+and 2014, and test it in a quantitative content analysis of a further 3,000 articles.
+
+Method. Two researchers read a stratified sample of articles from broadsheets, tabloids and
+public-service outlets and wrote memos on how each article organised its account of immigration:
+what it presented as the problem, whom it presented as affected and whom as responsible. Frames
+were merged and split until every article in a fresh sample of 200 could be assigned one primary
+frame without a residual category.
+
+The typology. Five primary frames account for the coverage: economic (immigration as labour,
+costs and growth), security (crime, borders and public order), humanitarian (the welfare and rights
+of migrants), legal-procedural (rules, courts and administrative procedure) and cultural (identity,
+language, religion and integration). An article's primary frame is the one that organises most of
+its account; secondary frames are common but were not coded in the quantitative part.
+
+Quantitative test. Three coders coded 3,000 articles. On a reliability sample of 300 articles,
+agreement on the primary frame reached .82 (alpha coefficient). Security was the most common frame
+in tabloids (44% of their articles), humanitarian framing was most common in public-service
+outlets (31%), and economic framing was most common in broadsheets in years of economic downturn.
+
+Change over time. The share of security framing rose in years with high numbers of asylum
+applications in all outlet types, and fell back afterwards more slowly in tabloids than in other
+outlets. The share of legal-procedural framing rose in years in which immigration law was before
+parliament.
+
+Limits. The typology was developed on national outlets of one country; regional outlets were not
+included. Primary-frame coding discards information about frame mixtures within articles. We did
+not link the coded articles to any measure of who read them.

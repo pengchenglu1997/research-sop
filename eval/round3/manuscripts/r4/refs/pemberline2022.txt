@@ -1,0 +1,33 @@
+Citekey: pemberline2022
+Authors: Pemberline, A. and Osei-Varga, D.
+Year: 2022
+Title: Zero-shot frame annotation with a large language model: a validation study
+In: Computational Media Letters, 8(2), 55-79.
+
+Abstract. We ask whether a large language model, given only a codebook and no labelled examples,
+assigns the primary frame of news articles as well as trained human coders.
+
+Data and procedure. We drew 1,000 articles at random from a corpus of 18,000 articles on
+immigration and climate policy from eight outlets. A hosted language model received the codebook's
+frame definitions and each article, and returned one primary frame. Two trained coders coded the
+same 1,000 articles from the article text alone; disagreements were adjudicated.
+
+Results. Agreement between the model and the adjudicated labels (alpha coefficient .81) was close to
+agreement between the two coders (.84). Agreement was lower for articles under 250 words (.72) and
+for the climate articles' "moral" frame (.69). Repeated runs at temperature zero returned the same
+label for 99.1% of articles; changing the wording of the instruction while keeping the definitions
+changed the label for 6.4% of articles.
+
+Cost and time. Coding 18,000 articles with the model took under a day and cost less than coding
+1,000 articles by hand.
+
+Comparison with supervised classifiers. On the same 1,000 articles, a fine-tuned encoder trained on
+3,000 separately hand-coded articles reached agreement of .77 with the adjudicated labels.
+
+Limits. The model is a hosted commercial service whose version may change without notice; we
+recorded the version string of every call. We validated on two policy topics and one language.
+Agreement on articles from outlets not in the corpus was not tested. We did not examine whether the
+model's labels correspond to the frames that readers perceive.
+
+Data. Article identifiers, the model's labels and the human labels are released; article texts
+cannot be released for copyright reasons.

@@ -1,0 +1,17 @@
+Quarrow, H. (2019). Units of Assignment: Analysing Cluster-Randomised and Nested Designs. Chapter 3 in Applied Design Statistics, 2nd edition. Kellbrook Press, 57-94.
+
+Summary of the work as held by the project.
+
+Aim. The chapter, from a textbook for applied statisticians, covers designs in which a condition is assigned to groups of units rather than to units one by one, or in which units are nested within groups, and how such designs are analysed.
+
+Clusters and units. In a cluster-randomised design the unit of assignment (a school, a clinic, a village) contains many units of observation (pupils, patients, households). The chapter's examples are from education and primary care: a reading programme assigned to 20 schools with 600 pupils observed, and a prescribing guideline assigned to 14 clinics with several thousand patient records.
+
+Correlation within clusters. Units in the same cluster tend to resemble each other more than units in different clusters, because they share the cluster's conditions. The intraclass correlation, rho, is the share of the outcome's variance that lies between clusters. When clusters of size m are analysed as if their units were independent, the variance of a condition contrast is understated by the design effect, 1 + (m - 1) rho. With m = 30 and rho = 0.1, the design effect is 3.9: 600 pupils carry about as much information about the programme as 154 independent pupils.
+
+The number of clusters. The chapter stresses that, for a contrast between conditions assigned to clusters, precision is governed mainly by the number of clusters per condition, not the number of units. Adding units within clusters reduces the within-cluster part of the variance but leaves the between-cluster part unchanged. With one cluster per condition, the condition contrast cannot be separated from the difference between the two particular clusters, however many units each contains; the chapter gives as an example a trial with one intervention clinic and one control clinic. The chapter relates this to the term pseudoreplication, used in ecology since the 1980s for treating repeated measurements within one experimental unit as independent replicates.
+
+Repeated measures. When each unit is measured repeatedly, the measurements are a further level of nesting, and the same reasoning applies one level down.
+
+Analysis. The chapter describes three approaches: analysing cluster-level summaries (for example, the mean of each cluster) with ordinary methods on as many observations as there are clusters; mixed-effects models with random effects for clusters; and generalised estimating equations with standard errors robust to within-cluster correlation, noting that the last perform poorly with fewer than about 40 clusters unless corrected. It recommends reporting the number of clusters per condition and the estimated intraclass correlation.
+
+Exercises. The chapter ends with eight exercises, including one on a design with two clusters per condition.

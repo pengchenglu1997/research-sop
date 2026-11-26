@@ -1,0 +1,30 @@
+Solenne, A. (2022). Same users, different rooms: hostile-speech prevalence across five platforms.
+Transactions on Text and Society, 4(3), 211-236.
+
+Abstract. Studies of online hostility usually measure one platform. We compare the prevalence of
+hostile speech toward regional and language groups across five platforms used in the federation in
+2021, with one labelling procedure applied to all five.
+
+Data and labels. We collected 410,000 public posts and comments from the five platforms over twelve
+weeks: two discussion forums, a microblog, a short-video platform's comment sections and a
+photo-sharing platform's comments. All posts were labelled by one classifier, validated on a random
+sample of 400 posts per platform coded by two coders blind to its labels (F1 between 0.74 and 0.80
+by platform).
+
+Prevalence by platform. Prevalence ranged from 2.6% on one discussion forum to 10.9% on the
+short-video comment sections, a ratio of about four. The microblog stood at 5.8%. Ordering of the
+platforms was the same in each of the twelve weeks.
+
+Linked accounts. For 3,900 people who had linked their accounts on two of the platforms through a
+single sign-in service, we could compare one person's posting on two platforms. The same people
+posted hostile content at different rates on different platforms: a person's rate on the
+short-video platform was on average 2.7 times their rate on a forum. Hostility on one platform was
+correlated with hostility on the other (r = 0.41), but the levels differed.
+
+Platform features. The short-video comment sections differed from the forums in reply depth, in the
+share of anonymous accounts and in the visibility of comments to strangers. We did not separate
+these features.
+
+Limitations. The platforms differ in who uses them; our linked-account sample is not representative
+of either platform's users. One classifier, trained mainly on microblog posts, may err differently
+on different platforms, although validation F1 was similar.

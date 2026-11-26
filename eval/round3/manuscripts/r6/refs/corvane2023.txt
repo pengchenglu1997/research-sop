@@ -1,0 +1,37 @@
+Corvane, I., & Nabeth, S. (2023). Regional hostility on a microblog and attitudes toward neighbouring
+regions. Annals of Digital Civic Life, 7(2), 112-131.
+
+Abstract. We ask whether the share of hostile posts written by accounts from a region tracks the
+attitudes that the region's residents report in surveys. We labelled 61,400 Halloo posts from 2021
+and 2022 by accounts in eleven regions of the federation and compared regional prevalence with
+regional means of the warmth thermometer toward people from other regions in the 2022 wave of the
+Regional Attitudes Monitor. Across the eleven regions, regional prevalence and regional coldness were
+positively correlated (Pearson r = 0.58).
+
+Data. Posts came from the Halloo sample stream without a keyword filter. Regions were assigned from
+the account home region. Lune was not included because fewer than 1,000 posts were collected from
+it. Hostile posts were labelled by two coders on a random tenth of the data and by a fine-tuned
+classifier on the rest; classifier F1 on held-out coded posts was 0.77. Regional coldness was 100
+minus the mean thermometer score, weighted with the Monitor's design weights.
+
+Results. Regional prevalence ranged from 3.1% (Istry) to 8.8% (Harl). The two metropolitan regions,
+Harl and Brask, had both the highest prevalence and the highest coldness scores. The correlation
+across all eleven regions was r = 0.58 (95% CI -0.03 to 0.88). We then repeated the analysis without
+the two metropolitan regions, because their posting volume was four times that of the median region
+and because both had changed boundaries in 2021. Across the remaining nine regions, the correlation
+was r = 0.04 (95% CI -0.64 to 0.69). A rank correlation gave the same pattern: 0.55 with all eleven
+regions, 0.02 without Harl and Brask.
+
+We also examined whether the association held within the metropolitan regions over time, using
+quarterly prevalence and the two Monitor waves available. With two time points per region we could
+not estimate this with any precision, and we report it only as a descriptive table (Appendix C).
+
+Interpretation. In our data the positive association between regional prevalence and regional
+coldness depends on two regions that differ from the others in volume and in boundary history. In
+the other nine regions, prevalence did not vary with coldness. Our design is cross-sectional and
+regional; it does not observe whether the people who report coldness in the survey are the people
+who post on Halloo.
+
+Limitations. One platform, one survey item, two years. Halloo users are younger than the Monitor's
+respondents. The classifier was trained on Norrish posts and applied to posts in all three
+languages; we did not validate it separately for Seddic and Tavan posts.

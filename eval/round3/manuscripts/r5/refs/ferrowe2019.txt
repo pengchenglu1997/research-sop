@@ -1,0 +1,14 @@
+Citekey: ferrowe2019
+Ferrowe, M. (2019). Counting the news: a domain list for measuring online news exposure. Measurement in Media Studies, 11(1), 1-24.
+
+Summary of the work
+
+Ferrowe describes the construction of a list of news domains intended for classifying web-tracking and browsing records as news or not news. The list was assembled from three sources: audience rankings of the most visited websites in the country, the membership register of the national press association, and a manual search for online-only outlets. Each candidate domain was checked by two coders, who kept it if the site's main purpose was to publish reports, analysis or commentary on current affairs. The first version held 376 domains. Later versions are maintained by the author, and the article reports the procedure for adding and removing domains each year.
+
+A visit is classified as news when its domain is on the list. The article discusses two kinds of error that follow from classifying at the level of the domain. First, pages on news domains that are not news, such as weather, recipes, puzzles or shopping sections, are counted as news. Second, news published on sites that are not on the list, such as blogs, the news sections of portals, and the sites of organisations that occasionally publish reporting, is missed.
+
+To estimate these errors, Ferrowe hand-coded a random sample of 500 page visits drawn from a commercial tracking panel. Against the hand codes, the domain list had a precision of 0.81 and a recall of 0.74. Most false positives came from the non-news sections of large outlets; most false negatives came from portals and from small regional sites. The author reports that precision rose to 0.88 when a short list of non-news URL paths (for example /weather/ and /recipes/) was excluded.
+
+The article then compares news exposure measured with the list against self-reported news use in the same panel. The correlation between the two was 0.38. Respondents who reported daily online news use had a median of 3.1% of their visits on listed domains.
+
+Ferrowe discusses the trade-offs of the approach. A domain list is cheap to apply to millions of visits, transparent, and easy to share and update, and it does not require retrieving page content. Its errors are concentrated in particular kinds of sites, so studies that compare groups whose browsing differs in those kinds of sites may see differences in measured exposure that come from the list. The article recommends reporting the list version used and validating it on a sample from the study's own data.

@@ -1,0 +1,36 @@
+source_id: kestrine_feed_terms
+kind: platform document
+platform: Kestrine
+captured: 2024-12-02
+language: English (official version)
+
+Kestrine Research Comment Feed: Programme Description, version 3
+
+1. What the feed is. The Research Comment Feed gives approved research teams access to public
+comments posted on public Kestrine videos. A team defines its scope by the home region of the
+commenting account, by video category or by both. The feed is time-ordered and cursor-based: a
+client that loses its connection can resume from its last cursor and will receive every comment
+delivered since that point, including comments it may already hold. Clients should remove
+duplicates by comment identifier.
+
+2. What the feed contains. Each record holds the comment identifier, the comment text, the time of
+posting, the identifier of the video, the language hint supplied by the commenter's application and
+the home region of the commenting account, as set at sign-up or later changed by the account holder.
+Account names, profile images and follower counts are not part of the record.
+
+3. What the feed does not contain. Comments on private or age-restricted videos are not part of the
+feed. Comments removed by moderators before delivery are not included in the research feed.
+Comments that the author deletes after delivery remain in data already delivered; research teams
+must honour deletion requests passed to them through the deletion notice channel within thirty days.
+
+4. Delivery delay. Comments are delivered after the platform's automated screening, normally within
+ten minutes of posting. During periods of high load the delay may reach two hours. The feed does
+not report how many comments were screened out.
+
+5. Use of data. Approved teams may publish aggregate statistics and short verbatim excerpts of
+comments without account information. Teams may not publish comment identifiers, attempt to
+identify commenters, or combine feed records with data from other platforms at the level of the
+individual account.
+
+6. Approval. Applications are reviewed by the Kestrine research programme each quarter. Approval
+lasts twelve months and may be renewed.

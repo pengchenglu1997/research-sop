@@ -1,0 +1,18 @@
+Ambrevale, R. and Sotheran, J. (2023). A proximity indicator of park and transit access for capital planning in Kestrelford. Civic Infrastructure Planning Notes, 31(1), 44-63.
+
+Abstract. Kestrelford's planning office asked for one access indicator that could rank the city's 112 neighbourhoods for its 2024-2028 capital plan, which sets aside a share of the parks and transit budget for neighbourhoods with the weakest access. This paper documents the indicator as adopted.
+
+Construction. The indicator has two parts, each the share of a neighbourhood's residents who meet a threshold, computed from the address register (2022) and the street network:
+
+- Park access: the share of residents living within a 400-metre walk of a public park of at least half a hectare (municipal park polygons, 2022).
+- Transit access: the share of residents living within a 400-metre walk of a bus or tram stop with at least four timetabled departures per hour in the morning peak (timetable of autumn 2022).
+
+The combined score is the mean of the two shares, from 0 to 100. Neighbourhoods are ranked on the combined score, and the lowest-ranked quarter (28 neighbourhoods) are designated priority neighbourhoods for the capital plan. Walking distance is computed along the street network, including footpaths, from each address point to the nearest park entrance or stop.
+
+Results. The median combined score was 71 (interquartile range 58 to 83). Park access ranged from 12% to 100% of residents and transit access from 9% to 100%. Scores were weakly related to the city's deprivation index (Spearman correlation -0.18): several of the most deprived neighbourhoods, close to the centre, have high scores, and several of the least deprived, on the edge of the city, have low ones. Of the 28 priority neighbourhoods, 9 are in the most deprived fifth of neighbourhoods and 8 are in the least deprived fifth. The rankings were stable to the choice of threshold: with 300-metre or 500-metre walks, 24 and 25 of the 28 priority neighbourhoods stayed in the lowest quarter.
+
+Use. The planning office adopted the indicator in 2023. Capital allocations for park improvements and new or more frequent transit services in the 2024-2028 plan are weighted towards the priority neighbourhoods, and the indicator is to be recomputed in 2027 for the plan's mid-term review.
+
+Limitations. The indicator records proximity. We did not compare it with whether residents visit the nearest park or use the nearest stop; no visit data at that scale were available to us. Park size is used as a proxy for usefulness, and the quality, facilities and safety of parks are not included. The transit part counts departures but not where the services go.
+
+Data. The neighbourhood scores and the code are published with the city's open data.

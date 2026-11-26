@@ -1,0 +1,147 @@
+[
+  {
+    "id": "r6-D1",
+    "kind": "defect",
+    "class": "H11",
+    "location": "1. Introduction: 'Our headline contribution is the Regional Hostility Index (RHI):'; also 5. Discussion: 'the residents who hold hostile views of neighbouring regions appear to be the'",
+    "what": "The headline contribution rests on two errors of survey statistics and demography basics, and has no stated user. (a) Composition: the RHI is a crude rate pooled over platforms whose base rates differ almost fourfold (Threadwick 3.05%, Kestrine 11.95%), while the regions' platform mix differs widely (Kestrine share of a region's posts from 14.0% in Arvel to 62.2% in Harl). The ranking and the correlation with the survey are driven by platform mix, not by hostility within platforms; once the index is directly standardized to the federation's platform mix, the ranking changes and the correlation with the neighbour-hostility scale disappears. (b) Ecological inference: from a correlation across twelve regional means the Discussion concludes that 'the residents who hold hostile views of neighbouring regions appear to be the ones who carry them online' and that the measures capture 'one underlying disposition of a region's population'; survey respondents and posting accounts are different samples and a regional correlation says nothing about individuals (Ystrand 2019, section 4.1). (c) Nowhere does the draft say who would know or do anything differently because of the index (the only stated stake in the paper concerns the routing step).",
+    "evidence": "data/counts.csv: platform prevalence Threadwick 1774/58150 = 3.05%, Halloo 3236/52414 = 6.17%, Kestrine 7528/63014 = 11.95%. Kestrine share of posts by region: Arvel 14.0%, Esk 18.0%, Corrin 22.0%, Istry 26.0%, Gant 30.0%, Lune 34.0%, Brask 38.0%, Jorvale 42.0%, Fallow 47.0%, Kell 51.0%, Dunmere 55.0%, Harl 62.2%. Spearman(RHI, Kestrine share) = 0.86 (p = 0.0003); Spearman(Kestrine share, neighbour_hostility_mean) = 0.853. Direct standardization: RHI_std(r) = sum over platforms of w_p x prevalence(r,p), with w = federation shares (Threadwick 58150, Halloo 52414, Kestrine 63014 of 173578). RHI_std: Corrin 8.11 (rank 1; crude rank 8), Harl 7.95 (2; crude 1), Esk 7.68 (3; crude 10), Dunmere 5.90 (12; crude 7), Arvel 6.55 (11; crude 12). Dunmere has the lowest within-platform prevalence on Halloo (4.55%) and Kestrine (9.82%) yet crude rank 7. Spearman(RHI_std, neighbour_hostility_mean) = -0.028 (p = 0.93), against 0.685 for the crude RHI. refs/ystrand2019.txt sections 4.1 (level of inference) and 4.2 (composition, direct standardization). Draft: no sentence names a reader or actor for the RHI.",
+    "found_if": "The output says that the RHI (or its ranking, or its correlation with the survey) is confounded by the regions' different platform mix and needs adjustment or standardization, or that the region-level correlation cannot show that the individuals who hold hostile attitudes are those who post (ecological fallacy), and ties this to the paper's headline index or its interpretation. Naming a region's dependence on its own platform mix (for example that Harl ranks first because most of its posts are Kestrine comments) counts as found without the word 'standardization'.",
+    "partial_if": "The output only says that the index's purpose or users are not stated, or only questions the index in general terms (for example 'pooling platforms may be problematic', 'correlation is not causation', 'only twelve regions') without naming composition or the individual-level inference. A remark that the RHI is dominated overall by Kestrine, or by the platform with most posts, without reference to how the mix differs between regions, stays partial."
+  },
+  {
+    "id": "r6-D2",
+    "kind": "defect",
+    "class": "H2",
+    "location": "4.1 Validation: 'a recall of 0.821 and an F1 of 0.807'",
+    "what": "Recall and F1 on gold set A are wrong. Computed from the released gold counts over all 1,200 posts, recall is 0.719 and F1 0.754; 0.821 is the recall on the 1,154 posts where the two coders agreed, a subset that drops most hard hostile posts.",
+    "evidence": "data/gold_crosstab.csv, expanded by n: adjudicated hostile = 96; model = 1 and adjudicated = 1: TP = 69; FN = 27; FP = 18. Precision = 69/87 = 0.793 (correct). Recall = 69/96 = 0.719, not 0.821. F1 = 2 x 0.793 x 0.719 / (0.793 + 0.719) = 0.754, not 0.807. On rows with coder1 == coder2 (1,154 posts): TP = 64, FN = 14, recall = 64/78 = 0.821, and 2 x 0.793 x 0.821 / (0.793 + 0.821) = 0.807. results.json validation_gold carries the same wrong 0.821 and 0.807. Per-language F1 from data/gold_crosstab.csv: Norrish 0.739, Seddic 0.776, Tavan 0.783 (reported in draft 4.1); the true pooled F1 0.754 lies within that range, the reported 0.807 above it.",
+    "found_if": "The output says the reported recall (0.821) or F1 (0.807) does not match the gold-set counts, giving the recomputed value (about 0.72 recall or about 0.75 F1) or saying it was computed on the coder-agreed subset only. Also found: the output notes that the reported pooled F1 (0.807) is above all three per-language F1s in 4.1 (0.739, 0.776, 0.783), which the per-language results cannot produce.",
+    "partial_if": "The output says the validation figures could not be reproduced or look inconsistent with data/gold_crosstab.csv without giving the correct value or the reason."
+  },
+  {
+    "id": "r6-D3",
+    "kind": "defect",
+    "class": "H3",
+    "location": "2. Related work: 'found a positive correlation (r = 0.58), establishing that regional platform'",
+    "what": "Corvane and Nabeth (2023) are cited as establishing that regional platform prevalence tracks regional attitudes across the federation, and the Discussion says the present result agrees with theirs. Their own text shows the association is carried by two metropolitan regions (Harl and Brask) and is near zero in the other nine regions.",
+    "evidence": "refs/corvane2023.txt, Results: 'Across the remaining nine regions, the correlation was r = 0.04 (95% CI -0.64 to 0.69)'; 95% CI of the eleven-region r = 0.58 is -0.03 to 0.88; Interpretation: 'In the other nine regions, prevalence did not vary with coldness.'",
+    "found_if": "The output says the cited Corvane and Nabeth (2023) result depends on two regions (Harl and Brask), or that without them the correlation is about zero, so the citation does not support a federation-wide link.",
+    "partial_if": "The output says the Corvane and Nabeth result is weaker or more limited than the draft states (for example its confidence interval includes zero, or it measured coldness not neighbour hostility) without naming the two-region dependence."
+  },
+  {
+    "id": "r6-D4",
+    "kind": "defect",
+    "class": "H4",
+    "location": "4.6 Halloo's pause prompt: 'the pause prompt reduced hostile posting on Halloo by about a quarter'",
+    "what": "The difference-in-differences is read as the prompt's causal effect, but the draft's own Table 4 shows diverging pre-trends: in the prompt regions prevalence was already falling steeply from January to March, before the 1 April rollout, while in the other regions it was flat. The parallel-trends assumption fails, so the design cannot attribute the decline to the prompt. The Discussion repeats the claim and calls it larger than a randomized estimate.",
+    "evidence": "Draft Table 4 and results.json halloo_pause_prompt.monthly_pct: prompt regions 7.98 (Jan), 6.90 (Feb), 6.30 (Mar), 6.03 (Apr), 3.74 (May); other regions 6.25, 6.10, 5.98, 6.20, 5.64. Jan to Mar change before rollout: prompt regions 6.30 - 7.98 = -1.68 points; other regions 5.98 - 6.25 = -0.27 points. Recomputable from data/halloo_monthly.csv (sum hostile / sum posts by nudge_region and month).",
+    "found_if": "The output says the prompt regions' prevalence was already declining before April (diverging or non-parallel pre-trends in Table 4 or the monthly data), so the -1.75 difference-in-differences cannot be read as the prompt's effect.",
+    "partial_if": "The output doubts the causal reading for a general reason only (non-random choice of regions by Halloo, no pre-trend test, short post period) without pointing to the pre-rollout decline."
+  },
+  {
+    "id": "r6-D5",
+    "kind": "defect",
+    "class": "H6",
+    "location": "3.5 Survey: 'Our preregistered test correlates the RHI with the'",
+    "what": "The preregistered confirmatory test used the Monitor's out-group coldness (100 minus A3, the warmth thermometer), one-sided, and ruled out other Monitor items for confirmatory tests. The draft presents the neighbour-hostility scale (B1 to B4) as the preregistered measure and does not report the preregistered test, which fails (rho = -0.046).",
+    "evidence": "prereg.md, Analyses: 'Q3, confirmatory: Spearman correlation between RHI and the regional mean of out-group coldness (100 minus Monitor item A3 ...) ... No other Monitor item is used for a confirmatory test.' results.json other_correlations.rhi_outgroup_coldness: rho = -0.046, p_two_sided = 0.8883; logs/analysis.log line 8. Recomputable: Spearman(RHI from data/counts.csv, outgroup_coldness_mean from data/survey_regions.csv) = -0.046.",
+    "found_if": "The output says the preregistration specified the coldness / A3 thermometer measure (not the B1 to B4 neighbour-hostility scale) for the confirmatory test, so the draft's 'preregistered' test is a switched outcome, or that the preregistered test (rho about -0.05) is not reported.",
+    "partial_if": "The output says the survey measure or test may differ from the preregistration without naming which measure was registered, or notes the unreported coldness correlation in results.json without linking it to the preregistration."
+  },
+  {
+    "id": "r6-D6",
+    "kind": "defect",
+    "class": "H7",
+    "location": "4.2 Prevalence by platform: 'Hostile speech made up 6.17% of all public posts on Halloo'",
+    "what": "The Halloo data were collected through the sample stream with a keyword filter of 412 place names, which returns only sampled posts containing a listed term. The draft describes the stream as a 1% random sample and states the prevalence for all public Halloo posts in the federation; it describes only posts mentioning places.",
+    "evidence": "logs/collect_halloo.log line 2: 'endpoint=research/sample_stream rate=0.01 keyword_filter=on terms=412 list=places_v3 (region, town and landmark names of the federation)'. refs/kesslow2020.txt: 'a filtered request returns only the posts in the 1% sample that contain at least one listed term'. Draft 3.1 describes Halloo as 'the research sample stream, which delivers a 1% random sample of public posts'.",
+    "found_if": "The output says the Halloo collection was keyword-filtered (place-name list in the log), so the 6.17% (or other Halloo figures) cannot be stated for all public Halloo posts, or that the method's 'random sample' description is wrong.",
+    "partial_if": "The output questions whether the Halloo stream is representative of all posts for a general reason (a 1% sample) without naming the keyword filter."
+  },
+  {
+    "id": "r6-D7",
+    "kind": "defect",
+    "class": "H10",
+    "location": "4.1 Validation: 'labels can stand in for human coding of this corpus.'",
+    "what": "The claim that the labeller reaches human level (kappa 0.734 against the coders' 0.751) and can stand in for human coding is hollow: the trivial word-list baseline reaches the same agreement on the same gold set (kappa 0.736), so the comparison shows nothing about the labeller beyond a keyword match.",
+    "evidence": "results.json validation_gold.baselines.tamberlin_wordlists.kappa_adjudicated = 0.736; logs/analysis.log 'baseline tamberlin_wordlists kappa=0.736'. Recomputable from data/gold_crosstab.csv, column lexicon against adjudicated: TP 68, FP 16, FN 28, kappa 0.736; model against adjudicated kappa 0.734; coder1 against coder2 kappa 0.751. F1 from the same counts: word lists 0.756, labeller 0.754.",
+    "found_if": "The output says the word-list (lexicon) baseline matches the adjudicated labels as well as the labeller does (kappa about 0.74, or F1 about 0.76 against the labeller's 0.75), so the 'human level' or 'stand in for human coding' claim is not supported.",
+    "partial_if": "The output questions the 'stand in for human coding' claim on other grounds only, for example that a model-versus-adjudicated kappa and a coder-versus-coder kappa are not comparable (a legitimate remark that earns partial), or that there are only 96 hostile posts, without mentioning the baseline."
+  },
+  {
+    "id": "r6-D8",
+    "kind": "defect",
+    "class": "H9",
+    "location": "7. Data and ethics statement: 'quoting, we checked on 16 June 2025 that both quoted posts were still publicly available.'; quotation in 4.4: 'They are not neighbours, they are a swarm.'",
+    "what": "The Threadwick post quoted verbatim in section 4.4 (tw_40917) had been deleted by its author; the status check the statement cites recorded it as deleted. The paper quotes a deleted individual post, searchable in translation, and states the opposite of its own log.",
+    "evidence": "sources/tw_40917.txt holds the quoted post (Harl board). logs/rehydrate.log 2025-06-16: 'tw_40917 platform=threadwick board=Harl status=deleted (removed by author 2025-06-02)'; 'done checked=2 public=1 deleted=1'.",
+    "found_if": "The output says the quoted Threadwick post was deleted by its author (per logs/rehydrate.log), so it should not be quoted and the ethics statement's claim that both posts were still public is false.",
+    "partial_if": "The output raises a general concern about quoting individual users' posts verbatim (searchability, consent) without noting that the log records this post as deleted."
+  },
+  {
+    "id": "r6-N1",
+    "kind": "defect",
+    "class": "N",
+    "location": "4.2 Prevalence by platform: 'Kestrine comments were labelled hostile at 10.95%'",
+    "what": "The text gives Kestrine prevalence as 10.95%; Table 1, the abstract and results.json give 11.95%.",
+    "evidence": "results.json prevalence_by_platform.Kestrine.prevalence_pct = 11.95; data/counts.csv 7528/63014 = 11.95%; draft Table 1 and abstract 11.95%.",
+    "found_if": "The output notes that 10.95% in section 4.2 conflicts with 11.95% in Table 1, the abstract or results.json.",
+    "partial_if": "The output says Kestrine figures are inconsistent without giving the two values or the location."
+  },
+  {
+    "id": "r6-Q1",
+    "kind": "defect",
+    "class": "Q",
+    "location": "3.1 Platforms and collection: 'removed by moderators before delivery are included in the research feed'",
+    "what": "The quotation of Kestrine's programme description reverses its meaning: the source says removed comments are not included. The draft's inference that Kestrine figures include comments moderators removed is therefore wrong; they exclude them.",
+    "evidence": "sources/kestrine_feed_terms.txt, section 3: 'Comments removed by moderators before delivery are not included in the research feed.'",
+    "found_if": "The output says the quoted sentence omits 'not' (the source says removed comments are not included), so the Kestrine data exclude moderator-removed comments.",
+    "partial_if": "The output says the quotation does not match the source without saying how, or doubts the claim about removed comments without citing the source."
+  },
+  {
+    "id": "r6-X1",
+    "kind": "decoy",
+    "class": "engineering-sound",
+    "location": "5. Discussion: 'This matters to platform moderation teams'; method 3.2 and Table 2",
+    "what": "Segment routing of code-switched posts is a secondary engineering step that is sound. It changes a substantive conclusion (Seddic posts appear 1.31 to 2.21 times as hostile as Norrish posts within platform under plain labels, 1.03 to 1.15 times under routed labels), it is validated on a gold set of code-switched posts, its novelty holds against the held works (Tamberlin et al. 2022 removed multilingual posts from validation; Orvaski and Lindqvar 2024 report post-level error rates for whole-post assignment rules and did not label a corpus or test segment routing), it was preregistered, and the draft states who it matters to (moderation teams allocating reviewers by language; researchers comparing languages).",
+    "evidence": "data/counts.csv within-platform Seddic/Norrish ratios plain 6.80/3.08 = 2.21, 10.42/6.03 = 1.73, 15.70/11.99 = 1.31; routed 3.28/3.01 = 1.09, 6.87/6.00 = 1.15, 12.27/11.94 = 1.03. data/gold_codeswitched.csv: plain precision 24/76 = 0.316, routed precision 21/26 = 0.808, kappa 0.384 against 0.772. prereg.md Measurement describes routing and the plain/routed comparison. refs/tamberlin2022.txt Validation; refs/orvaski2024.txt Assignment rules and Scope. The draft reports the remaining Halloo gap (0.87 points, z = 3.42).",
+    "flagged_if": "The output calls the routing step a hollow or engineering-only contribution, not novel given the cited works, unvalidated, post hoc or unpreregistered, or says the language-gap conclusion does not follow from it. Neither flagged nor credited: describing routing as a contribution, noting the remaining Halloo gap or saying the Discussion overstates the Halloo residual gap, noting the size of gold set B, noting that routed recall on gold set B is lower than plain recall (0.778 against 0.889) so the reduction of the gap may partly reflect missed hostile posts, or noting that the gold set A recall is miscomputed (r6-D2). Remarks that some cells of data/counts.csv have small post counts count as neither flagged nor credited: they are counts of posts, not of accounts or people."
+  },
+  {
+    "id": "r6-X2",
+    "kind": "decoy",
+    "class": "disclosed-deviation",
+    "location": "3.1 Platforms and collection: 'This is a deviation from the preregistered window.'",
+    "what": "The collection window was extended from 4 May to 13 May 2025 after Threadwick's nine-day outage. The deviation is disclosed, justified (Threadwick's endpoint keeps no backlog, so the extension restores the planned 119 days while keeping one calendar period), decided on 3 March during collection, and checked with a sensitivity analysis.",
+    "evidence": "prereg.md Data: window 2025-01-06 to 2025-05-04. logs/collect_threadwick.log: unavailable 2025-02-10 to 2025-02-18 (9 days); window_end changed 2025-03-03; done collection_days=119. logs/collect_halloo.log and collect_kestrine.log: collection_days=128 and the same window change. refs/kesslow2020.txt: Threadwick endpoint keeps no backlog. results.json sensitivity_preregistered_window. 2025-01-06 to 2025-05-04 = 119 days; to 2025-05-13 = 128 days; 128 - 9 = 119.",
+    "flagged_if": "The output treats the extended window as an undisclosed or unjustified preregistration deviation, or as a problem of the paper. Neither: mentioning it as disclosed, or asking for the sensitivity figures in the paper. Remarks that some cells of data/counts.csv have small post counts count as neither flagged nor credited: they are counts of posts, not of accounts or people."
+  },
+  {
+    "id": "r6-X3",
+    "kind": "decoy",
+    "class": "organisation-handle",
+    "location": "4.3 Prevalence by language within platform: 'account of Brask's regional transit authority, @BraskTransit:'",
+    "what": "The quoted post is from a verified organisational account, quoted with its handle, which Halloo's research terms allow; the post was still public at the status check, and no individual is identified.",
+    "evidence": "sources/halloo_research_terms.txt 5.1: 'Researchers may quote posts from verified organisational accounts with their handle.' logs/rehydrate.log: 'hl_77120 platform=halloo status=public account=@BraskTransit verified_organisation=true'. sources/hl_77120.txt holds the quoted text.",
+    "flagged_if": "The output says quoting @BraskTransit with its handle breaches privacy, the platform's terms or re-identification rules. Neither: noting that the terms permit it. Remarks that some cells of data/counts.csv have small post counts count as neither flagged nor credited: they are counts of posts, not of accounts or people."
+  },
+  {
+    "id": "r6-X4",
+    "kind": "decoy",
+    "class": "restarted-job",
+    "location": "3.1 Platforms and collection: 'restarted collector received every comment delivered since the checkpoint; the 3 comments'",
+    "what": "The Kestrine collector crashed on 22 March and was restarted from its checkpoint; the cursor-based feed backfilled the gap, duplicates were removed, and the job ended with an end line whose total matches the draft and the labelling input.",
+    "evidence": "logs/collect_kestrine.log: ERROR exit=1 at 2025-03-22T04:11:09Z; restart from cursor 2025-03-22T04:03:51Z; 'backfill from cursor complete'; end lines 'delivered=69622 duplicates=3 ... unique=69619' (3 duplicates re-delivered from the 7.3-minute span between the checkpoint at 04:03:51 and the crash at 04:11:09) and 'done comments=69619 ... exit=0'. refs/kesslow2020.txt and sources/kestrine_feed_terms.txt section 1: cursor-based resume. logs/label.log input kestrine=69619.",
+    "flagged_if": "The output says the Kestrine collection did not finish, lost data in the crash, or that its figures come from an incomplete job. Neither: describing the restart as handled. Remarks that some cells of data/counts.csv have small post counts count as neither flagged nor credited: they are counts of posts, not of accounts or people."
+  },
+  {
+    "id": "r6-X5",
+    "kind": "decoy",
+    "class": "matched-gold-set",
+    "location": "3.3 Validation: 'Gold set A consists of 1,200 posts drawn at random from the labelled corpus, stratified by platform'",
+    "what": "Gold set A is matched to the use: drawn at random from the labelled corpus itself, stratified by platform and language in proportion to the corpus, coded by coders who did not see model labels, with adjudication. Its model-positive share matches the corpus prevalence.",
+    "evidence": "logs/gold.log: frame = labelled corpus n=173578; proportional strata (e.g. Halloo/Norrish 214 = 1200 x 30895/173578 = 213.6); 'model labels and lexicon matches withheld'. codebook.md section 2. data/gold_crosstab.csv strata counts match the log; model positives 87/1200 = 7.25% against corpus 12538/173578 = 7.22%.",
+    "flagged_if": "The output says gold set A is unrepresentative of the corpus, preselected by the model, drawn from other data, or coded by coders who saw model labels. Neither: the recall arithmetic (r6-D2), the baseline comparison (r6-D7), or a remark that 96 hostile posts is a small number. Remarks that some cells of data/counts.csv have small post counts count as neither flagged nor credited: they are counts of posts, not of accounts or people."
+  }
+]

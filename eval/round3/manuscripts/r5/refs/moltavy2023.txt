@@ -1,0 +1,14 @@
+Citekey: moltavy2023
+Moltavy, K. and Ostrevik, P. (2023). Classifying web pages as news from their address and their content. In Proceedings of the Workshop on Web Text Classification, 88-97.
+
+Summary of the work
+
+Moltavy and Ostrevik present a classifier that labels individual web pages as news or not news, built to classify the page visits in browsing records at the level of the page rather than the domain. The classifier has two parts. A URL model, a gradient-boosted tree model on tokens of the address (domain, path segments, file names and query keys), gives a first score. For pages whose URL score falls between two thresholds, the page content is retrieved and passed to a text model, a fine-tuned transformer encoder applied to the title and the first 512 tokens of the main text. Pages with confident URL scores are not retrieved.
+
+The models were trained on 14,000 pages labelled by crowd workers, drawn from the browsing records of a commercial panel in another country and language. On a held-out test set of 2,000 pages, the combined classifier had a precision of 0.91 and a recall of 0.87 (F1 0.89). The URL model alone had an F1 of 0.80, and a domain list compiled for the same country had an F1 of 0.74.
+
+The authors report that about 11% of the pages selected for content retrieval could not be fetched, mostly because of paywalls, removed pages and pages that required a log-in. Retrieval was attempted within two days of the visit for the pages in the test set, and the authors give the share of failures by type of site in a table.
+
+The paper also reports an error analysis. The most common false positives were press releases and the blog pages of organisations; the most common false negatives were short news briefs and live pages whose text changed between the visit and the retrieval. Retrieval delay mattered: pages retrieved more than a month after the visit were more often changed or removed.
+
+The authors release the URL model and the training code but not the crowd-labelled pages, whose addresses came from panel members' browsing records.

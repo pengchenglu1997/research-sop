@@ -1,0 +1,44 @@
+Ystrand, M. (2019). Regional estimates from national attitude surveys: weighting, small areas and
+aggregate analysis. Bulletin of Applied Survey Statistics, 41(3), 201-226.
+
+1. Purpose. National attitude surveys are increasingly used to describe regions. This article sets
+out the steps for producing regional estimates from a national sample and for using them in
+analyses that combine survey estimates with other regional data.
+
+2. Weighting. Regional means should be computed with design weights that reflect each region's
+selection probabilities, and, where the survey provides them, with post-stratification weights
+calibrated to regional population totals by age and sex. For regions with fewer than about 150
+respondents, model-based small-area estimators borrow strength from neighbouring regions and from
+regional covariates; for larger regions direct weighted means are adequate, and their standard
+errors should be computed with the design's clustering.
+
+3. Precision. With 200 to 400 respondents per region, a five-point attitude scale has a standard
+error of roughly 0.04 to 0.06 points per regional mean. Differences between regions smaller than
+about 0.15 points are therefore seldom distinguishable.
+
+4. Aggregate analysis. Regional survey means are often correlated with other regional quantities:
+crime rates, election results, media use. Two points are basic to such analyses.
+
+4.1 Level of inference. A correlation between regional means describes how regions differ. It does
+not describe how individuals differ. The individual-level association between two variables within
+regions can be weaker than the regional one, absent, or of the opposite sign, and the regional
+correlation cannot by itself say which. In the survey literature's standard illustration, regional
+mean income and regional support for a party correlate at 0.7 across regions, while within regions
+the individual-level correlation is close to zero. Statements about what kind of person holds an
+attitude or does something require individual-level data linking the two.
+
+4.2 Composition. When regions differ in the composition of the population behind a rate (by age, by
+sex or by education), a crude regional rate mixes the differences in composition with the
+differences within groups. Demographers compare mortality across regions with direct
+standardization, which applies each region's group-specific rates to one reference composition, or
+with indirect standardization, which compares observed counts with those expected from reference
+rates. A ranking of regions by crude rates and a ranking by standardized rates can differ
+substantially when composition varies, and the analyst should report which one a statement rests on.
+
+5. Combining with non-survey data. Where survey means are related to administrative or digital
+measures, the measures should be defined on the same regional boundaries and periods. Reported
+correlations across small numbers of regions (fewer than 20) have wide confidence intervals and
+should be given with them.
+
+6. Software. Section 6 lists routines for weighted regional means and small-area estimators in three
+statistical packages.

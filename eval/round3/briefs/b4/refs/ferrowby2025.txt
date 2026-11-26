@@ -1,0 +1,35 @@
+Title: Model-assisted deductive coding of interview transcripts: a workflow and its agreement with trained coders
+Authors: Linnea Ferrowby, Piet Danvelle, Tamsin Ishmere
+Year: 2025
+Venue: Applied Interview Methods
+
+Abstract. We describe a workflow in which a locally run language model applies an existing
+codebook to interview transcripts and trained coders review its output, and we report its
+agreement with human coding and the time it took. The test set was 48 interviews with hospital
+nurses about night-shift work, already coded by two trained coders with a 29-code codebook.
+
+Workflow. Transcripts were split into answer-level segments (one interviewee turn, merged with the
+next turn when shorter than 40 words). For each segment, the model (Ostra-2, run on the
+institution's own servers) received the codebook's definitions, one included and one excluded
+example per code, and the segment, and returned the codes that applied with a one-sentence reason.
+A human coder then reviewed every segment the model had coded and a random 10 per cent of segments
+it had left uncoded, and accepted, changed or removed codes. Disagreements were settled by
+discussion with the second coder.
+
+Agreement. Before human review, segment-level Cohen's kappa between the model and the consensus
+human coding had a median of 0.74 across the 29 codes (range 0.41 to 0.88). The two human coders'
+agreement with each other on the same segments had a median of 0.77 (range 0.52 to 0.91). The
+codes with the lowest model agreement were those whose definitions referred to a feeling or stance
+that interviewees did not name directly, such as "moral distress" (0.41) and "resignation" (0.46);
+codes for named events, such as "short staffing" (0.88), had the highest.
+
+Time. Coding the 48 interviews took the two human coders 112 hours in the original study. With the
+workflow, model coding took under three hours of computing time and human review took 38 hours.
+
+Practice. We report the codebook, the prompt and the review protocol in the appendix, and we
+recommend that studies using a model in this way report agreement per code rather than one
+average, review a sample of uncoded segments, and keep the model and its settings fixed for the
+whole corpus.
+
+Limitations. The test set had been coded before; the workflow was not used to build a codebook.
+One model, one corpus and one language were tested.

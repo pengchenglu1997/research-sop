@@ -1,0 +1,36 @@
+Title: Disclosure by design: Port Ardley's pay-card rule
+Authors: Cordelia Vintrell
+Year: 2026
+Venue: Civic Regulation Quarterly
+
+Abstract. In October 2025 the Port Ardley city council adopted a rule requiring ride-hail
+companies to disclose to drivers, with every offer, how the driver's pay for that trip is made up.
+The rule took effect on 1 March 2026. This article sets out what the rule requires, what it leaves
+out, how the main operator complied, and how the rule will be reviewed.
+
+What the rule requires. The rule applies to transport network companies holding a city operating
+licence, which in practice means ride-hail apps; the main operator is Tarrow. With each offer, the
+app must show the driver a "pay card" listing the base amount, the amount per kilometre and per
+minute, any boost or surge amount, the fee the company deducts, and the driver's net pay for the
+trip. After the trip, the card must be kept in the driver's trip history for 90 days. Tarrow
+introduced its pay-card screen on 1 March 2026.
+
+What the rule leaves out. The rule concerns pay only. It does not require disclosure of how offers
+are allocated among drivers, of how acceptance or ratings affect later offers, or of the grounds for
+deactivation; amendments to add allocation were proposed in committee and withdrawn. It does not
+apply to delivery couriers, who are licensed under the courier ordinance and not as transport
+network drivers, so Fennick and other delivery apps are outside it.
+
+Comparison. The rule is narrower than the dispatch-disclosure provisions debated in two other
+jurisdictions in 2024, which would have required a written description of allocation criteria, and
+broader than rules that require only a weekly statement of earnings.
+
+Review. The rule requires the city's Earnings and Conditions Bureau to report to the council by June
+2027 on whether the rule has met its stated aim, "that drivers understand how their pay for each
+trip is determined", and on whether its scope should be extended. The bureau's published review
+plan states that the report will draw on complaint records and on operators' compliance filings.
+
+Assessment of compliance. In the first two months, the bureau received 61 complaints about pay
+cards, most about rounding and about boost amounts shown after the offer was accepted. Tarrow's
+compliance filing for March and April 2026 reports that pay cards were shown with 99.2 per cent of
+offers.

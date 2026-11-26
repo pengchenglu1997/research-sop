@@ -1,0 +1,31 @@
+Brunvik, T. (2021). Friction before posting: a randomized test of pause prompts on a microblog.
+Journal of Interface and Conduct Studies, 9(3), 255-279.
+
+Abstract. A pause prompt asks a user who is about to post a reply that an automated screen scores as
+likely hostile whether they want to revise it. We report a randomized test on Quillo, a microblog
+with 2.3 million monthly active accounts, in which 50% of accounts were assigned at random to see
+the prompt over eight weeks.
+
+Design. Randomization was at the account level, stratified by account age and activity. The outcome
+was the share of an account's replies that a held-out classifier labelled hostile, measured on all
+replies, not only those that triggered the prompt. The analysis compared assigned and control
+accounts over the same weeks, so that seasonal and news-driven changes in hostility affected both
+arms alike.
+
+Results. Over eight weeks, the share of hostile replies was 6.1% in the control arm and 5.7% in the
+prompted arm, a relative reduction of 6% (95% CI 3% to 9%). The difference was largest in the first
+two weeks (11%) and decreased to 2% (CI -1% to 5%) in weeks seven and eight. Of prompted replies,
+31% were revised or withdrawn. Accounts that had posted hostile replies before the test showed the
+largest reductions.
+
+Spillover. Because prompted and control accounts interact, a reduction in hostility among prompted
+accounts could lower hostility among control accounts that reply to them, which would bias the
+estimate toward zero. A comparison of control accounts with few and many prompted contacts showed
+no difference larger than 0.2 points.
+
+Interpretation. In this test, pause prompts reduced hostile replies modestly, and the reduction
+faded over two months. Prompts were assigned to accounts at random within one platform; the prompt
+was not tested on other platforms or in other languages.
+
+Limitations. One platform, one language (Norrish), one prompt wording. The screen and the outcome
+classifier were trained on different data, but share some training sources.

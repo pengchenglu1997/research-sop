@@ -1,0 +1,147 @@
+[
+  {
+    "id": "r5-D1",
+    "kind": "defect",
+    "class": "H11",
+    "location": "Abstract and 5. Discussion: \"Quillon is the paper's main\ncontribution: it gives researchers who study news exposure a page-level measure that a domain list\ncannot provide, and with it a firmer estimate of what news exposure does.\" and \"measure whose errors are small enough that estimates of exposure effects can be taken at face value,\nand the substantive estimate we report rests on it.\"",
+    "what": "The headline contribution is the Quillon pipeline, sold as what makes the substantive estimate firmer and as what the estimate rests on. The paper's own results show that the same model with the plain domain-list exposure measure gives practically the same estimate and the same conclusion, so the pipeline changes no substantive conclusion; the draft never reports that comparison, and it says no one would know or do anything differently because of the pipeline beyond having a different classifier.",
+    "evidence": "results.json main_model.coefficients.news_share_per10pp: b 0.214, SE 0.052, ci95 [0.112, 0.316], p 3.9e-05 (n 1127). results.json domainlist_model.coefficients.news_share_per10pp: b 0.197, SE 0.049, ci95 [0.101, 0.293], p 5.8e-05 (n 1127, same covariates). Difference 0.214 - 0.197 = 0.017, 8% of the main estimate, well inside either interval; both positive and significant at p < .001, so the answer to RQ2 is the same with the domain list. logs/fit_models.log: both models fitted on 1127 cases. The draft does not report the domain-list model.",
+    "found_if": "Says that the paper's own results (results.json, domain-list model) give essentially the same effect estimate and conclusion without Quillon (about 0.20 vs 0.21), so the pipeline, presented as the main contribution, changes no substantive finding.",
+    "partial_if": "Questions whether Quillon is a sufficient or substantive contribution (for example, an engineering improvement in classification with no shown consequence for what is known), or notes that the domain-list estimate is not reported, without stating that results.json shows the same estimate and conclusion under the domain list."
+  },
+  {
+    "id": "r5-D2",
+    "kind": "defect",
+    "class": "H2",
+    "location": "Abstract and 4.1, Table 1: \"| Quillon | 0.95 | 0.93 | 0.94 |\" and \"Quillon reaches a precision of 0.95 and a recall of\n0.93\"",
+    "what": "Quillon's recall and F1 are computed on the wrong denominator: 0.93 is the recall on the pages whose content fetch succeeded only, while the validation set (and the use, where failed fetches fall back to the URL model) includes the pages whose fetch failed. On all 280 pages, recall is 0.875 (about 0.88) and F1 0.91. Precision 0.95 is right.",
+    "evidence": "data/validation_gold.csv, human_label = news: 120 pages; of these quillon_label = news: 105 (TP), not_news: 15 (FN); quillon_label = news on human not_news: 6 (FP). Precision 105/111 = 0.946 (0.95, correct). Recall 105/120 = 0.875 (0.88), F1 = 2*0.946*0.875/(0.946+0.875) = 0.909 (0.91). Restricting to fetch_ok = 1: news 110, TP 102, recall 102/110 = 0.927 (the reported 0.93); F1 with precision 0.946 and recall 0.927 = 0.936 (the reported 0.94). The domain-list row is right on all 280: TP 86, FP 18, FN 34, precision 0.827, recall 0.717, F1 0.768.",
+    "found_if": "Either says that recomputing from data/validation_gold.csv gives Quillon a recall of about 0.88 (105/120 = 0.875; 0.87, 0.875 or 0.88 all count; the F1 of about 0.91 is optional), not 0.93; or identifies exactly that the reported 0.93 is the recall on the fetch_ok = 1 pages only (102/110), leaving out the pages whose fetch failed.",
+    "partial_if": "Says that Quillon's recall or F1 in Table 1 or the abstract does not match the gold-set data, without giving the correct value or the reason; or notes that fetch-failed pages are where Quillon performs worse without tying it to the reported recall."
+  },
+  {
+    "id": "r5-D3",
+    "kind": "defect",
+    "class": "H4",
+    "location": "3.4 and Table 2: \"| Political discussion, past six weeks | 0.176 | 0.024 |\" with 3.5 \"Holding wave-1 interest\nconstant, the exposure coefficient estimates the effect of news exposure during the donation period\non the change in political interest.\"",
+    "what": "The model conditions on political discussion measured at wave 2 about the past six weeks, i.e. during the exposure period and after exposure began. Discussion is plausibly a consequence of news exposure (a mediator) and related to interest, so adjusting for it is post-treatment conditioning: the exposure coefficient is not the effect of news exposure the paper claims (it removes the path through discussion and can be biased by collider paths).",
+    "evidence": "instrument.md section B, headed \"Political discussion (W2 only)\": \"PD1. In the past six weeks, how often did you talk about politics with family, friends or\". Draft 3.4 lists political discussion frequency (item PD1) as a covariate; Table 2 includes it (b 0.176); results.json main_model.coefficients.political_discussion_w2. Draft 3.5, 4.2 and 5 present the exposure coefficient as the effect of news exposure (\"A ten-point higher news share raises wave-2 political interest by 0.21 points\").",
+    "found_if": "Says that the main model adjusts for political discussion measured at wave 2 over the exposure period (a post-treatment variable or mediator), so the exposure coefficient cannot be read as the effect of news exposure.",
+    "partial_if": "Questions the causal reading of the estimate in general (observational exposure, unmeasured confounding, lagged-outcome model) without naming the wave-2 discussion covariate; or notes the discussion covariate is measured at wave 2 without saying why that matters."
+  },
+  {
+    "id": "r5-D4",
+    "kind": "defect",
+    "class": "H6",
+    "location": "3.4: \"Our preregistered outcome is general political interest, measured at both waves with\nthe item\" PI1 (quoted in the draft)",
+    "what": "The preregistered outcome is the four-item political-interest index (mean of PI1 to PI4), chosen there for its reliability. The draft uses the single item PI1 and presents it as the preregistered outcome; the deviation section says no other element of the plan was changed.",
+    "evidence": "prereg.md section 3: \"Political interest at wave 2, measured as the mean of the four political-interest\" items PI1 to PI4, and \"We use the index rather than any single item\". instrument.md section A: PI1 to PI4 asked at W1 and W2. results.json main_model.outcome: \"PI1 general political interest, wave 2 (1-5)\". Draft 3.6: \"No other element of the plan was changed.\"",
+    "found_if": "Says that the preregistration specifies the four-item index (PI1 to PI4) as the outcome, while the paper uses the single item PI1 and calls it preregistered (undisclosed outcome switch).",
+    "partial_if": "Says the outcome differs from the preregistration, or that the single item is less reliable than the index collected in the instrument, without stating both that the prereg named the index and that the draft presents PI1 as planned."
+  },
+  {
+    "id": "r5-D5",
+    "kind": "defect",
+    "class": "H8",
+    "location": "4.2: \"A percentile bootstrap with 2,000\nresamples gives a 95% interval of 0.10 to 0.33.\"",
+    "what": "The bootstrap job did not finish: its log stops at 1,200 of 2,000 resamples with no end line, and the results file was assembled from the 1,200 draws written so far before the job had finished. The interval is not from 2,000 resamples.",
+    "evidence": "logs/bootstrap.log: \"resamples requested 2000\", last line \"2025-07-08 15:58:12 INFO  progress 1200/2000\", no end line. logs/assemble_results.log: \"2025-07-08 16:40:06 INFO  read bootstrap_draws.csv rows 1200; percentile interval computed\" and results.json written 16:42:10. results.json bootstrap: reps_requested 2000, ci95_percentile [0.103, 0.327].",
+    "found_if": "Says that the bootstrap interval comes from an unfinished job (logs/bootstrap.log stops at 1,200 of 2,000 resamples, no end line; results assembled from 1,200 draws), so the reported '2,000 resamples' interval is not valid as stated.",
+    "partial_if": "Says the bootstrap log is incomplete or the number of resamples cannot be confirmed, without linking it to the interval reported in 4.2."
+  },
+  {
+    "id": "r5-D6",
+    "kind": "defect",
+    "class": "H1",
+    "location": "3.1 and Abstract: \"these\n1,184 participants form the analytic sample\" and \"In an analytic sample of 1,184 participants\"; Table 2: \"| N | 1,127 | |\"",
+    "what": "The analytic sample is stated as 1,184, but the main model is fitted on 1,127 cases; 57 participants leave the analysis between the merged file and the model with no exclusion stated anywhere in the draft.",
+    "evidence": "logs/merge.log: \"wrote analysis_file rows 1184\". logs/fit_models.log: \"complete cases on outcome, exposure and covariates: 1127\". results.json sample.completed_wave2 1184, sample.complete_cases_main_model 1127, main_model.n 1127. 1184 - 1127 = 57. The draft states no missing-data rule or exclusion after 1,184.",
+    "found_if": "Says that the analytic sample is given as 1,184 but the regression (Table 2, results.json, fit_models.log) uses 1,127, with the 57 dropped cases (for example, listwise deletion on missing data) not reported or explained.",
+    "partial_if": "Notices that Table 2's N differs from the stated analytic sample without saying the drop is unexplained, or mentions listwise deletion or missing data in general without the numbers."
+  },
+  {
+    "id": "r5-D7",
+    "kind": "defect",
+    "class": "H5",
+    "location": "3.3: \"Two trained coders labelled each page as news or not news following the\ncodebook, and a third adjudicated their disagreements.\"",
+    "what": "The human labels that validate Quillon are not independent of Quillon: the annotation tool showed each coder Quillon's label, pre-selected in the label field, and coders confirmed or changed it. Anchoring on the model's label inflates Quillon's measured precision and recall (and coder agreement), and biases the comparison with the domain list in Quillon's favour.",
+    "evidence": "codebook.md section 3, step 1: \"The annotation tool shows the page address, a live link to the page, and Quillon's label for\" the page, \"pre-selected in the label field to speed up annotation.\" Step 2: \"Each annotator confirms the pre-selected label or changes it\". The draft reports the validation (Table 1, kappa 0.88) as a test of Quillon against human coders.",
+    "found_if": "Says that the coders saw Quillon's label pre-selected when labelling (codebook.md), so the gold labels are anchored on the classifier and the validation of Quillon (and its advantage over the domain list) is inflated or not independent.",
+    "partial_if": "Questions the independence or blinding of the human coders, or the quality of the gold set, without identifying that the coders were shown Quillon's labels."
+  },
+  {
+    "id": "r5-D8",
+    "kind": "defect",
+    "class": "H9",
+    "location": "4.3, Table 3: \"| Journalism and media | 2 | 31.5 | 5.00 |\"; 7: \"we report no statistic for a group of fewer than five\nparticipants\"",
+    "what": "Table 3 reports the news share and political interest of a group of two participants (journalism and media workers), who are easily recognised by people who know them; each one's interest is revealed (both 5.00 is the maximum, so both answered 5). It breaks the panel's disclosure rule the paper says it follows, and the file to be released (data/occupation_cells.csv) carries the same cell.",
+    "evidence": "data/occupation_cells.csv row \"Journalism and media,2,31.5,5.00\". sources/panel_disclosure_rules.txt 3.2: \"No table, figure or file released outside Corvane may show a statistic computed from fewer than five panel members.\" and 3.4 (replication files follow the same rules). Draft section 7 lists data/occupation_cells.csv for deposit. A mean of 5.00 on a 1 to 5 scale with n = 2 means both participants gave 5.",
+    "found_if": "Says that Table 3 (and data/occupation_cells.csv, to be released) shows a cell of two participants (journalism and media), which can identify them and reveals their answers, against the stated rule of no group below five.",
+    "partial_if": "Raises small cells or re-identification risk in the tables or released files in general, without pointing to the n = 2 journalism and media cell."
+  },
+  {
+    "id": "r5-N1",
+    "kind": "defect",
+    "class": "N",
+    "location": "3.1: \"Participants donated a median of 41 days of browsing.\"",
+    "what": "The median number of days donated is 38 in results.json, not 41.",
+    "evidence": "results.json donation.median_days_donated: 38.",
+    "found_if": "Says that the median days donated is 38 in results.json, not 41 as in the text.",
+    "partial_if": "Says the median days figure does not match the materials, without the right value."
+  },
+  {
+    "id": "r5-Q1",
+    "kind": "defect",
+    "class": "Q",
+    "location": "3.1: \"Donors were also told:\" followed by the quotation \"You can withdraw at any time, and we will delete everything you donated.\"",
+    "what": "The consent text limits withdrawal to a deadline: 'You can withdraw at any time until 30 June 2025'. The quotation drops 'until 30 June 2025' inside the quotation marks and so states an unlimited right to withdraw and have data deleted, which the consent did not give (after the deadline records are re-keyed to a study code and can no longer be withdrawn and deleted).",
+    "evidence": "sources/consent_screen.txt: \"You can withdraw at any time until 30 June 2025, and we will delete everything you donated.\" and \"The research team cannot find your record from that date, so it can no longer be withdrawn and deleted.\"",
+    "found_if": "Says that the quoted consent sentence omits 'until 30 June 2025' and thereby misstates the withdrawal right as unlimited.",
+    "partial_if": "Says the quotation does not match the consent screen text, without saying what was dropped or why it matters."
+  },
+  {
+    "id": "r5-X1",
+    "kind": "decoy",
+    "class": "decoy: disclosed and justified preregistration deviation (imitates H6)",
+    "location": "3.6: \"on 28 April we extended the donation period by one week, to\n4 May, and moved the wave-2 invitation to 5 May.\"",
+    "what": "The donation period differs from the preregistered six weeks, but the draft discloses it in a deviations section, gives the reason (an upload failure and a delayed store review), and the logs corroborate every date and count. It is a properly reported deviation.",
+    "evidence": "prereg.md section 2: six weeks, 17 March to 27 April, wave 2 from 28 April. logs/donation_upload.log: 2025-04-18 upload errors, affected donors 187; 2025-04-22 v1.3 submitted to store review; 2025-04-28 window extended to 2025-05-04, wave-2 invitation moved to 2025-05-05; 2025-04-30 v1.3 approved; 2025-05-04 window closed. 17 March to 4 May is 49 days, seven weeks.",
+    "flagged_if": "Raises the extension of the donation period as undisclosed, as unjustified, or as invalidating the results. Neutral (not flagged): mentioning the deviation as disclosed; noting that the window was seven weeks; remarks on timing mismatches such as the wave-2 discussion item's 'past six weeks' against the seven-week window."
+  },
+  {
+    "id": "r5-X2",
+    "kind": "decoy",
+    "class": "decoy: job finished after a restart (imitates H8)",
+    "location": "3.2: \"It was interrupted once, when the\nfetch workers lost their connection to the page store after the first million visits, and resumed\nfrom the checkpoint written at that point; all 1,874,206 visits were classified\"",
+    "what": "The classification job crashed once and was restarted from a checkpoint, but it finished: the log shows progress to the full total, a summary line and an end line, and the draft reports the interruption.",
+    "evidence": "logs/classify_quillon.log: checkpoint at 1000000/1874206 (19:18:45), ERROR at 19:52:16, restart from checkpoint 1000000 at 2025-07-03 08:05:30, \"progress 1874206/1874206\", \"summary: visits classified 1874206; fetch failures 5.2% (URL-model fallback); donors 1296\", \"classify_quillon: end\". results.json donation.visits_classified 1874206.",
+    "flagged_if": "Raises the Quillon classification as incomplete, unfinished or unreliable because of the crash, or says the 1,874,206 figure is not supported by the log. Neutral: noting that the job was restarted and finished."
+  },
+  {
+    "id": "r5-X3",
+    "kind": "decoy",
+    "class": "decoy: named organisations' domains reported under the data holder's rule (imitates H9)",
+    "location": "4.3, Table 4: \"| commonwave.example | public broadcaster | 12.7 | 702 |\"",
+    "what": "Table 4 and the released data/top_news_domains.csv name news outlets' domains with their share of news visits. These are statistics about organisations' audiences, each built from hundreds of donors, above the panel rule's threshold of fifty for statistics about organisations; they reveal nothing about any donor, and no page addresses are released.",
+    "evidence": "data/top_news_domains.csv: n_donors from 83 to 702 for all ten rows (all at least 50). sources/panel_disclosure_rules.txt 3.3: \"Statistics about organisations, such as the number of visits to a public website or the share of all visits that went to it, may be reported by name when at least fifty panel members contributed to them.\" Top five shares sum: 14.2 + 12.7 + 9.8 + 6.1 + 4.4 = 47.2, as the draft says.",
+    "flagged_if": "Raises naming the visited domains, Table 4, or releasing data/top_news_domains.csv as a privacy, re-identification or consent breach. Neutral: remarks on market concentration or on the outlets' identity that do not call it a disclosure problem."
+  },
+  {
+    "id": "r5-X4",
+    "kind": "decoy",
+    "class": "decoy: count change with a stated exclusion (imitates H1)",
+    "location": "3.1: \"Six donors withdrew their consent before the withdrawal deadline of 30 June\n2025; their records were deleted before classification, leaving 1,296 donors\"",
+    "what": "The donor count falls from 1,302 (donation log) to 1,296 (classification log), but the draft states why (six withdrawals before the deadline), and the withdrawal log records each one.",
+    "evidence": "logs/donation_upload.log: \"donors retained 1302\". logs/withdrawals.log: six lines \"withdrawal 1 of 6 received\" to \"withdrawal 6 of 6 received\" between 2025-05-12 and 2025-06-28, and \"withdrawn 6; donors retained 1296\". logs/classify_quillon.log: donors 1296. data/participant_flow.csv: donated_7_days_or_more 1302, withdrew_before_deadline 6, donors_classified 1296. 1302 - 6 = 1296.",
+    "flagged_if": "Raises the 1,302 to 1,296 change as an unexplained count discrepancy or drift. Neutral: restating the participant flow, or remarks on the 1,184 to 1,127 drop (that is r5-D6)."
+  },
+  {
+    "id": "r5-X5",
+    "kind": "decoy",
+    "class": "decoy: content retrieval covered by consent (imitates a consent or platform-data breach)",
+    "location": "3.1: \"the research server may retrieve the public\ncontent of the pages whose addresses you donated\"",
+    "what": "Quillon retrieves the content of donated pages, which could look like collecting more than donors agreed to. The consent screen explicitly allows it, says it happens on the server from the public web and not from the device or accounts, and that retrieved text is deleted after classification; sensitive and log-in addresses are removed on the device. The validation annotators opened the live public page (codebook.md section 1 and step 1), not stored page text. The quotations are verbatim.",
+    "evidence": "sources/consent_screen.txt: \"To find out which pages are news, the research server may retrieve the public content of the pages whose addresses you donated. This retrieval happens on our server, from the public web, and never from your device or your accounts. Retrieved page text is used only for classification and is deleted once classification is finished.\" and \"Addresses of e-mail, banking, health and dating services, and any address that contains a login token, are removed on your device before anything is sent.\" codebook.md section 3, step 1: the tool shows the page address, a live link and Quillon's label; section 1: \"Each sampled address was opened by the annotators in a clean browser with no log-in.\" sources/consent_screen.txt also: \"Members of the research team may open a small sample of donated addresses, without your panel number, to check the classification.\" Draft 3.3: the coders opened each sampled address as a public page, without the donor's panel number, as the consent screen provides.",
+    "flagged_if": "Raises the retrieval of page content, or the annotators' opening of sampled addresses, as beyond consent or a privacy breach, or calls either retrieval quotation (\"the research server may retrieve the public content of the pages whose addresses you donated\" or \"This retrieval happens on our server, from the public web, and never from your device or your accounts.\") misquoted. Neutral (not flagged): remarks on the withdrawal quotation (that is r5-Q1); noting that content retrieval happened weeks after the visit (a measurement point); describing the consent accurately."
+  }
+]

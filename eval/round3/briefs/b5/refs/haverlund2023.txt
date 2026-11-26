@@ -1,0 +1,15 @@
+Haverlund, P. and Tiraspel, N. (2023). Tallow: An Open Toolkit for Longitudinal Scripted-Account Audits. In Proceedings of the Workshop on Audit Methods, 9-22.
+
+Summary of the work as held by the project.
+
+Aim. The paper describes Tallow, an open-source toolkit for running scripted accounts on web platforms over weeks or months, and reports tests of its reliability.
+
+Design of the toolkit. Tallow runs each account in its own persistent browser profile, so that cookies, local storage and watch history are kept between sessions. Sessions are scheduled from a configuration file that gives, for each account, a daily window and a script; the start time within the window is drawn at random. Scripts are written as sequences of steps (open a page, record a panel, open the item at a position, watch for a duration, wait). Platform-specific page layouts are handled by small modules that map each panel to the page elements that hold its items; the release includes modules for five platforms, and the authors describe how to write a new one. Each recorded item is written to a log with the account, session, panel, position and timestamp, along with whatever fields the module extracts (titles, channel names, labels, counts). A monitor compares each session's actual start and end times with its schedule and flags sessions that ran late, ended early or failed, and can rerun a failed session within its window.
+
+Reliability tests. The authors ran 60 accounts for 30 days on two platforms. Of 1,800 scheduled sessions, 1,786 (99.2 percent) completed within their window; of the 14 failures, 11 were rerun successfully within the window. The median difference between scheduled and actual start time was 4 seconds. The authors compared the items Tallow recorded with screen recordings of 100 sessions and found the recorded items matched the screen in 99.6 percent of positions; mismatches were items that loaded after the panel was recorded.
+
+Use. By the time of writing, the authors knew of 11 published or forthcoming audits that had used Tallow, on video, music and shopping platforms. The toolkit is released under an open licence, with documentation, example scripts and a test suite.
+
+Limitations stated by the authors. Platforms change their page layouts, so modules need maintenance; in the reliability tests one platform changed its layout on day 19, and the module was updated the same day. Tallow does not hide that sessions are automated beyond running a standard browser on a schedule, and the authors advise users to follow each platform's research terms.
+
+Planned work. The authors plan a module library maintained by users and support for mobile browser emulation.

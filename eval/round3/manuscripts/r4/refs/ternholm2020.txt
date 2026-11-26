@@ -1,0 +1,34 @@
+Citekey: ternholm2020
+Authors: Ternholm, S. and Bellweather, N.
+Year: 2020
+Title: How framing studies report reliability: a review of 214 content analyses
+In: Civic News Review, 26(1), 44-69.
+
+Abstract. We reviewed the reliability reporting of 214 quantitative content analyses of news
+framing published in twelve journals between 2000 and 2018.
+
+Method. We included every article that coded frames in news content by hand and reported any
+measure of intercoder reliability or said that none was computed. Two of us coded each article for
+the coefficient reported, the size and sampling of the reliability sample, the number of coders,
+and whether reliability was reported per frame or only overall.
+
+Results. 38% of the studies reported percent agreement only, 24% reported the kappa coefficient,
+29% reported the alpha coefficient, and 9% reported no reliability measure. The share reporting
+the alpha coefficient rose from 14% of studies published in 2000-2006 to 41% of those published in
+2013-2018, while the share reporting percent agreement only fell from 52% to 27%. The median
+reliability sample was 100 articles (interquartile range 50 to 200); 31% of studies did not say how
+the reliability sample was drawn. Reliability was reported per frame in 22% of studies.
+
+Studies with automated coding. Of the 214 studies, 19 also used an automated classifier. Fourteen
+of these validated it against human coders, most often by accuracy (9 studies) and less often by a
+chance-corrected coefficient (5 studies).
+
+Reported values. Where a chance-corrected coefficient was reported, the median value was .78; 61%
+of the reported values were at least .70 and 43% at least .80. Studies reporting per-frame
+coefficients found the lowest agreement for frames defined by moral or cultural content.
+
+Notes on coding. Two coders reviewed every article; their agreement on the coefficient reported
+was complete, and on the sampling of the reliability sample 91% (kappa .84).
+
+Data. The coded list of the 214 studies, with the coefficient, sample size and sampling method
+recorded for each, is available from the authors.

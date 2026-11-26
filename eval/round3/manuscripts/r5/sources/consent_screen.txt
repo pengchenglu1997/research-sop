@@ -1,0 +1,13 @@
+Source: Portolan browser extension, consent screen shown at installation (version 1.2, March 2025), Corvane Research
+
+About this study. Corvane Research and a university research team are studying how people use news online and how this relates to their views on public life. If you agree, the Portolan extension will collect a record of the web pages you visit for the study's donation period. Taking part is voluntary and does not affect your membership of the Corvane panel or your panel rewards.
+
+What the extension collects. While it is switched on, Portolan records the address (URL) of each web page you open in this browser and the time you opened it. It does not record what you type, your passwords, or anything on pages you need to log in to see. Addresses of e-mail, banking, health and dating services, and any address that contains a login token, are removed on your device before anything is sent.
+
+What we do with it. Addresses are sent to the research server of Corvane Research. To find out which pages are news, the research server may retrieve the public content of the pages whose addresses you donated. This retrieval happens on our server, from the public web, and never from your device or your accounts. Retrieved page text is used only for classification and is deleted once classification is finished. Members of the research team may open a small sample of donated addresses, without your panel number, to check the classification.
+
+How long and how to stop. Collection runs until the end of the study's donation period, which we will tell you by e-mail. You can pause the extension at any time from its icon. You can withdraw at any time until 30 June 2025, and we will delete everything you donated. After that date your donated addresses are stored under a study code instead of your panel number. Only Corvane's data governance team holds the key between the code and your panel number, and uses it only to link your donated record to your survey answers for this study. The research team cannot find your record from that date, so it can no longer be withdrawn and deleted.
+
+Who sees it. Only the research team sees addresses linked to a panel number. Results are published only as statistics about groups of participants, following Corvane's rules for reporting panel data. We will never publish the address of a page you visited together with anything that could identify you.
+
+By selecting "I agree" you confirm that you have read this information and agree to donate your browsing record on these terms.

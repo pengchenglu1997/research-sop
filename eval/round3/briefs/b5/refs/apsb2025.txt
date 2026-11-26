@@ -1,0 +1,17 @@
+Aldmere Platform Standards Board (2025). Annual Assessment of the Code of Practice on Health Information Online, 2025. Aldmere: Aldmere Platform Standards Board.
+
+Summary of the work as held by the project.
+
+Scope. The Board assesses each year how the seven signatory platforms of the Code of Practice on Health Information Online meet the Code's measures. This summary covers the method and the results for video platforms, including Corrivo.
+
+The measure. For video platforms the Code sets one quantitative measure for elevation: in health-related search results and in the recommendations shown on the watch page of a health-related video, at least 50 percent of items should come from channels the platform has verified as health providers. The Board reports a platform as meeting the measure when both shares are at or above 50 percent.
+
+Method. The Board uses a fixed list of 200 health queries, revised every three years, drawn from national health-service topic pages. For each platform, the Board's staff create 40 test accounts at the start of each assessment cycle. The report states: "Test accounts are created fresh for each assessment cycle and are not used for any other purpose, so that results are not affected by earlier activity." Each query is run once from each of five accounts chosen at random. The Board records the top 10 search results. It then opens the first search result and records the first 10 items in the watch-page recommendations. Each item is matched to the platform's register of verified health providers. Shares are computed over all recorded items for the platform.
+
+Results for Corrivo. In the 2025 cycle, 68 percent of Corrivo's top-10 search results and 52 percent of the watch-page recommendations came from registered providers. The Board reports that Corrivo met the measure. The corresponding figures in 2024 were 66 and 54 percent. For the other two video platforms, the watch-page shares were 47 and 58 percent.
+
+Observations in the report. The Board notes that watch-page shares are lower than search shares on all three video platforms, and that the gap was largest for queries about mental health. It notes that its query list was drawn from health-service pages and so contains few queries that name remedies outside clinical guidance; of the 200 queries, 9 do. The report recommends that platforms publish their own figures on the share of registered content in recommendations; none of the three video platforms did so in 2025.
+
+Next cycle. The Board states that the 2026 cycle will use the same method, with the query list revised in 2027.
+
+Annex. The annex lists the 200 queries and the per-query shares for each platform.

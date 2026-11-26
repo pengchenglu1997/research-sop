@@ -1,0 +1,34 @@
+Kesslow, J., & Dravik, N. (2020). Research access to platform data in the federation: a comparison of
+endpoints. Annals of Digital Civic Life, 4(1), 9-34.
+
+Purpose. Researchers in the federation obtain platform data through endpoints that platforms run for
+approved research teams. The endpoints differ in what they deliver, and those differences shape
+what can be estimated from the data. We document the endpoints of the four platforms with research
+programmes as of mid-2020.
+
+Threadwick. Threadwick's research endpoint for its regional boards delivers every public post on
+the boards a team has selected, as it is published. The endpoint keeps no backlog: posts published
+while a client is disconnected or while the endpoint is down are not delivered later. Teams who need
+complete coverage of a period therefore need an uninterrupted connection for that period.
+
+Halloo. Halloo's sample stream delivers a 1% random sample of public posts, drawn by the platform
+from a hash of the post identifier, so that the same post is in every team's sample. Teams may
+request the stream unfiltered or with a keyword list of up to 500 terms; a filtered request returns
+only the posts in the 1% sample that contain at least one listed term. The stream does not report
+how many sampled posts a filter removed. Posts carry the account's home region.
+
+Kestrine. Kestrine's comment feed, launched in 2020, delivers public comments on public videos for
+a scope the team defines by account home region or video category. It is cursor-based, so a client
+can resume after a disconnection and receive what it missed. Comments are delivered after the
+platform's automated screening.
+
+Fourth platform. A fourth platform's programme was suspended in 2020 and is not described here.
+
+Implications for estimation. For a full-delivery endpoint, shares and rates computed from the data
+describe the selected boards or scope in the period covered. For an unfiltered random sample, they
+estimate the corresponding quantities for all public posts, with sampling error. For a filtered
+sample, they describe posts that match the keyword list; how those posts differ from the rest is not
+observed from the stream itself.
+
+Practice. Of 41 published studies in the federation that used Halloo's stream between 2017 and
+2020, 26 used a keyword filter, most often a list of place names or of political terms.

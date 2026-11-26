@@ -1,0 +1,31 @@
+Orvaski, P., & Lindqvar, E. (2024). Code-switching in regional social media and the errors of
+language-specific classifiers. Journal of Multilingual Text Analysis, 12(4), 401-424.
+
+Abstract. Many posts in the federation's regional social media mix two languages. We describe how
+often this happens, which language pairs are involved, and how classifiers with one head per language
+err on such posts.
+
+Prevalence of code-switching. On a random sample of 20,000 posts from two platforms in 2023, 6.4%
+contained at least three tokens and at least a fifth of their tokens in a second language. Among
+posts whose majority language was Seddic, the share was 17%; among Tavan posts 5%; among Norrish
+posts 2%. Nearly all switches were into or out of Norrish.
+
+Error analysis. We coded 1,000 code-switched posts and 1,000 monolingual posts matched on platform
+and primary language, and labelled them for hostility with two classifiers that assign each post to
+the head of its majority language. For monolingual posts, false-positive rates on the hostile class
+were 1.1% and 1.4%. For Seddic-Norrish posts they were 19% and 23%; for Tavan-Norrish posts 6% and
+7%. False negatives were similar in the two groups.
+
+Most false positives on Seddic-Norrish posts were caused by Norrish words that, read as Seddic, are
+spelled like Seddic insults: the Norrish words for "replacement", "neighbouring" and "patience",
+among others, share their spelling with Seddic terms of abuse. A Seddic head reading a Norrish
+segment therefore scores it as hostile.
+
+Assignment rules. We compared two rules for choosing the head: majority language and first
+language. The two gave false-positive rates within two points of each other. Neither rule changed
+the error pattern, because both send the whole post to one head.
+
+Scope. The analysis is at the level of individual posts. We report error rates, not prevalence, and
+we did not label a full corpus. The two classifiers were applied with their default thresholds.
+
+Data. Post identifiers and codes are available to approved researchers on request.

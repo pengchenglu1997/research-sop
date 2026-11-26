@@ -1,0 +1,17 @@
+Kestrin, A. and Morawe, J. (2024). What a Health Search Returns: An Audit of Provider Elevation on Corrivo. In Proceedings of the Workshop on Audit Methods, 41-52.
+
+Summary of the work as held by the project.
+
+Aim. Corrivo states that it ranks content from registered health providers higher for health topics. The study measured how much of what a health search on Corrivo returns comes from registered providers, and whether that share differs between queries about conventional treatment and queries naming an alternative remedy.
+
+Design. The authors compiled 300 health queries from public search-trend lists and patient forum titles, covering 25 conditions. Of the queries, 180 named a condition alone or a condition with a conventional treatment ("knee arthritis exercises", "metformin side effects"), and 120 named a condition with an alternative remedy ("turmeric for arthritis", "cinnamon cure diabetes"). Each query was run from 20 newly created accounts on the same day, and the top 10 search results were recorded. Results were matched to Corrivo's published register of health-provider channels for that month.
+
+Findings. Across all queries, 67 percent of top-10 results came from registered channels. For queries naming a condition alone or a conventional treatment the share was 82 percent; for queries naming an alternative remedy it was 44 percent. Results from registered channels were placed higher on average: the mean position of the first registered result was 1.4 for conventional queries and 2.9 for alternative-remedy queries. The "Registered health provider" label appeared on 98 percent of results from registered channels; the remaining 2 percent were from channels added to the register during the month. Results were nearly identical across the 20 accounts that ran each query: for 91 percent of queries, all 20 accounts received the same top-10 set.
+
+Comparison. The authors compare their query list with the one used in the Aldmere Platform Standards Board's annual assessment and note that the Board's list contains few queries naming alternative remedies.
+
+Discussion. The authors describe the drop for alternative-remedy queries as a matter of supply: for many remedies few registered providers had published videos that match the query's terms, so the ranking had little registered content to elevate. They recorded, for 60 of the alternative-remedy queries, whether any registered channel had a video whose title contained the remedy's name; for 41 of the 60 none did.
+
+Limitations stated by the authors. Searches were run on one day, from one location. The accounts had no viewing history, so the results describe what a newly registered visitor sees when searching. The study recorded search results only, not the recommendations shown after a result is opened.
+
+Data. Queries, result identifiers and positions are available from the authors.

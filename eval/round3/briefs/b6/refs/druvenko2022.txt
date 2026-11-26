@@ -1,0 +1,13 @@
+Druvenko, A. and Pelloquin, S. (2022). Beyond the home tract: GPS-measured activity spaces and exposure to neighbourhood deprivation among 640 adults. Spatial Behaviour Quarterly, 9(3), 77-102.
+
+Abstract. Studies of neighbourhood effects usually assign each person the characteristics of the area where they live. We recorded 14 days of GPS location for 640 adults recruited from 48 census tracts of one metropolitan area and measured the deprivation of every tract in which they spent time.
+
+Data and method. Participants carried a dedicated GPS logger set to record one fix every 30 seconds while moving. Stays were identified as clusters of fixes within 100 metres lasting at least 10 minutes. The home location was the stay cluster with the most night-time hours. For each participant we computed residential deprivation (the index of the home tract) and activity-space deprivation (the index of each tract visited, weighted by the waking hours spent there, home included). Deprivation fifths were defined over all tracts of the metropolitan area.
+
+Results. Participants spent on average 61% of their waking hours at home. Of their waking hours away from home, 58% were spent outside the home tract and 34% outside the home tract and its adjacent tracts. Activity-space deprivation was less extreme than residential deprivation at both ends of the scale. Residents of the most deprived fifth of tracts spent 46% of their out-of-home waking time in tracts of that fifth, and the rest mostly in tracts of the middle three fifths; residents of the least deprived fifth spent 51% of their out-of-home time in tracts of that fifth. The correlation between residential and activity-space deprivation was 0.71 with home time included and 0.38 for out-of-home time alone. Out-of-home time spent in tracts outside the home tract was higher for employed participants (66%) than for those not in work (41%), and lower for participants aged 70 and over (37%).
+
+Discussion. A person's residential tract describes a large part of their day, the part spent at home, but a smaller part of the time they spend elsewhere. For residents of the most and least deprived tracts, the deprivation they meet during the day is closer to the metropolitan average than their address suggests. We did not record what participants did at the places they visited.
+
+Limitations. Fourteen days in late spring; recruitment by letter with a response of 22%; loggers rather than phones, which participants sometimes left at home (on 9% of participant-days no fix was recorded after 10 a.m.). Tracts are census units, not neighbourhoods as residents define them.
+
+Data. Tract-level summaries are in the supplementary material; individual traces are not shared.

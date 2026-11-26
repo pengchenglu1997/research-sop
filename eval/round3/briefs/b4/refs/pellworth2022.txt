@@ -1,0 +1,33 @@
+Title: Who answers the call? Forum and referral recruitment of app-based drivers compared with a licensing register
+Authors: Sorcha Pellworth, Milo Ganderby
+Year: 2022
+Venue: Notes on Sampling and Fieldwork
+
+Abstract. Studies of app-based workers usually recruit through online forums, worker groups and
+referrals, because no list of workers is public. In Grenmouth, where ride-hail drivers must hold a
+city licence, we drew a probability sample from the licence register and ran the same survey with a
+sample recruited through two driver forums and referral chains, and compared the two.
+
+Design. The register sample was a simple random sample of 900 licensed drivers, contacted by post
+and text message; 388 completed the survey (response rate 43 per cent). The forum and referral
+sample was recruited over the same eight weeks by posts in two forums and by asking each respondent
+to pass the survey to up to three other drivers; 412 completed it. The questionnaire covered hours,
+tenure, earnings, experience of deactivation, membership of worker groups, and agreement with
+statements about how the app works.
+
+Results. The two samples differed on most characteristics. Driving full time (30 hours a week or
+more) was reported by 61 per cent of the forum and referral sample and 34 per cent of the register
+sample; a deactivation in the past year by 29 and 12 per cent; membership of a worker group by 47
+and 9 per cent. Agreement that "the app gives worse offers to drivers who decline offers" was 74
+per cent in the forum and referral sample and 51 per cent in the register sample. Weighting the
+forum and referral sample to the register on tenure and weekly hours reduced this figure to 66 per
+cent. Referral chains were clustered: respondents recruited by the same referrer agreed with each
+other on the app statements more often than random pairs did.
+
+Interpretation. Forum and referral recruitment reached drivers who work more hours, have had more
+trouble with the app and talk about it more. Shares agreeing with the statements about the app
+differed from the register estimates by up to 23 percentage points, and weighting on observed
+characteristics closed less than half of the gap for these statements. In the qualitative studies
+we reviewed for comparison, forum and referral samples were used to describe the range of drivers'
+views, and the register sample in our study contained no view that the forum and referral sample
+lacked.

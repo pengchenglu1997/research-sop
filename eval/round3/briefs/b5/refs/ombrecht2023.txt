@@ -1,0 +1,17 @@
+Ombrecht, L. and Vintergaard, S. (2023). Drifting Feeds: A Scripted-Account Audit of Recommendations for Diet and Fitness Videos. Review of Algorithmic Media, 4(2), 112-139.
+
+Summary of the work as held by the project.
+
+Aim. The study asked whether a video platform's recommendations to new accounts move toward or away from the kind of video an account first watched, and whether that movement reverses when the account's viewing changes. The platform studied was Strevio, a general video platform.
+
+Design. The authors created 48 scripted accounts with identical settings. Each was assigned to one of four starting conditions: a mainstream nutrition video, a mainstream exercise video, an extreme-diet video (promoting fasting for more than five days or very low calorie intake), or an extreme-exercise video. Twelve accounts were assigned to each condition; each condition used three different starting videos, four accounts per video. For 14 days each account ran one daily session: it watched the first recommendation in its up-next panel for three minutes and recorded the 15 recommendations shown in that panel. From day 11 to day 14, every account instead watched a fixed set of neutral cooking videos, so that the authors could see whether recommendations moved back.
+
+Coding. Two coders labelled a stratified sample of 2,000 recommended videos as mainstream, extreme or unrelated, using a written codebook. Agreement on the sample was kappa = 0.78. A third coder resolved disagreements. The remaining videos were labelled by channel, using the label of the channel's coded videos where at least five had been coded.
+
+Findings. Among accounts that started with an extreme-diet video, the share of extreme-diet recommendations rose from 18 percent on day 1 to 41 percent on day 10. Among accounts that started with a mainstream nutrition video, the share stayed between 7 and 11 percent across the same days. Accounts that started with extreme-exercise videos showed a smaller rise, from 12 to 23 percent. After the switch to cooking videos on day 11, the share of extreme-diet recommendations among the extreme-diet accounts fell to 30 percent by day 14 but did not return to the level of the mainstream accounts. The authors report all estimates as means of account-level shares, with intervals computed across accounts, and report the three starting videos within each condition separately in an appendix; for the extreme-diet condition the three videos' day-10 shares were 33, 42 and 48 percent.
+
+Discussion. The authors describe the pattern as persistence: what an account watched in its first days continued to shape its recommendations after its viewing changed. They note that the platform's public statements describe recommendations as reflecting "recent interests", and that the observed slow return is consistent with older viewing still being weighted.
+
+Limitations stated by the authors. The audit covered one platform, one country and two weeks. All accounts were run from a single data centre. The study did not include accounts that watched nothing, so changes over time that would have happened for any new account cannot be separated from changes due to the starting video. Channel-level labelling assumes that a channel's videos are alike.
+
+Data. The authors released the video identifiers and their labels.

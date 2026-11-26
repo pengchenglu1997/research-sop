@@ -1,0 +1,14 @@
+Citekey: ibsard2020
+Ibsard, T. (2020). Does reading news make people more interested in politics? Evidence from a three-wave panel. Civic Behaviour Review, 14(4), 377-402.
+
+Summary of the work
+
+Ibsard uses three waves of a national online panel, fielded at six-month intervals, to study whether news use is followed by a rise in political interest. Political interest was measured at every wave with a four-item index on a 1 to 5 scale. News use was self-reported as the number of days in a typical week on which the respondent read, watched or listened to news, across all media. The analysis sample holds 2,904 respondents who completed all three waves.
+
+The main models are cross-lagged panel models with random intercepts, which separate stable differences between people from changes within people over time. Between people, news use and political interest were strongly correlated at every wave. Within people, the cross-lagged path from news use at one wave to political interest at the next was small and positive in the full sample, at 0.04 on the standardised scale, and the path from interest to later news use was of similar size.
+
+The article then splits the sample by political interest at the first wave. Among respondents whose initial interest was below the scale midpoint, the within-person path from news use to later interest was 0.11 and clearly different from zero. Among respondents whose initial interest was at or above the midpoint, the path was 0.01 and not distinguishable from zero. Ibsard reads this as consistent with a ceiling: people who are already interested have little room to become more so, while news exposure may draw in people who start with little interest. The author reports the split estimates alongside the full-sample estimate, and shows that the result holds when the midpoint is replaced by the sample median.
+
+Ibsard discusses two limits. News use was self-reported, and self-reports of news use are known to be inflated among the politically interested, which could bias the between-person estimates more than the within-person ones. And the six-month spacing of the waves may be too long to capture short-term effects of exposure, such as the effect of a campaign period.
+
+The article ends by calling for studies that measure exposure behaviourally and over shorter intervals.

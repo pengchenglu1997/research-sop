@@ -1,0 +1,14 @@
+Citekey: arvanel2021
+Arvanel, D. (2021). Disclosure control for donated digital traces. Data Stewardship Review, 3(1), 12-38.
+
+Summary of the work
+
+Arvanel reviews the ways in which published results from donated digital traces, such as browsing histories, app-use records and platform data downloads, can identify the people who donated them, and sets out the controls that data holders used in forty studies published between 2015 and 2020.
+
+The article separates three routes to identification. The first is the trace itself: a list of visited addresses can contain names, user handles or account numbers, and a sequence of rarely visited addresses can single out a person even without such strings. The second is the linked survey data: a table that crosses survey variables such as region, age band and occupation can produce cells so small that people who know a participant can recognise them, and the traced behaviour reported for that cell then becomes known about them. The third is linkage across releases, where a value suppressed in one table can be recovered by subtracting the other cells from a total published elsewhere.
+
+On small cells, Arvanel reports that 31 of the 40 studies applied a minimum cell size, most often five, sometimes ten, usually following a rule set by the panel or data holder. The article describes complementary suppression, in which further cells are suppressed or categories merged so that a suppressed cell cannot be derived from row or column totals.
+
+On organisations, the article distinguishes statistics about the audiences of public websites from statistics about participants. A share of all visits going to a large public outlet describes that outlet's audience; with enough contributing participants it does not reveal anything about a particular one. Several data holders allowed such statistics to be reported by name above a threshold of contributing participants.
+
+On content retrieval, Arvanel describes studies that retrieved the public content of donated addresses to classify them. The article reports that consent texts in these studies varied in whether they mentioned retrieval, and that the studies whose consent did mention it retrieved content from a research server rather than from the participant's device.

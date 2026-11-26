@@ -1,0 +1,15 @@
+Merriden, C. (2016). Tables of Movement: Transition Matrices in the Study of Social Mobility. Annals of Stratification Research, 22(3), 201-236.
+
+Summary of the work as held by the project.
+
+Aim. The article is a methods review for sociologists. It sets out how the study of social mobility has used tables of movement between categories (occupational classes, income bands, regions) and the models built on them, from the 1950s to the time of writing.
+
+Origin-destination tables. Mobility research summarises movement as a square table whose rows are the categories people start in (for example, a parent's occupational class) and whose columns are the categories they end in (the child's class). Dividing each row by its total gives a transition matrix: the share of people starting in each category who end in each category. The article traces this form to studies of intergenerational occupational mobility in the 1950s and of labour-market movement between jobs in the 1960s.
+
+Markov chain models. When movement is observed over several steps (several generations, or several years of a working life), the transition matrix can be treated as the matrix of a Markov chain. The article describes the standard results used in the literature: repeated multiplication of the matrix gives the distribution after several steps; under common conditions the distribution converges to a stationary distribution that does not depend on where people started; and categories that, once entered, are rarely left can be described as nearly absorbing. It reviews the long-standing finding that simple Markov chains predict too little staying put over many steps, and the mover-stayer model and its extensions, which allow part of the population never to move.
+
+Structural and exchange movement. A central distinction in the literature is between movement that follows from changes in the size of categories (for example, a shrinking agricultural class forces some children into other classes) and movement net of those changes. Comparing raw transition shares across tables mixes the two. Log-linear models of the table, including models of quasi-independence that set aside the diagonal, separate the association between origin and destination from the table's margins. The article reviews the odds-ratio measures used to compare that association across countries and periods.
+
+Sequences. The article closes with sequence methods, which treat each person's full path through categories as the unit, and compares them with transition-based summaries. It notes that sequence and transition summaries of the same data can differ when the order of steps matters.
+
+Practice. The article lists software for each model and gives a worked example with a three-wave panel of 4,200 workers moving between five occupational categories.

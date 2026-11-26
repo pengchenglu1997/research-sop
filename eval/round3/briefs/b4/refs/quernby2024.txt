@@ -1,0 +1,33 @@
+Title: Showing the formula: price explanations and perceived fairness in three experiments
+Authors: Elisabetta Quernby, Kai Halvicker, Dayo Fenwright
+Year: 2024
+Venue: Proceedings of the Colloquium on Systems and Society
+
+Abstract. Platforms increasingly explain algorithmic prices by showing their components. In three
+online experiments with 2,412 adult participants using a mock ride-booking interface, we tested
+how showing the components of a trip price (base, distance, time and a demand multiplier) changes
+judgements of fairness and trust.
+
+Method. Participants were recruited from an online research panel with quotas on age and gender
+and paid a flat fee. Fairness and trust were each measured with four seven-point items; 3 per cent
+of participants failed an attention check and were excluded before analysis.
+
+Experiment 1 (n = 806). Participants booked six mock trips. Half saw only a total price and half
+saw the total with its components. Showing components raised perceived fairness when the price was
+at or below the participant's expectation and lowered it when the price was above (interaction
+p < 0.001). Average trust did not differ between conditions.
+
+Experiment 2 (n = 798). We varied which components were shown. When the demand multiplier was shown
+as a number, perceived fairness of high prices fell further than when it was described in words.
+
+Experiment 3 (n = 808). After the booking task, participants could type questions to a mock support
+service. Participants who had seen price components asked fewer questions about the price (mean
+0.6 against 1.4 per participant) and more questions about parts of the service that were not
+explained, such as which car they were matched with and why the wait was long (mean 1.1 against
+0.5). Questions about matching made up 31 per cent of all questions in the components condition
+and 12 per cent in the total-only condition.
+
+Discussion. Showing components did not raise trust on average; it made fairness judgements depend
+more on whether the price matched expectations, and it moved questions from the explained part of
+the service to the unexplained parts. Our participants were consumers booking mock trips in a
+single session, with no money at stake and no ongoing relationship with the service.

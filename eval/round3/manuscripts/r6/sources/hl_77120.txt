@@ -1,0 +1,31 @@
+source_id: hl_77120
+kind: post capture
+platform: Halloo
+captured: 2025-05-26
+language: Seddic and Norrish, code-switched (English translation by the research team)
+
+Account: @BraskTransit (Brask Regional Transit Authority; verified organisational account). Captured
+post and three replies. Reply account information removed at capture.
+
+[Post hl_77120, 2025-02-21]
+Service notice: the eastbound line between Brask Central and the river bridge is closed this weekend
+for track work. Replacement buses run every ten minutes from stop 4. Passengers from the
+neighbouring regions travelling in for the market: the buses will take you all the way to the
+square, so you do not need to change. Sorry for the trouble, and thank you for your patience.
+
+[Reply, 2025-02-21]
+Third weekend closure since January. Is the track work ever going to be finished or is this just how
+it is now? The buses take twice as long and the stop has no shelter.
+
+[Reply, 2025-02-21]
+Thank you for putting this in both languages. My father reads only Seddic and he usually misses
+these notices completely.
+
+[Reply, 2025-02-22]
+Stop 4 was crowded at nine this morning and two buses went past full. Please add more buses on
+market days, especially in the morning, and put a person at the stop to tell people which bus goes
+where. Most of the people waiting had come in from outside Brask and did not know the town.
+
+Research team note: in the original, the second sentence of the notice switches from Seddic to
+Norrish at "Replacement buses", and the third sentence switches back to Seddic at "the buses will
+take you".

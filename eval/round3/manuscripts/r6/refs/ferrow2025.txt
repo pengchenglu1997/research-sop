@@ -1,0 +1,33 @@
+Ferrow, L., Quint, H., & Saldo, R. (2025). Regional Attitudes Monitor 2025: technical report.
+Federal Institute for Social Surveys, Report 2025-04.
+
+1. Design. The Regional Attitudes Monitor is a repeated cross-sectional survey of adults resident in
+the federation's twelve regions. The 2025 wave used an address-based sample stratified by region,
+with a target of 250 to 400 completed interviews per region, and a push-to-web design with paper
+questionnaires for non-respondents. Fieldwork ran from 3 February to 28 March 2025.
+
+2. Response. 3,546 interviews were completed, 190 (Kell) to 385 (Harl) per region. The response rate
+(completed interviews among eligible sampled addresses) was 31%, from 24% in Kell to 37% in Esk.
+
+3. Weights. Design weights correct for unequal selection probabilities across and within regions.
+Calibration weights adjust the design weights to regional population totals by age group, sex and
+education. Regional estimates should use the calibrated weights; the microdata file contains both.
+
+4. Questionnaire. The questionnaire was published in November 2024, before fieldwork. Items relevant
+to regional relations:
+
+- A3 (asked in every wave since 2017): "On a scale from 0 to 100, how warm or cold do you feel
+  towards people from other regions of the federation?"
+- B1 to B4 (introduced in 2023): four agree-disagree statements about people from neighbouring
+  regions on a five-point scale. The four items form one scale (mean of B1 to B4; Cronbach's alpha
+  0.81 in 2025; 0.79 in 2023).
+
+The B items ask about the regions that border the respondent's region; A3 asks about all other
+regions. A3 is the Monitor's trend measure of regional relations; the B scale was added in 2023 at
+the request of two regional governments.
+
+5. Regional estimates. Table 5.1 gives weighted regional means and standard errors for all items.
+Standard errors for the B scale range from 0.04 to 0.07 points, and for A3 from 1.1 to 1.9 points.
+
+6. Access. Microdata are available to registered researchers under the Institute's standard data
+agreement. Regional aggregates may be published.

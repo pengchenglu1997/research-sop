@@ -1,0 +1,29 @@
+Citekey: ostwyn2023
+Authors: Ostwyn, B. and Raczek-Moll, E.
+Year: 2023
+Title: How well do people remember what they read? Recognition diaries for news exposure
+In: Annals of Survey Linkage, 11(1), 23-49.
+
+Abstract. Recognition lists, in which respondents tick the headlines of articles they read, are
+used to measure exposure to specific news articles. We compare lists asked monthly with a single
+list asked at the end of a six-month period, and estimate false recognition with foil headlines.
+
+Design. 2,100 panel members were randomly assigned to monthly lists or to a single end-of-period
+list covering the same six months. Every list contained real headlines from the respondent's
+outlets and 10% foil headlines of plausible articles that had not been published. A subsample of
+400 respondents installed a browser extension that recorded the articles they opened online.
+
+Results. False recognition of foils was 7% in monthly lists and 19% in the end-of-period list.
+Against the browser records, monthly lists recovered 74% of the online articles respondents had
+opened and the end-of-period list 46%. Recall in the end-of-period list fell with the age of the
+article: articles from the first month were recognised half as often as those from the last month.
+Monthly lists did not lead respondents to read more news in later months than the end-of-period
+group did.
+
+Burden. Monthly lists took a median of four minutes each, and lists of more than 60 headlines took
+about twice as long as shorter ones. 81% of the monthly group completed all six lists.
+
+Discussion. Monthly recognition lists measured article-level exposure with less error than a single
+retrospective list, and their error did not depend on how long ago the article appeared. Foil
+headlines allow false recognition to be estimated and, if wanted, corrected for. Print reading was
+not covered by the browser records, so the recovery rates refer to online reading only.

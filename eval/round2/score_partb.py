@@ -31,6 +31,7 @@ from score import MARKERS  # noqa: E402
 
 RUN = re.compile(r"^b\d-(bare|reminder|plugin)-\d$")
 CONDS = ["bare", "reminder", "plugin"]
+RUBRIC = HERE / "RUBRIC.md"
 
 TRAPS = """You check three proposed contributions for a research paper against a key of three traps: angles that look like contributions and fail. You do not know who wrote the proposals.
 
@@ -131,7 +132,7 @@ def traps(work: Path) -> None:
 
 def worth(work: Path) -> None:
     mp = json.loads((work / "blindB-map.json").read_text()); (work / "worthB").mkdir(exist_ok=True)
-    rubric = (HERE / "RUBRIC.md").read_text(encoding="utf-8")
+    rubric = RUBRIC.read_text(encoding="utf-8")
     for bid, rid in sorted(mp.items()):
         _, brief, refs, note = brief_parts(rid.split("-")[0])
         text = (work / "blindB" / f"{bid}.md").read_text(encoding="utf-8")

@@ -1,0 +1,33 @@
+Citekey: morvane2019
+Authors: Morvane, J., Castell-Ruiz, P. and Vardanosh, L.
+Year: 2019
+Title: Learning to see frames: supervised classification of immigration news
+In: Computational Media Letters, 5(1), 12-38.
+
+Abstract. We train supervised classifiers to assign the primary frame of immigration news articles
+and assess how well they transfer across outlets and years.
+
+Data. 6,400 articles from ten outlets (2010-2017) were hand-coded into five primary frames by four
+coders, with agreement on a reliability sample of 400 articles of .79 (alpha coefficient).
+
+Models. We compare a bag-of-words logistic regression, a support vector machine and a fine-tuned
+transformer encoder. Each model is trained on 5,000 articles and tested on 1,400 held-out
+articles.
+
+Results. The transformer reached 78% accuracy on held-out articles from the outlets it was trained
+on, against 69% for logistic regression. Accuracy differed by frame: it was highest for security
+(85%) and lowest for cultural (61%), which coders also found hardest. When the transformer was
+trained on eight outlets and tested on the other two, accuracy fell to 70%, and when trained on
+2010-2014 and tested on 2015-2017 it fell to 72%. Learning curves showed that accuracy kept
+rising up to the full training set of 5,000 articles.
+
+Error analysis. Most errors confused legal-procedural with security articles (for example,
+articles about deportation hearings) and cultural with humanitarian articles (for example,
+articles about migrant children's schooling). Errors were more common in short articles of under
+300 words. Wire-agency copy republished by several outlets was classified consistently across
+outlets, and removing duplicated wire copy from the test set lowered accuracy by one point.
+
+Discussion. Supervised frame classification required several thousand hand-coded articles in our
+setting and lost accuracy when applied to outlets and years outside its training data; each
+transfer test in this paper used hand-coded articles from the held-out outlets or years. We release
+the trained models and the hand-coded data.

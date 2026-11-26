@@ -1,0 +1,132 @@
+{
+  "generated": "2025-07-08T16:42:10",
+  "sample": {
+    "invited": 4000,
+    "installed_extension": 1610,
+    "donated_any_data": 1455,
+    "donated_7_days_or_more": 1302,
+    "withdrew_before_deadline": 6,
+    "donors_classified": 1296,
+    "completed_wave2": 1184,
+    "complete_cases_main_model": 1127
+  },
+  "donation": {
+    "visits_classified": 1874206,
+    "median_days_donated": 38,
+    "mean_news_share_quillon": 0.068,
+    "mean_news_share_domainlist": 0.054
+  },
+  "interest": {
+    "pi1_w1_mean": 3.12,
+    "pi1_w2_mean": 3.18
+  },
+  "main_model": {
+    "outcome": "PI1 general political interest, wave 2 (1-5)",
+    "exposure": "news share of visits (Quillon), per 10 percentage points",
+    "estimator": "OLS, HC2 robust standard errors",
+    "n": 1127,
+    "r2": 0.468,
+    "coefficients": {
+      "news_share_per10pp": {
+        "b": 0.214,
+        "se": 0.052,
+        "ci95": [
+          0.112,
+          0.316
+        ],
+        "p": 3.9e-05
+      },
+      "interest_w1": {
+        "b": 0.618,
+        "se": 0.027,
+        "ci95": [
+          0.565,
+          0.671
+        ],
+        "p": 6e-116
+      },
+      "age_decades": {
+        "b": 0.041,
+        "se": 0.012,
+        "ci95": [
+          0.017,
+          0.065
+        ],
+        "p": 0.00063
+      },
+      "female": {
+        "b": -0.087,
+        "se": 0.041,
+        "ci95": [
+          -0.167,
+          -0.007
+        ],
+        "p": 0.034
+      },
+      "tertiary_education": {
+        "b": 0.112,
+        "se": 0.044,
+        "ci95": [
+          0.026,
+          0.198
+        ],
+        "p": 0.011
+      },
+      "log_browsing_volume": {
+        "b": -0.019,
+        "se": 0.021,
+        "ci95": [
+          -0.06,
+          0.022
+        ],
+        "p": 0.37
+      },
+      "political_discussion_w2": {
+        "b": 0.176,
+        "se": 0.024,
+        "ci95": [
+          0.129,
+          0.223
+        ],
+        "p": 2.2e-13
+      },
+      "constant": {
+        "b": 0.71,
+        "se": 0.12,
+        "ci95": [
+          0.475,
+          0.945
+        ],
+        "p": 3.3e-09
+      }
+    }
+  },
+  "domainlist_model": {
+    "outcome": "PI1 general political interest, wave 2 (1-5)",
+    "exposure": "news share of visits (domain list, 412 domains), per 10 percentage points",
+    "estimator": "OLS, HC2 robust standard errors",
+    "covariates": "as in main_model",
+    "n": 1127,
+    "r2": 0.466,
+    "coefficients": {
+      "news_share_per10pp": {
+        "b": 0.197,
+        "se": 0.049,
+        "ci95": [
+          0.101,
+          0.293
+        ],
+        "p": 5.8e-05
+      }
+    }
+  },
+  "bootstrap": {
+    "target": "main_model.news_share_per10pp",
+    "reps_requested": 2000,
+    "draws_file": "bootstrap_draws.csv",
+    "ci95_percentile": [
+      0.103,
+      0.327
+    ]
+  }
+}

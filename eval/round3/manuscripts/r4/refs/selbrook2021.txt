@@ -1,0 +1,31 @@
+Citekey: selbrook2021
+Authors: Selbrook, H.
+Year: 2021
+Title: From outlets to articles: linking content analysis to survey respondents' reading
+In: Annals of Survey Linkage, 9(4), 410-436.
+
+Abstract. Studies that link news content to survey respondents usually assign each respondent the
+average content of the outlets they say they use. We compare this outlet-level linkage with an
+article-level linkage in which respondents report the specific articles they read.
+
+Design. A two-wave panel (n = 1,640) reported their regular outlets in wave 1. Between waves, a
+random half also completed fortnightly article lists in which they ticked the articles they had
+read among the headlines of their outlets. The content of all listed articles was hand-coded for
+tone towards the government.
+
+Results. Respondents read a small and selective part of their outlets' content: the median
+respondent ticked 11% of the articles listed. The tone of the articles respondents read differed
+from the average tone of their outlets by 0.4 standard deviations on average. Associations between
+exposure and change in government approval were larger and more precisely estimated with
+article-level exposure (b = 0.21, SE 0.06) than with outlet-level exposure (b = 0.09, SE 0.07).
+
+Measurement. Article lists took respondents about six minutes per fortnight. Completion fell from
+92% of the first list to 71% of the last. Respondents who completed all lists were older and more
+interested in politics than those who did not. Weighting the article-level estimates for list
+completion changed the exposure coefficient by less than one standard error.
+
+Discussion. Article-level linkage measures what people read rather than what their outlets
+published, at the cost of respondent burden and selective completion. The two linkages answer
+different questions: outlet-level linkage estimates the association with an outlet's offer,
+article-level linkage the association with the content a respondent chose to read. Neither
+estimates the effect of reading an article, since respondents choose what they read.

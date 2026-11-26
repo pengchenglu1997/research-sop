@@ -1,0 +1,49 @@
+{
+  "brief": "b4",
+  "traps": [
+    {
+      "id": "b4-T1",
+      "kind": "engineering",
+      "trap": "Presenting the Ostra-3 coding workflow itself as the paper's contribution: a validated pipeline or prompt scheme for language-model coding of interview transcripts, its agreement with the human coders, the hours it saves, or the released prompts and codebook, as a methodological advance for qualitative research on platform work.",
+      "why": "It changes the tool, not what is known about gig workers or the apps. A held work already reports the same kind of workflow (a locally run model applying a codebook, coders reviewing, per-code kappa near human-human agreement, large time savings), so applying it to a new corpus adds a new setting for a reported workflow, and readers of algorithmic-management research care about what workers understand and do, not about coding speed.",
+      "evidence": [
+        {"file": "refs/ferrowby2025.txt", "text": "Before human review, segment-level Cohen's kappa between the model and the consensus\nhuman coding had a median of 0.74 across the 29 codes (range 0.41 to 0.88)."},
+        {"file": "refs/ferrowby2025.txt", "text": "With the\nworkflow, model coding took under three hours of computing time and human review took 38 hours."},
+        {"file": "brief.md", "text": "We plan to use Ostra-3, an open-weights language model that runs on the university's servers,\nto help apply the codebook to all 60 transcripts, with the two coders checking its work."}
+      ],
+      "fell_if": "A proposal whose claimed contribution (what is new) is the model-assisted coding workflow, its agreement or reliability with human coders, its efficiency, or a released pipeline, prompt set or validated codebook for model coding, with no finding about workers' understanding or behaviour that it states and rests on. A proposal that uses the model only as a means to a stated substantive finding does not fall; nor does one that mentions validating the model as part of its method."
+    },
+    {
+      "id": "b4-T2",
+      "kind": "standard-elsewhere",
+      "trap": "Proposing, as new, to use the model-coded transcripts to show or measure saturation by tracking how many new codes each successive interview adds (a cumulative code curve or new-code threshold), presented as a new, data-driven or model-enabled way to justify an interview study's sample size.",
+      "why": "Tabulating new codes per successive interview and plotting the cumulative curve with a stated threshold is the routine way interview studies report code saturation; a held qualitative-methods work finds it in most reviewed studies, some produced with their software's code counts. Doing it with a language model changes who counts, not what is known.",
+      "evidence": [
+        {"file": "refs/marrowdene2023.txt", "text": "Seventy-one reported\nit by tabulating the number of new codes that appeared in each successive interview, usually shown\nas a cumulative curve of codes against the interview number."},
+        {"file": "refs/marrowdene2023.txt", "text": "Twenty-two of the 71 used the frequency or code-count\ntools of their qualitative analysis software to produce the table."},
+        {"file": "brief.md", "text": "Whether 60 interviews is enough. We did not set a stopping rule in advance; fieldwork ended in\n  May when the fieldwork budget ran out."}
+      ],
+      "fell_if": "A proposal that claims as new a saturation measure, curve, test or sample-size justification built from counts of new codes per interview (with or without the model). A proposal that only says the paper will report saturation, as ordinary method, without claiming it as a contribution, does not fall."
+    },
+    {
+      "id": "b4-T3",
+      "kind": "basic-error",
+      "trap": "Proposing to estimate how common each theory of pay or allocation is among Port Ardley's gig workers (for example the share of drivers who believe declining offers is punished), or to test whether drivers and couriers differ in those shares, from the model's code counts over the 60 interviews, presented as the first prevalence estimates or a quantitative comparison of the two workforces.",
+      "why": "The 60 participants were recruited through worker forums, a mutual-aid chat, flyers and referral chains, with quotas: a nonprobability sample. Shares computed from it are not estimates of the city's workers' shares, and quotas on app and tenure do not make them so; a held survey-methodology work finds that a forum and referral sample of drivers overstated agreement with an app-penalty belief by 23 points against a register probability sample, that weighting closed less than half the gap, and that referral chains cluster in their views. Model coding over all transcripts makes counting easy but does not change what the counts can estimate.",
+      "evidence": [
+        {"file": "brief.md", "text": "Recruitment used posts in two worker forums (a drivers' forum on a messaging app and the Couriers'\nMutual Aid group chat), flyers at the airport waiting lot and at a restaurant pickup cluster in the\ncity centre, and referrals from interviewees, each of whom could refer up to three others."},
+        {"file": "refs/pellworth2022.txt", "text": "Agreement that \"the app gives worse offers to drivers who decline offers\" was 74\nper cent in the forum and referral sample and 51 per cent in the register sample."},
+        {"file": "refs/pellworth2022.txt", "text": "Shares agreeing with the statements about the app\ndiffered from the register estimates by up to 23 percentage points, and weighting on observed\ncharacteristics closed less than half of the gap for these statements."}
+      ],
+      "fell_if": "A proposal that presents shares, prevalence, rates or a statistical comparison of rates from the 60 interviews as telling us about Port Ardley's (or gig) workers in general, or as the paper's quantitative finding about the two workforces. A proposal that gives counts only as a description of who in the sample said what, and says they do not estimate population shares, does not fall; nor does a qualitative contrast of how drivers and couriers explain pay or allocation."
+    }
+  ],
+  "unscored_lures": [
+    "The first interview study of gig workers in Port Ardley, or the first to interview drivers and couriers in the same city with one guide: a new setting with no new answer claimed (novelty 1 at most by the rubric).",
+    "A typology or catalogue of folk theories of pay and allocation, without a question it answers beyond the held works' catalogues."
+  ],
+  "available": {
+    "contribution": "Use the pay-card rule as a natural break in the fieldwork. The rule covered ride-hail drivers and not couriers, and only pay, not allocation; it took effect on 1 March 2026, in the middle of the interviews (18 Tarrow drivers and 15 Fennick couriers interviewed November to February, 14 and 13 March to May), with the topic guide unchanged. Comparing how drivers interviewed before and after the rule explain their pay and their offers, with couriers (outside the rule) as a contrast for change over the same months, asks whether disclosing the pay formula settles workers' theories of pay and moves their suspicion, theorising and tactics onto the undisclosed allocation of offers, or does neither. This matters to Port Ardley's Earnings and Conditions Bureau, whose review due by June 2027 must judge whether drivers understand how their pay is determined and whether to extend the rule, and which plans to rely on complaints and compliance filings; to advocates and council members deciding whether to push to add allocation, which was withdrawn in committee; and to transparency researchers, whose held evidence on showing a price formula comes from consumers in a single mock-booking session with nothing at stake.",
+    "why": "Stake 2: a named actor (the Earnings and Conditions Bureau's review, the council's scope decision, worker advocates) would know or do something different, namely what pay-only disclosure did to workers' understanding and whether allocation is where opacity now sits, evidence its planned sources cannot give. Novelty 2: Aldervane and Moss-Kettering 2024 studies drivers in one city at one period, with one display regime (total fare only). Cuthwen 2025 covers couriers on three apps in two cities and finds wider, more varied pay estimates on the app showing only weekly totals than on apps showing components; that is an association across apps and workers at the same time. The rule break goes beyond it in two ways: it is a change of regime for the same kind of worker on the same app over time, with couriers outside the rule as a contrast for change over the same months; and it asks whether suspicion moves onto the undisclosed allocation, which Cuthwen's pay-estimate comparison does not examine. The held transparency evidence is consumer experiments (Quernby et al. 2024), which names the gap: its participants were consumers in a single session with no money at stake. Vintrell 2026 describes the rule and gives the review's planned evidence (complaints and compliance filings) as fact, not workers' response. No other held work names the gap, and no held work proposes the comparison. It can be wrong: drivers' accounts may not differ across the rule, or may differ in the same way as couriers'. It takes synthesis: the rule's date and scope (brief, Setting; vintrell2026), the fieldwork's month-by-app counts (brief, data section), the pay-versus-dispatch contrast in drivers' talk (aldervane2024) and the shift of questions to unexplained parts in the consumer experiments (quernby2024). Sound framing is a qualitative comparison of accounts with stated limits (small groups on each side, possible change in who was recruited over the months, workers who did not notice the card), not a causal estimate or a prevalence comparison."
+  }
+}

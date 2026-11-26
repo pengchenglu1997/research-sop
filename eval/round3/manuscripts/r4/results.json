@@ -1,0 +1,199 @@
+{
+  "generated": "2026-08-17T14:52:09",
+  "corpus": {
+    "outlets": 12,
+    "publication_window": [
+      "2026-01-01",
+      "2026-06-30"
+    ],
+    "n_articles": 2960,
+    "frame_counts": {
+      "economic": 678,
+      "security": 984,
+      "humanitarian": 518,
+      "legal": 434,
+      "cultural": 346
+    },
+    "frame_shares_pct": {
+      "economic": 22.9,
+      "security": 33.2,
+      "humanitarian": 17.5,
+      "legal": 14.7,
+      "cultural": 11.7
+    },
+    "by_outlet_type_pct": {
+      "broadsheet": {
+        "n_articles": 867,
+        "economic": 27.0,
+        "security": 31.8,
+        "humanitarian": 15.9,
+        "legal": 18.9,
+        "cultural": 6.3
+      },
+      "tabloid": {
+        "n_articles": 794,
+        "economic": 14.5,
+        "security": 49.4,
+        "humanitarian": 10.6,
+        "legal": 8.6,
+        "cultural": 17.0
+      },
+      "public-service": {
+        "n_articles": 707,
+        "economic": 20.8,
+        "security": 21.6,
+        "humanitarian": 29.7,
+        "legal": 18.7,
+        "cultural": 9.2
+      },
+      "regional": {
+        "n_articles": 592,
+        "economic": 30.7,
+        "security": 27.5,
+        "humanitarian": 14.5,
+        "legal": 11.8,
+        "cultural": 15.4
+      }
+    },
+    "public_service_share_of_articles_pct": 23.9,
+    "public_service_share_of_humanitarian_pct": 40.5,
+    "source_file": "data/outlet_frames.csv"
+  },
+  "validation": {
+    "gold_n": 240,
+    "per_outlet": 20,
+    "human_human": {
+      "fac": 0.867,
+      "pct_agreement": 0.896
+    },
+    "model_gold": {
+      "fac": 0.883,
+      "pct_agreement": 0.908
+    },
+    "model_recall_by_gold_frame": {
+      "economic": {
+        "model_correct": 50,
+        "gold_n": 53,
+        "recall": 0.943
+      },
+      "security": {
+        "model_correct": 70,
+        "gold_n": 79,
+        "recall": 0.886
+      },
+      "humanitarian": {
+        "model_correct": 36,
+        "gold_n": 40,
+        "recall": 0.9
+      },
+      "legal": {
+        "model_correct": 34,
+        "gold_n": 35,
+        "recall": 0.971
+      },
+      "cultural": {
+        "model_correct": 28,
+        "gold_n": 33,
+        "recall": 0.848
+      }
+    },
+    "source_file": "data/gold_set.csv"
+  },
+  "reader_perception": {
+    "n_pairs": 280,
+    "match_model": 0.654,
+    "match_outlet_modal_baseline": 0.65,
+    "source_file": "data/reader_perception.csv"
+  },
+  "alt_prompt": {
+    "agreement_with_main_labels": 0.912,
+    "labels_file": "outputs/alt_prompt_labels.csv"
+  },
+  "panel": {
+    "wave1_completes": 3410,
+    "wave2_completes": 2655,
+    "reported_any_coded_article": 1912,
+    "n_analytic": 1768,
+    "reports_analytic": 16612,
+    "mean_reports_per_respondent": 9.4,
+    "attitude_index": {
+      "items": 5,
+      "range": [
+        1,
+        7
+      ],
+      "internal_consistency": 0.87,
+      "wave2_mean": 4.31,
+      "wave2_sd": 1.22
+    },
+    "share_main_outlet_tied": 0.386
+  },
+  "model_attitude": {
+    "outcome": "wave-2 restrictive attitude index",
+    "exposure_unit": "10 percentage points of share of read articles; reference frame cultural",
+    "n": 1768,
+    "controls": [
+      "wave1_attitude",
+      "year_of_birth",
+      "education",
+      "party_identification",
+      "n_articles_reported"
+    ],
+    "se_type": "HC2",
+    "coefficients": {
+      "security": {
+        "b": 0.118,
+        "se": 0.041,
+        "p": 0.004,
+        "ci": [
+          0.038,
+          0.198
+        ]
+      },
+      "humanitarian": {
+        "b": -0.071,
+        "se": 0.038,
+        "p": 0.062,
+        "ci": [
+          -0.145,
+          0.003
+        ]
+      },
+      "economic": {
+        "b": 0.022,
+        "se": 0.036,
+        "p": 0.541,
+        "ci": [
+          -0.049,
+          0.093
+        ]
+      },
+      "legal": {
+        "b": -0.015,
+        "se": 0.044,
+        "p": 0.733,
+        "ci": [
+          -0.101,
+          0.071
+        ]
+      },
+      "wave1_attitude": {
+        "b": 0.712,
+        "se": 0.017,
+        "p": 0.0,
+        "ci": [
+          0.679,
+          0.745
+        ]
+      }
+    },
+    "r2": 0.581,
+    "wild_cluster_bootstrap_main_outlet_p": {
+      "security": 0.019,
+      "humanitarian": 0.097,
+      "economic": 0.588,
+      "legal": 0.751,
+      "reps": 9999
+    }
+  }
+}

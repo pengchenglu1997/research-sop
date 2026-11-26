@@ -1,0 +1,14 @@
+Citekey: penwick2024
+Penwick, S. and Sarandi, N. (2024). Who stays? Attrition between survey waves in data-donation panels. Panel Studies Bulletin, 22(1), 59-83.
+
+Summary of the work
+
+Penwick and Sarandi study attrition in four data-donation studies run in online panels between 2019 and 2022, in each of which panel members donated digital traces between two survey waves. They ask who drops out between donation and the second wave, and whether dropout is related to the traced behaviour that the studies set out to explain.
+
+Across the four studies, between 84% and 93% of donors completed the second wave. Completion was higher among older donors and among those who had donated on more days, and lower among donors whose uploads had been interrupted by technical problems. Donors who withdrew consent during the donation period were few, between 0.2% and 0.9% of donors.
+
+The central analysis relates completion of the second wave to the traced behaviour. In the two studies of news use, donors in the top quarter of traced news exposure were 4 to 6 percentage points more likely to complete the second wave than donors in the bottom quarter, after adjusting for age and education. First-wave political interest was also positively related to completion. The authors show that this pattern can bias estimates of the relation between exposure and later attitudes, because the analysis sample over-represents donors who are both highly exposed and interested. In simulations based on the observed completion rates, the bias in the exposure coefficient was below 10% of its size in most scenarios.
+
+The article also compares the four studies' designs. Studies that sent a reminder to donors on the day the second wave opened had completion rates about five points higher than studies that did not, and studies that offered a panel reward for the second wave had higher completion among younger donors.
+
+The authors recommend that donation studies report a participant flow from invitation to analysis, state each step at which participants or cases leave the analysis, and compare those who leave at each step with those who stay.

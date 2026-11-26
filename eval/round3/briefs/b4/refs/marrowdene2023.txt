@@ -1,0 +1,33 @@
+Title: Counting to enough: how interview studies report saturation
+Authors: Halvard Marrowdene
+Year: 2023
+Venue: Interview Practice Bulletin
+
+Abstract. Interview studies usually justify their number of interviews by saturation, the point at
+which further interviews add little. I reviewed how 112 interview studies published between 2015
+and 2021 in sociology and health research journals reported reaching it, and I re-analysed six
+studies whose authors shared their coded data.
+
+Review. Of the 112 studies, 98 named saturation as their stopping criterion. Seventy-one reported
+it by tabulating the number of new codes that appeared in each successive interview, usually shown
+as a cumulative curve of codes against the interview number. The most common threshold was no new
+code in three consecutive interviews (38 studies); others used a share of the final codebook
+reached, most often 90 per cent (19 studies). Twenty-two of the 71 used the frequency or code-count
+tools of their qualitative analysis software to produce the table. Fourteen studies named
+saturation without describing how it was judged.
+
+Code and meaning saturation. Researchers distinguish code saturation, the point at which no new
+codes appear, from meaning saturation, the point at which the codes are understood fully: when
+further interviews add no new dimension, condition or exception to what a code covers. In the six
+re-analysed studies, code saturation was reached after 9 to 12 interviews in samples that were
+homogeneous on the study's main grouping, and meaning saturation after 16 to 24. In the two studies
+with groups that differed (for example, two occupations), saturation reached in the whole sample
+came later than in either group alone, and one group's codes saturated well before the other's.
+
+Order. The new-code curve depends on the order of interviews. In the re-analysis, shuffling the
+order moved the point of code saturation by up to five interviews. Studies that reported the curve
+rarely stated whether interviews were ordered by date or otherwise.
+
+Practice. Authors in the review who reported saturation in detail gave the new-code table in the
+order the interviews were done, reported code and meaning saturation separately, and reported
+saturation per group where the design had groups.

@@ -1,0 +1,17 @@
+Corrivo (2024). Health Information Policy. Corrivo Help Centre, version of 3 March 2024.
+
+Summary of the work as held by the project.
+
+Purpose. The policy sets out how Corrivo treats videos about physical and mental health, and how it meets its commitments as a signatory of the Aldmere Code of Practice on Health Information Online.
+
+The register of health providers. Corrivo maintains a register of channels operated by licensed clinicians, hospitals, clinics, universities with medical faculties and public health agencies. Channels apply and are checked against professional and public registers. The list of registered channels is published at the start of each month. In the platform's words: "Videos from registered channels display a 'Registered health provider' label wherever they appear on Corrivo, including search results, the home feed and the up-next panel."
+
+Ranking. The relevant passage reads: "For searches and recommendations related to health conditions, Corrivo ranks content from registered providers higher, so that people looking for health information find reliable sources first." The policy states that a video is treated as related to a health condition when its title, description or spoken words refer to a condition, symptom or treatment, as identified by Corrivo's classifiers.
+
+Removal and reduction. The policy lists claims that lead to removal (for example, that a named vaccine causes a named disease contrary to the consensus of health authorities, or that a substance cures cancer). Videos that do not meet the removal threshold but that contradict guidance from health authorities "may be recommended less often". The policy does not state how much less often.
+
+Personalisation. A separate section on recommendations in general states: "Your recommendations reflect what you watch, what you search for and what people with similar interests watch. You can pause or clear your watch history at any time."
+
+Commitments under the Code. The policy lists three commitments: to label registered providers; to rank registered content higher for health topics in search and recommendations; and to cooperate with the Aldmere Platform Standards Board's annual assessment, including by providing test accounts on request. The policy states that Corrivo "considers the Board's annual assessment the measure of its compliance with the Code".
+
+Reporting. Corrivo reports the number of registered channels (4,812 at the date of this version) and the number of health videos removed in the previous year (about 31,000). It does not report the share of recommendations that come from registered channels.

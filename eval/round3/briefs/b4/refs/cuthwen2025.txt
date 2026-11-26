@@ -1,0 +1,35 @@
+Title: What the statement says: couriers' accounts of pay in two cities
+Authors: Alys Cuthwen
+Year: 2025
+Venue: Ledger of Work and Technology
+
+Abstract. Delivery couriers are paid per job under formulas that change often and are described
+only in general terms. This article compares couriers' own accounts of how their pay is calculated
+with the weekly pay statements they receive. In Halvoe and Dunmarket I interviewed 36 couriers
+working for three delivery apps in 2023 and collected 210 weekly pay statements that 29 of them
+chose to share.
+
+Method. Interviews followed a guide on recent shifts, pay, offers and tactics. Couriers were
+recruited at restaurant pickup points and through a courier association, and each was asked to
+estimate, for a typical delivery, how much of the pay came from the base fee, from distance and
+from any time or demand supplement. I compared these estimates with the components printed on the
+statements, where the statements showed them; one of the three apps printed only a weekly total.
+
+Findings. Couriers' accounts of pay were detailed and often numerical. Where statements showed
+components, couriers on average underestimated the distance component (median estimate 22 per
+cent of pay; median on statements 31 per cent) and overestimated the demand supplement (median
+estimate 25 per cent; median on statements 14 per cent). Couriers on the app that printed only a
+weekly total gave the widest range of estimates and the most varied explanations of low weeks.
+
+Couriers linked pay and allocation in their explanations. A low week was often explained as the
+app "holding back" good offers rather than as low rates, and couriers who believed this changed
+where and when they worked more than couriers who explained a low week by rates alone. Tactics
+included "stacking" (accepting two orders from neighbouring restaurants), refusing long trips at
+the end of a shift, and switching between apps during slow periods.
+
+Couriers learned about pay mostly from each other. Twenty-seven of the 36 named a group chat as
+their main source, and several said that a theory "goes round" a chat in a day.
+
+Limitations. The statement sample is of couriers willing to share them. The three apps changed
+their formulas during the study, and two changes fell between interviews, so some comparisons mix
+formulas. The study covers couriers only; ride-hail drivers were not interviewed.

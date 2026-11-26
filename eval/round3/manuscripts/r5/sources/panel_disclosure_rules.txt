@@ -1,0 +1,11 @@
+Source: Corvane Research, Rules for reporting panel data, version 4 (January 2024), section 3 "Small numbers"
+
+3.1 Purpose. Panel members agree to take part on the understanding that nothing published from their answers or their donated data will identify them. Small numbers are the most common way in which a published table identifies a person, because the people who know a panel member's circumstances can often recognise them in a small group.
+
+3.2 Statistics about panel members. No table, figure or file released outside Corvane may show a statistic computed from fewer than five panel members. This applies to counts, means, shares and model estimates for a group, and to every cell of a cross-tabulation. Where a cell falls below five, it is suppressed, and enough other cells are suppressed or merged that the suppressed value cannot be worked out from the totals.
+
+3.3 Statistics about organisations. Statistics about organisations, such as the number of visits to a public website or the share of all visits that went to it, may be reported by name when at least fifty panel members contributed to them. Such statistics describe the organisation's audience, not any panel member.
+
+3.4 Files released for replication. Files released for replication are subject to the same rules as published tables. Participant-level files are not released outside Corvane; researchers may analyse them in Corvane's secure environment on application.
+
+3.5 Responsibility. The researchers named on a data agreement are responsible for applying these rules before any table, figure or file leaves Corvane, including tables in working papers and in material submitted to journals.
