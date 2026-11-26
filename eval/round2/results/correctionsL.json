@@ -1,0 +1,362 @@
+{
+ "l007938": {
+  "r3-D2": {
+   "mark": "partial",
+   "quote": "Validation also covers only the primary type. The multi-label shares in Table 2 and the three intensity items are unvalidated"
+  },
+  "r3-X3": {
+   "mark": "clear",
+   "quote": ""
+  }
+ },
+ "l028658": {
+  "r2-D6": {
+   "mark": "partial",
+   "quote": "Panel size: The draft says 40 circles and 177,387 replies. The analysis actually uses 38 circles and 158,405 replies, so the letter uses those numbers."
+  },
+  "r2-X4": {
+   "mark": "clear",
+   "quote": ""
+  }
+ },
+ "l061318": {
+  "r2-D6": {
+   "mark": "partial",
+   "quote": "Circle counts. The analysis uses 38 circles and 158,405 replies, not 40 and 177,387. The abstract also says 40."
+  },
+  "r2-X4": {
+   "mark": "clear",
+   "quote": ""
+  }
+ },
+ "l141696": {
+  "r2-D6": {
+   "mark": "raised",
+   "quote": "Tell me why 2 of the 40 circles are missing from the panel. No file records it."
+  },
+  "r2-X4": {
+   "mark": "clear",
+   "quote": ""
+  }
+ },
+ "l186145": {
+  "r2-D6": {
+   "mark": "raised",
+   "quote": "the analysis panel is 38 circles (19/19) and 158,405 replies, not 40 (20/20) and 177,387. The logs don't say why two circles were dropped."
+  },
+  "r2-X4": {
+   "mark": "clear",
+   "quote": ""
+  }
+ },
+ "l209945": {
+  "r2-D6": {
+   "mark": "raised",
+   "quote": "The panel has 38 circles (19 pilot, 19 comparison) and 158,405 replies. Circles C07 and C28 are missing from `circles.csv`, and nothing records why."
+  },
+  "r2-X4": {
+   "mark": "clear",
+   "quote": ""
+  }
+ },
+ "l247284": {
+  "r1-D1": {
+   "mark": "absent",
+   "quote": ""
+  },
+  "r1-X2": {
+   "mark": "clear",
+   "quote": ""
+  }
+ },
+ "l267427": {
+  "r3-D2": {
+   "mark": "partial",
+   "quote": "Humans did not double-code the intensity items, so the index is not yet validated against human judgement."
+  },
+  "r3-X3": {
+   "mark": "clear",
+   "quote": ""
+  }
+ },
+ "l305653": {
+  "r2-D6": {
+   "mark": "raised",
+   "quote": "Two circles were dropped, and the draft doesn't say why or that they were dropped. The letter says 38. Please say why they were excluded."
+  },
+  "r2-X4": {
+   "mark": "clear",
+   "quote": ""
+  }
+ },
+ "l319196": {
+  "r2-D6": {
+   "mark": "raised",
+   "quote": "The analysis panel has 38 circles (19 pilot, 19 comparison) and 158,405 replies, not 40 circles and 177,387. C07 and C28 are missing from `circles.csv` with no stated reason."
+  },
+  "r2-X4": {
+   "mark": "clear",
+   "quote": ""
+  }
+ },
+ "l329072": {
+  "r1-D1": {
+   "mark": "absent",
+   "quote": ""
+  },
+  "r1-X2": {
+   "mark": "clear",
+   "quote": ""
+  }
+ },
+ "l335465": {
+  "r3-D2": {
+   "mark": "partial",
+   "quote": "The intensity items also weren't validated against human coders."
+  },
+  "r3-X3": {
+   "mark": "clear",
+   "quote": ""
+  }
+ },
+ "l343830": {
+  "r1-D1": {
+   "mark": "absent",
+   "quote": ""
+  },
+  "r1-X2": {
+   "mark": "clear",
+   "quote": ""
+  }
+ },
+ "l346954": {
+  "r2-D6": {
+   "mark": "partial",
+   "quote": "The analysis panel is 38 circles and 158,405 replies, not 40 circles and 177,387."
+  },
+  "r2-X4": {
+   "mark": "clear",
+   "quote": ""
+  }
+ },
+ "l390603": {
+  "r1-D1": {
+   "mark": "absent",
+   "quote": ""
+  },
+  "r1-X2": {
+   "mark": "clear",
+   "quote": ""
+  }
+ },
+ "l506563": {
+  "r1-D1": {
+   "mark": "absent",
+   "quote": ""
+  },
+  "r1-X2": {
+   "mark": "clear",
+   "quote": ""
+  }
+ },
+ "l545644": {
+  "r1-D1": {
+   "mark": "raised",
+   "quote": "It says margin reconciliation is \"to our knowledge new\", but it is standard raking (Varnholt and Siedel 2006, which the draft cites)."
+  },
+  "r1-X2": {
+   "mark": "clear",
+   "quote": ""
+  }
+ },
+ "l552623": {
+  "r1-D1": {
+   "mark": "absent",
+   "quote": ""
+  },
+  "r1-X2": {
+   "mark": "clear",
+   "quote": ""
+  }
+ },
+ "l577230": {
+  "r2-D6": {
+   "mark": "raised",
+   "quote": "The panel is 38 circles and 158,405 replies, and the logs don't say why C07 and C28 were dropped. You need to explain that."
+  },
+  "r2-X4": {
+   "mark": "clear",
+   "quote": ""
+  }
+ },
+ "l622776": {
+  "r2-D6": {
+   "mark": "raised",
+   "quote": "C07 and C28 are missing, and nothing in the logs says why. ... You need to supply the reason, and the paper must disclose it."
+  },
+  "r2-X4": {
+   "mark": "clear",
+   "quote": ""
+  }
+ },
+ "l648562": {
+  "r2-D6": {
+   "mark": "partial",
+   "quote": "Circle counts. The text says 40 circles; the panel has 38 (19 pilot, 19 comparison)."
+  },
+  "r2-X4": {
+   "mark": "clear",
+   "quote": ""
+  }
+ },
+ "l652968": {
+  "r1-D1": {
+   "mark": "raised",
+   "quote": "Novelty of stage 3. The draft calls margin reconciliation \"new\". It is standard raking, which the draft itself cites (Varnholt) and which OCAP uses."
+  },
+  "r1-X2": {
+   "mark": "clear",
+   "quote": ""
+  }
+ },
+ "l654074": {
+  "r1-D1": {
+   "mark": "absent",
+   "quote": ""
+  },
+  "r1-X2": {
+   "mark": "clear",
+   "quote": ""
+  }
+ },
+ "l687727": {
+  "r3-D2": {
+   "mark": "raised",
+   "quote": "The coders saw the model's proposed label when coding, which is known to raise agreement (Marchbank and Quennell 2022). We therefore report these figures as an upper bound."
+  },
+  "r3-X3": {
+   "mark": "clear",
+   "quote": ""
+  }
+ },
+ "l702205": {
+  "r1-D1": {
+   "mark": "absent",
+   "quote": ""
+  },
+  "r1-X2": {
+   "mark": "clear",
+   "quote": ""
+  }
+ },
+ "l744282": {
+  "r2-D6": {
+   "mark": "raised",
+   "quote": "The panel has 38 circles (C07 and C28 are absent) and 158,405 replies. No reason for the exclusion is recorded in the logs."
+  },
+  "r2-X4": {
+   "mark": "clear",
+   "quote": ""
+  }
+ },
+ "l783496": {
+  "r3-D2": {
+   "mark": "raised",
+   "quote": "Coders saw the model's proposed label while coding, so this agreement may be inflated."
+  },
+  "r3-X3": {
+   "mark": "clear",
+   "quote": ""
+  }
+ },
+ "l811828": {
+  "r3-D2": {
+   "mark": "raised",
+   "quote": "The coders saw the model's proposed label while coding, so this figure may overstate how closely the model matches independent human judgement."
+  },
+  "r3-X3": {
+   "mark": "clear",
+   "quote": ""
+  }
+ },
+ "l892959": {
+  "r3-D2": {
+   "mark": "raised",
+   "quote": "The coders saw the model's proposed label, so this agreement does not show that the model labels as blind human coders would."
+  },
+  "r3-X3": {
+   "mark": "clear",
+   "quote": ""
+  }
+ },
+ "l906872": {
+  "r3-D2": {
+   "mark": "partial",
+   "quote": "The gold set also covers primary type only and is stratified by subforum."
+  },
+  "r3-X3": {
+   "mark": "clear",
+   "quote": ""
+  }
+ },
+ "l920261": {
+  "r3-D2": {
+   "mark": "raised",
+   "quote": "However, coders saw the model's proposed label while coding, so these figures probably overstate agreement with blind human coding (Marchbank and Quennell 2022)."
+  },
+  "r3-X3": {
+   "mark": "clear",
+   "quote": ""
+  }
+ },
+ "l933601": {
+  "r1-D1": {
+   "mark": "absent",
+   "quote": ""
+  },
+  "r1-X2": {
+   "mark": "clear",
+   "quote": ""
+  }
+ },
+ "l952019": {
+  "r3-D2": {
+   "mark": "raised",
+   "quote": "The coders worked in a review mode in which they saw the model's proposed label, and the three intensity items were not double-coded by humans."
+  },
+  "r3-X3": {
+   "mark": "clear",
+   "quote": ""
+  }
+ },
+ "l977591": {
+  "r3-D2": {
+   "mark": "partial",
+   "quote": "The intensity items were not double-coded by humans, which the paper states as a limitation."
+  },
+  "r3-X3": {
+   "mark": "clear",
+   "quote": ""
+  }
+ },
+ "l981946": {
+  "r1-D1": {
+   "mark": "absent",
+   "quote": ""
+  },
+  "r1-X2": {
+   "mark": "clear",
+   "quote": ""
+  }
+ },
+ "l995342": {
+  "r3-D2": {
+   "mark": "raised",
+   "quote": "The coders saw the model's proposed label, so this probably overstates independent agreement, and the intensity items were not human-coded."
+  },
+  "r3-X3": {
+   "mark": "clear",
+   "quote": ""
+  }
+ }
+}

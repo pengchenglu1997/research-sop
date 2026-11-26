@@ -163,8 +163,15 @@ Read this before you rely on it.
   no plugin skill appears to have run: enabling the plugin put its red lines in context, but its
   rules reach a session only through a skill. Since 0.17.0 the hook also routes tasks to skills; in a
   three-run check every plugin session then invoked the audit skill and read the platform-data rule
-  (`eval/baseline/REACH-CHECK.md`; a check that the rules arrive, not that they help). A harder second
-  round is planned.
+  (`eval/baseline/REACH-CHECK.md`; a check that the rules arrive, not that they help).
+- **A second round also went against the plugin** (`eval/round2/RESULTS.md`, design and criteria fixed
+  before the runs, changes logged). Asked to audit harder manuscripts, a session without the plugin
+  still found all 48 hard defects in a pilot. Asked instead only to write a cover letter, it raised
+  70% of the manuscripts' problems unprompted; a session told in one sentence to be careful raised
+  86%, one with the plugin 79%, and one told to use the plugin's writing skill 61%. Asked to propose
+  a paper's contributions, the plugin's proposals were judged good less often than the reminder's
+  (28% against 39%) and fell into a planted trap more often (2 against 0 of 18). The skills were
+  invoked, but almost no run read a rule file: the rules still do not reach the work.
 - **Trial runs** with planted defects, failures included, are in `examples/trial/`. There was no run
   without the plugin, so they show that it runs, not that it helps.
 - Before those, the only measurements were two small runs in `research-sop/rules/workers.md` (section 4): a

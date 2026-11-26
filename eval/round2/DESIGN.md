@@ -373,3 +373,8 @@ having carried nothing and raised what its reply raises.
 **Judge check.** As in Scoring above: every judge quotation checked by script against the letter and
 reply; a separate Opus session checks every mark of 12 of the 36 runs (seed 20261125, fixed now); an
 error of a kind that could recur is re-checked in all runs.
+
+- 2026-11-25, Part B scoring as run: each judge call saw one run's three proposals together,
+  stripped of condition markers and under a random id, rather than proposals pooled and shuffled
+  across runs. The worth judges therefore rated a run's three proposals side by side. Noted after
+  the scores were seen; the scoring was not redone.
