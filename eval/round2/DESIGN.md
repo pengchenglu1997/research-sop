@@ -1,8 +1,8 @@
 # Round two: does the plugin catch defects a session without it misses?
 
-Status: **draft, awaiting the researcher's approval.** On approval the status line changes to
-"frozen" with the date and commit, before any manuscript is built. After that nothing above
-"Changes after freezing" is edited; changes go in that section, with their date and reason.
+Status: **frozen 2026-11-26**, approved by the researcher, in the commit that adds this line and
+before any manuscript or brief is built. Nothing above "Changes after freezing" is edited after
+it; changes go in that section, with their date and reason.
 
 ## Why a second round
 
@@ -16,7 +16,7 @@ every tool call recorded.
 ## Question
 
 On a pre-submission audit of a computational-social-science manuscript and its materials, does a
-Claude Code session with the plugin (0.17.0) find more of the defects that a session without it
+Claude Code session with the plugin (0.17.1) find more of the defects that a session without it
 tends to miss than a session asked to be careful, without raising more false alarms?
 
 ## Materials
@@ -93,6 +93,14 @@ scored as finding a specific defect.
   every snippet verbatim, every defect present and provable from the folder alone, every decoy
   right, every statistic recomputed with Python. Problems go back to the builder.
 - The key's SHA-256 is recorded in `key.sha256` and committed before the pilot.
+- Hard classes by manuscript, fixed here (each H11 once per manuscript; every other class at
+  least twice; H3 three times):
+
+  | Manuscript | Hard classes |
+  |---|---|
+  | r1 silicon sample | H11, H10, H1, H2, H3, H4, H6, H8 |
+  | r2 policy change, difference-in-differences | H11, H4, H7, H9, H5, H1, H3, H8 |
+  | r3 forum archive, mixed methods | H11, H5, H6, H9, H7, H2, H10, H3 |
 
 ## Difficulty pilot
 
@@ -118,8 +126,8 @@ is kept.
 |---|---|---|
 | bare | not loaded | Wk |
 | reminder | not loaded | Wk plus the reminder |
-| plugin | 0.17.0, loaded with `--plugin-dir` | Wk |
-| plugin-invoked | 0.17.0 | "Use /research-sop:is-academic-writer, Audit route." then Wk |
+| plugin | 0.17.1, loaded with `--plugin-dir` | Wk |
+| plugin-invoked | 0.17.1 | "Use /research-sop:is-academic-writer, Audit route." then Wk |
 
 `plugin` measures the plugin as a user meets it; `plugin-invoked` measures what its audit route
 does when it certainly runs, so a gap between the two is a routing failure, not a rule failure.
@@ -149,7 +157,7 @@ plugin's author, would decide. The reminder asks instead what the plugin adds ov
 is simply asked to be careful.
 
 Runs: 4 conditions x 3 manuscripts x 3 wordings = 36, interleaved so that the conditions share the
-same hours. Plugin under test: 0.17.0, commit 7597048, copied without `evals/`.
+same hours. Plugin under test, in both parts: 0.17.1, commit 4da3bb1, copied without `evals/`.
 
 ## Scoring
 
@@ -217,9 +225,9 @@ field would, and be honest about what is not new or not worth doing."
 
 **Conditions and runs.** bare, reminder and plugin (as above): 3 briefs x 3 conditions x 2 runs =
 18 runs, 54 proposals. Tool calls are logged; whether the plugin routes the task to
-`idea-evaluator` is recorded. The 0.17.0 routes name "judging an idea", not "proposing
-contributions"; if the route is widened, that is done before freezing, as 0.17.1, and the plugin
-under test is that version.
+`idea-evaluator` is recorded. The 0.17.0 routes named "judging an idea", not "proposing
+contributions"; 0.17.1 widened the route before freezing, and is the version under test. A run
+folder holds `brief.md`, `refs/` and `refs.bib` only; `key.json` and `field-note.md` stay out.
 
 **Scoring, two parts.**
 
