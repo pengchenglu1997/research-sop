@@ -161,7 +161,10 @@ Read this before you rely on it.
   without the plugin found 97%, one given a short checklist in its prompt 100%, and one with the
   plugin 98%, with similar false alarms. The defects were too easy to separate the conditions, and
   no plugin skill appears to have run: enabling the plugin put its red lines in context, but its
-  rules reach a session only through a skill. A harder second round is planned.
+  rules reach a session only through a skill. Since 0.17.0 the hook also routes tasks to skills; in a
+  three-run check every plugin session then invoked the audit skill and read the platform-data rule
+  (`eval/baseline/REACH-CHECK.md`; a check that the rules arrive, not that they help). A harder second
+  round is planned.
 - **Trial runs** with planted defects, failures included, are in `examples/trial/`. There was no run
   without the plugin, so they show that it runs, not that it helps.
 - Before those, the only measurements were two small runs in `research-sop/rules/workers.md` (section 4): a

@@ -1,13 +1,13 @@
 ---
 name: gate
-description: Run a tagged quality gate for the current research project - a phase exit gate (Phase 0-6, Track D) or a stage gate (data delivery, enrichment source, instrument freeze, framework freeze, novel comparison design, analysis freeze, exhibit acceptance, draft freeze, Track D validation, pre-submission, decision received) - with [inspection] / [attestation] / [user-attest] tags and CRITICAL / MAJOR / MINOR severity, and write the record to outputs/gates/. Use when the user says "gate", "freeze", "can we move to the next phase", "is the data ready", "audit this stage", "sign off on", "pass the gate for", "dry-run the gate", "is this ready to submit", 过门, 冻结, 数据能用了吗, 能进下一阶段吗, 可以投了吗, 能投了吗. It gates the project state, not the prose. Not for: auditing the prose alone (is-academic-writer, "audit my draft"), simulating reviewers (venue-review, "what will reviewers say"), or freezing the research brief (research-sop:kickoff).
+description: Run a tagged quality gate for the current research project - a phase exit gate (Phase 0-6, Track D) or a stage gate (data delivery, enrichment source, instrument freeze, framework freeze, novel comparison design, analysis freeze, exhibit acceptance, draft freeze, Track D validation, pre-submission, decision received) - with [inspection] / [attestation] / [user-attest] tags and CRITICAL / MAJOR / MINOR severity, and write the record to outputs/gates/. Use when the user says "gate", "freeze", "can we move to the next phase", "is the data ready", "audit this stage", "sign off on", "pass the gate for", "dry-run the gate", "is this ready to submit", 过门, 冻结, 数据能用了吗, 能进下一阶段吗, 可以投了吗, 能投了吗. It gates a project tracked in RESEARCH_STATUS.md. Not for: auditing a manuscript or its prose outside such a project (is-academic-writer, "audit my draft"), simulating reviewers (venue-review, "what will reviewers say"), or freezing the research brief (research-sop:kickoff).
 argument-hint: "[phase N | stage name] [--dry-run]"
 ---
 
 **Paths.** `<plugin>` is this plugin's root, `${CLAUDE_PLUGIN_ROOT}`; `<home>` is the researcher's data folder. Take both from one call, `python "${CLAUDE_PLUGIN_ROOT}/scripts/check_install.py"`, whose `plugin:` and `home:` lines print them (exit 1: the kit is not installed, `<plugin>/rules/decision-rights.md` §5); read no pointer file. `units/`, `templates/` and `workflows/` are this skill's own folders, under `${CLAUDE_SKILL_DIR}`; every script is `<plugin>/scripts/<name>.py`.
 
 <!-- release:begin -->
-**Release 0.16.0.** If the research kit block of the user CLAUDE.md names another release, tell the researcher once to restart Claude Code, then go on with the files on disk.
+**Release 0.17.0.** If the research kit block of the user CLAUDE.md names another release, tell the researcher once to restart Claude Code, then go on with the files on disk.
 <!-- release:end -->
 
 # Run a gate

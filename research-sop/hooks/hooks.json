@@ -1,5 +1,5 @@
 {
-  "description": "Puts the red lines of rules/red-lines.md into each session's context (scripts/session_start.py).",
+  "description": "Puts the red lines of rules/red-lines.md and the routes of hooks/session-routes.md into each session's context (scripts/session_start.py).",
   "hooks": {
     "SessionStart": [
       {

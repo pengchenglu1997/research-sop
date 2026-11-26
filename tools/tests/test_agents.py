@@ -1,4 +1,4 @@
-"""The plugin's class agents match rules/workers.json, and its SessionStart hook prints the red lines."""
+"""The plugin's class agents match rules/workers.json, and its SessionStart hook prints the red lines and routes."""
 import json
 import os
 import pathlib
@@ -39,6 +39,21 @@ class SessionStartHook(unittest.TestCase):
         self.assertIn("# Red lines (every project, always in force)", ctx)
         self.assertIn("\n10. ", ctx)
         self.assertNotIn("~/.claude/research-kit", ctx)
+        self.assertIn("# research-sop routes", ctx)
+        self.assertNotIn("<plugin>/", ctx)
+
+    def test_routes_name_real_skills_and_files(self):
+        text = (PLUGIN / "hooks/session-routes.md").read_text(encoding="utf-8")
+        routes = re.search(r"```markdown\n(.*?)\n```", text, re.S).group(1)
+        skills = set(re.findall(r"research-sop:([a-z-]+)", routes))
+        self.assertTrue(skills)
+        for s in skills:
+            with self.subTest(skill=s):
+                self.assertTrue((PLUGIN / "skills" / s / "SKILL.md").exists())
+        for f in re.findall(r"<plugin>/([\w/.-]+\.md)", routes):
+            with self.subTest(file=f):
+                self.assertTrue((PLUGIN / f).exists())
+        self.assertLess(len(routes), 2000, "the routes are read at the start of every session: keep them short")
 
 
 if __name__ == "__main__":

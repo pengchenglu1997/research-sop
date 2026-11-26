@@ -1,5 +1,17 @@
 # Changelog
 
+## 0.17.0
+
+- The SessionStart hook also prints a short route list (`hooks/session-routes.md`): which skill a task
+  goes to, and which rule to read whenever platform data or a language-model instrument is involved.
+  In the baseline (`eval/baseline/RESULTS.md`) no plugin session invoked a skill, though the skills
+  were listed; a logged rerun confirmed it.
+- `is-academic-writer` and `gate` no longer point a pre-submission audit at each other: an audit of a
+  manuscript and its materials is `is-academic-writer`'s Audit route; `gate` needs a project tracked
+  in `RESEARCH_STATUS.md`.
+- The Audit route reads `rules/platform-data.md` and `rules/instrument-calibration.md` when the paper
+  uses them, and runs `verify_quotes.py` when quoted sources are at hand.
+
 ## 0.16.0
 
 - The plugin carries a SessionStart hook (`hooks/hooks.json`, `scripts/session_start.py`) that puts the
