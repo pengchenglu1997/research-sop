@@ -21,4 +21,5 @@ is N/A with the paradigm as its reason.
 - [inspection] *qual* positionality statement: the researcher's relation to the participants and the setting, and what the design does about it (MAJOR)
 - [inspection] validity threats listed with a mitigation each (MAJOR)
 - [user-attest] IRB status, the participant protections planned (`<plugin>/rules/preregistration.md` §2, Human participants) and budget sign-off where relevant (MAJOR)
+- [user-attest] platform data: the before-collection answers recorded (terms clause and date, fields collected, the communities in the data, the space's norms, the review board's answer) and the model-API check made before the first call (`<plugin>/rules/platform-data.md` §1-2); N/A with no platform data (MAJOR)
 - [inspection] design checked against the venue profile's design floor and typical scale: each under-shoot and over-shoot listed and decided, with the reason for any scale above typical in one sentence. a venue still "uncalibrated" fails this row (`<plugin>/rules/venue-calibration.md`) (MAJOR)

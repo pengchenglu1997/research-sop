@@ -48,7 +48,7 @@ Job: The doable filters D1-D6: a tested data path, the venue's design floor at t
 - **D4, capability and window.** `capacity.md`.
 - **D5, ethics and access.** IRB for any human-subject arm (the lead time is unknown until
   asked), platform terms, redistribution of what is collected, and the population the harm
-  or benefit falls on. At a data-paper venue with an open-licence requirement,
+  or benefit falls on (`<plugin>/rules/platform-data.md` §1). At a data-paper venue with an open-licence requirement,
   D5 includes a grantability check before the build: for every field the deposit would
   publish, can the author grant the venue's licence under the source's terms of use? Read
   the terms at distillation and record the clause; where the venue's calibration set has no

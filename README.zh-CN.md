@@ -39,6 +39,24 @@ python research-sop/scripts/verify_quotes.py --text src=examples/demo/source.txt
 
 可选：接 Zotero 和 Obsidian。插件不带 MCP 服务器；怎么连 Zotero、怎么建一个能用 Obsidian 打开的文献库，见 `docs/zotero-obsidian.md`。
 
+## 更新和卸载
+
+Claude Code 只在版本号变了时才更新插件，这里每次发布都会升版本。在命令行里：
+
+```
+claude plugin marketplace update research-sop
+claude plugin update research-sop@research-sop
+```
+
+然后重启 Claude Code。卸载：
+
+```
+claude plugin uninstall research-sop@research-sop
+claude plugin marketplace remove research-sop
+```
+
+卸载不动你的数据：`research-home` 文件夹、建过的文献库，以及指针文件 `~/.claude/research-home` 和 `~/.claude/library-root`，要删请自己删。运行过 `tools/install.py` 的，要手动从 `~/.claude/settings.json` 删掉它加的 hook，从 `~/.claude/CLAUDE.md` 删掉它加的两段，或者用它在旁边留的备份（`settings.json.pre-kit-<日期>`、`CLAUDE.md.bak-kit-install`）还原。
+
 ## 九个技能
 
 | 技能 | 什么时候用 |

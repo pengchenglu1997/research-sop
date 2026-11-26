@@ -91,6 +91,29 @@ two guard hooks in `~/.claude/settings.json` and adds the red lines to `~/.claud
 so every session carries them even when no skill is loaded. It saves a backup of each file
 first; read `--dry-run` before you run it.
 
+## Update and uninstall
+
+Claude Code updates a plugin only when its version number changes; every release here bumps it.
+In a shell:
+
+```
+claude plugin marketplace update research-sop
+claude plugin update research-sop@research-sop
+```
+
+Restart Claude Code afterwards. To remove the plugin:
+
+```
+claude plugin uninstall research-sop@research-sop
+claude plugin marketplace remove research-sop
+```
+
+Uninstalling leaves your data alone: the `research-home` folder, a literature library if you made
+one, and their pointer files `~/.claude/research-home` and `~/.claude/library-root`. Delete them
+yourself if you want them gone. If you ran `tools/install.py`, remove its hook from
+`~/.claude/settings.json` and its two blocks from `~/.claude/CLAUDE.md` by hand, or restore the
+backups it made next to them (`settings.json.pre-kit-<date>`, `CLAUDE.md.bak-kit-install`).
+
 ## What is in it
 
 | Skill | Use it when |
@@ -116,7 +139,7 @@ small model, or a large one, and why).
 |---|---|
 | An LLM labels your text data | `rules/instrument-calibration.md`: a human gold set, an "exam the exam" step, a cheapest-model pilot, iteration against gold before a freeze, a stimulus-leak audit, and a calibration report the paper can cite |
 | The model is the thing you measure | the same file, section 8, and a rule that a comparison must be a real comparison |
-| Platform or archive data | `rules/identification-and-access.md`: record what access you had, and what each access tier lets you claim |
+| Platform or archive data | `rules/identification-and-access.md`: record what access you had, and what each access tier lets you claim; `rules/platform-data.md`: terms, quotation, deletions, sending posts to a model API, what is released |
 | A claim about a population from a convenience source | the idea audit's flaw catalogue (F1-F10) and the gate that stops a claim the design cannot carry |
 | Numbers in the draft | `check_numbers.py` (draft against results file), `check_stats.py` (recomputed p, GRIM), `number_sentences.py` |
 | Citations | `verify_quotes.py` and `cite_keys.py`; the rule that a title or DOI licenses nothing without the opened text |
@@ -146,7 +169,8 @@ Read this before you rely on it.
 
 **Help wanted:** a seeded-defect evaluation (plant fabricated citations, unsupported numbers,
 overclaims and patched-downstream failures in public manuscripts; compare a bare session, this
-kit and a neighbour); a user in another field; platform-data ethics rules. Open an issue.
+kit and a neighbour); a user in another field; a review of the platform-data rules by someone who
+works with an ethics board. Open an issue.
 
 ## Licence and lineage
 

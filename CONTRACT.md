@@ -227,6 +227,7 @@ step (`<home>/records/kit-reports/`).
 | R-PANELSTOP | `research-sop/rules/writing.md` §3 | `A simulated panel is a critique` |
 | R-DEVIATION | `research-sop/rules/preregistration.md` §5 | `A requested analysis the plan excludes is the researcher's call` |
 | R-SPINE | `research-sop/rules/spine-and-logic-chain.md` §0 | `^## 0\. The contribution spine` |
+| R-PLATFORM | `research-sop/rules/platform-data.md` | `"Public" says who could see a post` |
 | R-LATEFILTER | `research-sop/rules/writing.md` §3 | `The last rounds before a deadline admit three kinds of edit` |
 | R-ONECLAIM | `research-sop/skills/is-academic-writer/units/section-title-abstract.md` | `Findings serve one claim\.` |
 | R-NUMLOAD | `research-sop/rules/writing.md` §2, "Number load" | `Number load\.` |

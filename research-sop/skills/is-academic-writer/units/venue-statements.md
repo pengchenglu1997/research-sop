@@ -35,7 +35,7 @@ venue's wording where it prescribes one:
   and how it was judged fair for the participants' location; the protections for any
   vulnerable group; for crowd work, the quality checks and how excluded workers were
   treated and paid; and for quoted public posts, how a quotation was kept from being
-  searched back to its author (paraphrase, consent, or omission). The full list planned at
+  searched back to its author (paraphrase, consent, or omission; `<plugin>/rules/platform-data.md` §3). The full list planned at
   Phase 2 is `<plugin>/rules/preregistration.md` §2, Human participants.
 - **Conflicts of interest**: including an editor at the venue who is a co-author or
   advisor.

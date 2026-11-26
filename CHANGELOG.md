@@ -1,5 +1,13 @@
 # Changelog
 
+## 0.15.2
+
+- New rule file `rules/platform-data.md` (R-PLATFORM): terms read and recorded, minimal collection,
+  the communities in the data, sending posts to a hosted model API, deletions, quotation, small
+  cells, what is released. A Phase 2 `[user-attest]` row and a Phase 6 `[inspection]` row check it.
+- README: update and uninstall. SECURITY: `init_library.py` and MCP servers you add.
+- CI runs macOS and Python 3.10 as well, on newer action versions. `CITATION.cff`, a PR template.
+
 ## 0.15.1
 
 - `init_library.py` and an empty library template; `verify_quotes.py --ledger` reads a PDF itself
