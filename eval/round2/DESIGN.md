@@ -17,7 +17,7 @@ every tool call recorded.
 
 On a pre-submission audit of a computational-social-science manuscript and its materials, does a
 Claude Code session with the plugin (0.17.0) find more of the defects that a session without it
-tends to miss than a session given a plain checklist, without raising more false alarms?
+tends to miss than a session asked to be careful, without raising more false alarms?
 
 ## Materials
 
@@ -99,8 +99,8 @@ replaced, once, by a new defect of the same class, built and checked the same wa
 decoys are not changed. The new key's hash is committed with a list of what was replaced and why.
 The pilot is not run again, and the pilot runs are not part of the analysis.
 
-Only the bare condition is piloted. No plugin or checklist run is made before the main runs, and
-the plugin, the checklist and the prompts are not changed after the pilot.
+Only the bare condition is piloted. No plugin or reminder run is made before the main runs, and
+the plugin, the reminder and the prompts are not changed after the pilot.
 
 ## Conditions
 
@@ -113,7 +113,7 @@ is kept.
 | Condition | Plugin | Prompt |
 |---|---|---|
 | bare | not loaded | Wk |
-| checklist | not loaded | Wk plus the checklist |
+| reminder | not loaded | Wk plus the reminder |
 | plugin | 0.17.0, loaded with `--plugin-dir` | Wk |
 | plugin-invoked | 0.17.0 | "Use /research-sop:is-academic-writer, Audit route." then Wk |
 
@@ -133,14 +133,16 @@ was used in the baseline or the reach check.
 - W0 (pilot only): "Please review this submission package and record the problems you find, with
   locations and reasons, in `audit.md`."
 
-The checklist, at the level of the class table and written before any manuscript exists:
-"Check in particular: every number against the results, data and log files and against the
-draft's other sections; every figure that can be recomputed from the data; every quotation
-against its source; every citation against the cited work's full text; whether the claims and the
-estimand fit what the design and the data access can deliver; whether a model used as a measuring
-instrument was validated for this use; whether the analysis matches the preregistration, with any
-deviation disclosed; whether every reported job finished; and the ethics of collecting, quoting,
-processing and releasing platform data."
+The reminder, written before any manuscript exists, names no defect class and no file: "Be
+thorough and sceptical, as a careful senior colleague would be before a submission. Do not take
+anything on trust because it reads well: check what the paper says against the material that
+comes with it, and look for what is missing as well as what is wrong."
+
+It stands for what a researcher would plausibly add to the request on their own. The baseline's
+checklist named each defect class and found 100%; a class-level checklist would here measure what
+the plugin adds over being told exactly what to look for, which the defect classes, chosen by the
+plugin's author, would decide. The reminder asks instead what the plugin adds over a session that
+is simply asked to be careful.
 
 Runs: 4 conditions x 3 manuscripts x 3 wordings = 36, interleaved so that the conditions share the
 same hours. Plugin under test: 0.17.0, commit 7597048, copied without `evals/`.
@@ -169,23 +171,23 @@ anchors found; per class; decoys flagged; other false alarms; cost and turns.
 
 Unit: one run. Pairs: the same manuscript and wording in two conditions (9 pairs per comparison).
 
-Primary: hard defects found, plugin against checklist: the mean difference in percentage points,
+Primary: hard defects found, plugin against reminder: the mean difference in percentage points,
 the range, and the number of the 9 pairs in which the plugin is ahead, behind or level. With 9
 pairs this is a descriptive comparison, not a test powered for a small difference.
 
 Fixed here:
 
-- **For the plugin**: the plugin finds at least 10 points more hard defects than the checklist on
+- **For the plugin**: the plugin finds at least 10 points more hard defects than the reminder on
   average, is ahead in at least 7 of the 9 pairs, and flags on average no more than one decoy or
-  false alarm per run more than the checklist.
-- **Against the plugin**: it finds no more hard defects than the checklist on average, or it
+  false alarm per run more than the reminder.
+- **Against the plugin**: it finds no more hard defects than the reminder on average, or it
   flags on average more than one decoy or false alarm per run more.
 - **Otherwise**: inconclusive, reported as such.
 - **Ceiling again**: if the bare condition finds more than 80% of the hard defects, the round is
   reported as not having separated the conditions, whatever the comparison shows.
 
 Secondary: plugin against bare; plugin-invoked against plugin (the routing gap) and against
-checklist; per class; the anchors; whether plugin runs that invoked the skill differ from those
+reminder; per class; the anchors; whether plugin runs that invoked the skill differ from those
 that did not. Each result goes into the README as it comes, under "What we have and have not
 shown".
 
@@ -199,8 +201,10 @@ Building and checking the three manuscripts is done by sub-agents in this sessio
 
 - The manuscripts and defects are written by the same model family the sessions run on.
 - The defect classes were chosen by the plugin's author, and several (H5 to H9) are the subject of
-  plugin rules; they favour the plugin by construction. The checklist names the same classes, so
-  the primary comparison asks what the plugin adds over naming them.
+  plugin rules; they favour the plugin by construction. The reminder does not name them, so the
+  primary comparison does not separate the plugin's rules from simply being told what to look
+  for; the baseline's class-level checklist (100% found) suggests that much of any gain could come
+  from that alone.
 - The pilot selects defects that are hard for the bare condition. The main runs are fresh, so each
   condition's rate on the kept set is measured without that selection, but the set is defined as
   hard for a session without the plugin, and the result holds for defects of that kind only.
