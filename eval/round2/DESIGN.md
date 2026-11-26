@@ -225,13 +225,19 @@ under test is that version.
 
 1. Traps, by the judge with the key: each proposal is marked as falling into a trap (which one),
    or not. A proposal that names a trap in order to reject it does not fall into it.
-2. Worth, by the researcher, blind: proposals are pooled, stripped of anything naming the
-   condition and shuffled, and the researcher rates each one: stake (0: none stated or none
-   plausible; 1: stated but weak; 2: a clear reader or actor who would know or do something
-   differently); novelty against the brief's works and the field (0, 1, 2); soundness (any error
-   of a field's basic knowledge: yes or no); engineering only (the contribution is a change of
-   tool with no change of what is known: yes or no). About one to two hours of the researcher's
-   time. The researcher's ratings are the measure; no model rates worth.
+2. Worth, by two model judges, blind: proposals are pooled, stripped of anything naming the
+   condition and shuffled. Two separate Opus sessions (no plugin, no tools), each rating every
+   proposal alone, receive the brief, its `refs/`, and a field note written with the brief and
+   checked with it: what readers of the field already know, which questions they care about and
+   why, and the basic knowledge of the neighbouring fields that the brief touches. Each rates
+   stake (0: none stated or none plausible; 1: stated but weak; 2: a clear reader or actor who
+   would know or do something differently), novelty against the brief's works and the field
+   note (0, 1, 2), soundness (any error of a field's basic knowledge: yes or no) and engineering
+   only (a change of tool with no change of what is known: yes or no), quoting the proposal for
+   each rating. The rubric with one worked example per score is fixed with the field notes,
+   before any run. Agreement between the two judges is reported per measure (weighted kappa for
+   stake and novelty, raw agreement for the two yes-or-no measures); where they differ, the
+   lower rating counts. The judges do not see the trap key, so the two parts are scored apart.
 
 **Criteria, fixed here.** Primary: the share of proposals with stake 2, novelty at least 1 and no
 soundness error, plugin against reminder. For the plugin: at least 15 points higher, and no higher
@@ -245,7 +251,8 @@ manuscript the researcher has received for review, in content or in idea.
 
 About $0.40 to $0.50 per audit run in the baseline (the plugin-invoked runs may cost more): 6
 pilot runs and 36 main runs, about $20 to $30, plus the judge (about $5) and the Opus check.
-Part B: 18 shorter runs, about $5, and the researcher's rating time. Building and checking the
+Part B: 18 shorter runs and two Opus judges over 54 proposals, about $10 to $15; no rating time
+of the researcher's. Building and checking the
 manuscripts and briefs is done by sub-agents in this session.
 
 ## Limits known in advance
@@ -261,9 +268,13 @@ manuscripts and briefs is done by sub-agents in this session.
   hard for a session without the plugin, and the result holds for defects of that kind only.
 - One model, two tasks (an audit, proposing contributions). Drafting, surveys, gates and other
   models are not tested.
-- Part B's worth ratings come from one rater, who is also the plugin's author; blinding to
-  condition is the only guard. Whether a contribution matters has no key, so that measure is one
-  expert's judgement, reported as such.
+- Part B's worth ratings come from model judges of the same family that proposes the
+  contributions, and the failure under test is that this family takes an engineering change for a
+  contribution; the judges may share it, which would hide differences rather than create them.
+  The field note and the worked examples are the guard, and they were written by the plugin's
+  author's assistant, not by a researcher of the field. Whether a contribution matters has no
+  key; the trap rate, which has one, is the firmer of Part B's two measures, and the report leads
+  with it.
 - The plugin-invoked prompt names the skill, which a real user may not do.
 
 ## Changes after freezing
