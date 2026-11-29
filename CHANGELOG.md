@@ -1,6 +1,6 @@
 # Changelog
 
-## Unreleased (branch s-activation)
+## 0.19.0
 
 Activation, stage S2 of `docs/reviews/2026-11-27-architecture.md`, moved before S1 at the
 researcher's choice (2026-11-29). The cause: on requests that do not name their task, 0.18.0
