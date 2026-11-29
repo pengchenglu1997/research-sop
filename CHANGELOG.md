@@ -27,6 +27,15 @@ Behaviour once a skill starts is not measured yet.
   release, highlights, a post, a lay or funder summary, a talk abstract). It starts with hard rule
   11's evidence pass. Its description covers a cover letter to an editor, not a job-application
   letter, and a finished draft's novelty.
+- **A progress report on the project goes to `next`, for any reader, a funder included; a summary
+  of the paper's findings goes to `is-academic-writer`.** Before, both claimed a progress note to a
+  funder. `next/units/brief.md` gains the funder reader. Measured in research-sop-bench
+  `results/2026-11-29-progress-report-1c92e05.md`:
+  - progress reports to a funder started `next` in 11 of 12 runs (0 of 12 before);
+  - findings summaries still started the writer in 12 of 12;
+  - no near miss of either skill started it.
+- Benchmark v3 relabelled two decision-letter cases from `gate` to the writer, as the kit routes
+  them; gate is at 10 of 12 held-out runs in a tracked project (`results/2026-11-29-gate-v3.md`).
 
 ## 0.18.0
 
