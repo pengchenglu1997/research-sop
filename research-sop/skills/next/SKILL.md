@@ -1,6 +1,14 @@
 ---
 name: next
-description: Guided next step for the current research project - reads RESEARCH_STATUS.md and the SOP, confirms the phase, reconciles the status file against what is actually on disk, routes to the right module through its route table, executes the next actions that need no decision of the researcher's and lists those that do, and writes a short brief for an advisor, a collaborator, or an editor. Use when the user asks "what's next", "where are we", "brief", 下一步, 现在到哪了, 到哪一步了, 写个brief, wants a status check, resumes work after a break, asks which skill to use now, asks for a Phase 1–4 module (literature intake, filing papers into Reference/; a preregistration, 帮我写预注册; calibrating a labeler or instrument, 校准标注器; an exhibit gauntlet), or needs a one-page brief for an advisor, collaborator, or editor. Informal reconciliation only; to formally pass a phase or stage use research-sop:gate.
+description: >-
+  Use in a project tracked in RESEARCH_STATUS.md whenever the researcher picks the work back up or
+  asks what to do: where things stand, what is next, what to do today, a progress brief or report
+  on the project for an advisor, collaborator, editor or funder, which open tasks the assistant can do alone, which skill to use
+  now. Reads the status file and the SOP, reconciles them against what is on disk, does the next
+  actions that need no decision and lists those that do. Also runs the Phase 1-4 modules: literature
+  intake into Reference/, a preregistration, calibrating a labeler or instrument, the exhibit
+  gauntlet. Triggers: "what's next", "where are we", "catch me up", "write a brief", 下一步, 现在到哪了,
+  今天做什么, 写个brief, 帮我写预注册, 校准标注器.
 ---
 
 **Paths.** `<plugin>` is this plugin's root, `${CLAUDE_PLUGIN_ROOT}`; `<home>` is the researcher's data folder. Take both from one call, `python "${CLAUDE_PLUGIN_ROOT}/scripts/check_install.py"`, whose `plugin:` and `home:` lines print them (exit 1: the kit is not installed, `<plugin>/rules/decision-rights.md` §5); read no pointer file. `units/`, `templates/` and `workflows/` are this skill's own folders, under `${CLAUDE_SKILL_DIR}`; every script is `<plugin>/scripts/<name>.py`.
@@ -61,7 +69,7 @@ in context; a bare name is a file under `units/`. Scripts are run as
 
 | Task | The user says | Units, in order | Scripts |
 |---|---|---|---|
-| Next step | "what's next", "where are we", 下一步, 现在到哪了, 到哪一步了; a status check; work resumed after a break; which skill to use now | `read-and-reconcile.md`, `next-actions.md`; researcher profile §Portfolio (the review date and the windows) and the open questions (`python "<plugin>/scripts/check_status.py" --questions --project .`); when the status file's checklist names an older plugin version, the current phase's unit under `<plugin>/rules/sop/`; the next unit of work is routed by the rows below | `check_install.py`, `<plugin>/scripts/check_status.py` (the paper state, then `--questions`) |
+| Next step | "what's next", "where are we", 下一步, 现在到哪了, 到哪一步了; a status check; work resumed after a break; which skill to use now, "catch me up", 今天做什么 | `read-and-reconcile.md`, `next-actions.md`; researcher profile §Portfolio (the review date and the windows) and the open questions (`python "<plugin>/scripts/check_status.py" --questions --project .`); when the status file's checklist names an older plugin version, the current phase's unit under `<plugin>/rules/sop/`; the next unit of work is routed by the rows below | `check_install.py`, `<plugin>/scripts/check_status.py` (the paper state, then `--questions`) |
 | Define (Phase 0) | a problem map, a raw idea, distilling a topic, the idea audit, the insight card, freezing the brief | invoke `idea-evaluator` (its Distill a topic and Evaluate an idea rows); a venue without a topic-and-design pass invokes `venue-review` calibrate mode (`<plugin>/rules/venue-calibration.md`); with `<plugin>/rules/idea-audit.md`, `<plugin>/rules/insight-card.md` and `<plugin>/rules/spine-and-logic-chain.md` §0; freezing the brief is the researcher's (`<plugin>/rules/decision-rights.md` H1, D-BRIEF) | |
 | Literature intake (Phase 1) | literature intake, filing papers into Reference/; a survey | `<plugin>/rules/reference-library.md`, `<plugin>/rules/literature-protocol.md`; for an anchor paper, `<plugin>/rules/identification-and-access.md`; a survey invokes `deep-research` | |
 | Design and preregistration (Phase 2) | a preregistration, 帮我写预注册 | `<plugin>/rules/preregistration.md` (a qualitative or mixed project adds its qualitative block), `<plugin>/rules/idea-audit.md`, `<plugin>/rules/identification-and-access.md` (when the design is borrowed from richer data than the project's own access), the venue profile's Topic and design bar | |
@@ -71,7 +79,7 @@ in context; a bare name is a file under `units/`. Scripts are run as
 | Submission and revision (Phase 6) | the formatting check, the package, the upload, reviews received | invoke `is-academic-writer` (its Venue check, Submission package and Respond to reviews rows), then `/research-sop:gate` pre-submission before the upload | `<plugin>/scripts/check_status.py` |
 | Data paper (Track D) | a dataset-as-contribution project; the compliance table, the release | `<plugin>/rules/sop/track-d.md`; invoke `venue-review` calibrate mode on the venue's published data essays and `is-academic-writer` (its Track D data paper row) | |
 | Decision letter | a decision letter, in the project or in the conversation | invoke `is-academic-writer` first (its Decision letter row, which runs the triage the day the letter arrives), then `/research-sop:retro` | `<plugin>/scripts/check_status.py` |
-| Brief | "brief", "advisor meeting", "what do I tell <name>", 写个brief; a one-page brief for an advisor, collaborator, or editor | `read-and-reconcile.md`, `brief.md` | |
+| Brief | "brief", "advisor meeting", "what do I tell <name>", 写个brief; a one-page brief for an advisor, collaborator, editor or funder, a progress report on the project, "write a brief" | `read-and-reconcile.md`, `brief.md` | |
 | Idea review | "idea review", "review the log", "what did I park"; the scheduled review date in researcher profile §Portfolio has passed | `idea-review.md` | |
 
 ## The report

@@ -1,5 +1,42 @@
 # Changelog
 
+## Unreleased (branch s-activation)
+
+Activation, stage S2 of `docs/reviews/2026-11-27-architecture.md`, moved before S1 at the
+researcher's choice (2026-11-29). The cause: on requests that do not name their task, 0.18.0
+started the right skill in 59% of runs, and gate and retro in none
+(research-sop-bench `results/2026-11-29-v1-implicit-baseline-0.18.0.md`).
+
+Measured (research-sop-bench `results/2026-11-29-activation-0.18.0-vs-ba027b8.md`, benchmark v2):
+- on 40 held-out requests the right skill starts in 92% of runs (78% before), 93% with stand-in
+  competitor skills (76% before);
+- named-task cases still start in 197 of 198 runs;
+- near misses stay at or under 2 of 30 per skill;
+- gate is weakest, at 9 of 15 held-out runs.
+
+Behaviour once a skill starts is not measured yet.
+
+- **The SessionStart routes are a task index.** Each task is named the way a researcher asks for
+  it (a press release, "can we lock the analysis", "remember this next time"). The index says to
+  invoke the skill even when the request names none and the task could be done directly. Budget
+  raised to 4,000 characters (`tools/tests/test_agents.py`).
+- **The nine descriptions lead with when to use the skill, in task words; the "Not for" lists are
+  gone.** `sop` says it is the research process, not a statement of purpose. New trigger phrases
+  are added to their route rows (`tools/build_routes.py --check`).
+- **`is-academic-writer` has a route for writing from the paper for another audience** (a press
+  release, highlights, a post, a lay or funder summary, a talk abstract). It starts with hard rule
+  11's evidence pass. Its description covers a cover letter to an editor, not a job-application
+  letter, and a finished draft's novelty.
+- **A progress report on the project goes to `next`, for any reader, a funder included; a summary
+  of the paper's findings goes to `is-academic-writer`.** Before, both claimed a progress note to a
+  funder. `next/units/brief.md` gains the funder reader. Measured in research-sop-bench
+  `results/2026-11-29-progress-report-1c92e05.md`:
+  - progress reports to a funder started `next` in 11 of 12 runs (0 of 12 before);
+  - findings summaries still started the writer in 12 of 12;
+  - no near miss of either skill started it.
+- Benchmark v3 relabelled two decision-letter cases from `gate` to the writer, as the kit routes
+  them; gate is at 10 of 12 held-out runs in a tracked project (`results/2026-11-29-gate-v3.md`).
+
 ## 0.18.0
 
 The three fixes `eval/round2/DIAGNOSIS.md` points to. Not yet tested: round two's materials were

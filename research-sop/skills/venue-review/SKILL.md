@@ -1,7 +1,14 @@
 ---
 name: venue-review
 description: >-
-  Simulates a venue's peer review of a manuscript, or calibrates a venue: an area chair fetches the reviewer form, builds a calibration set from the venue's recent papers, runs independent reviewers on the anonymized manuscript, then writes meta-review, decision, venue bar table and triage table. Modes: desk (also fit of an existing draft), panel, single, rebuttal-sim, real (you are the reviewer), backtest, calibrate (builds or updates a venue profile). Triggers: 模拟评审, 假装审稿人, 预审, 投前评审, 会不会被拒稿, 这篇投X合适吗, 模拟评审准不准, 校准venue, 建venue profile, "simulate the review", "run the panel", "what will reviewers say", "act as reviewer 2", "would this get in at X", "desk reject check", "does this draft fit X", "calibrate <venue>", or a pasted manuscript plus venue name. Not for a conference session proposal, nor fit before a draft exists (idea-evaluator), nor whether a draft is ready to submit (research-sop:gate).
+  Use when the researcher wants an existing draft or abstract judged the way a venue's referees,
+  editor or programme committee would judge it: would it get in, would the editor send it out or
+  desk-reject it, what would reviewers say, play reviewer 2, be harsh. Also a simulated rebuttal, a
+  backtest of a simulated panel against real reviews, and calibrating a venue profile. An area chair
+  fetches the venue's review form, builds a calibration set from its recent papers, runs independent
+  reviewers on the anonymized manuscript, and writes the meta-review, decision and triage table.
+  Triggers: "simulate the review", "what will reviewers say", "would this get in at X", "act as
+  reviewer 2", "desk reject check", "calibrate <venue>", 模拟评审, 假装审稿人, 会不会被拒稿, 这篇投X合适吗, 校准venue.
 ---
 
 **Paths.** `<plugin>` is this plugin's root, `${CLAUDE_PLUGIN_ROOT}`; `<home>` is the researcher's data folder; `<kit>` is the kit's source checkout, which this skill edits. Take all three from one call, `python "${CLAUDE_PLUGIN_ROOT}/scripts/check_install.py"`, whose `plugin:`, `home:` and `kit:` lines print them (exit 1: the kit is not installed, `<plugin>/rules/decision-rights.md` §5); read no pointer file. `units/`, `templates/` and `workflows/` are this skill's own folders, under `${CLAUDE_SKILL_DIR}`; every script is `<plugin>/scripts/<name>.py`.

@@ -53,7 +53,9 @@ class SessionStartHook(unittest.TestCase):
         for f in re.findall(r"<plugin>/([\w/.-]+\.md)", routes):
             with self.subTest(file=f):
                 self.assertTrue((PLUGIN / f).exists())
-        self.assertLess(len(routes), 2000, "the routes are read at the start of every session: keep them short")
+        # The always-on budget of docs/reviews/2026-11-27-architecture.md is about 8,000 characters with
+        # the red lines (4,456); the task index takes at most 4,000 of it.
+        self.assertLess(len(routes), 4000, "the routes are read at the start of every session: keep them short")
 
 
 if __name__ == "__main__":
