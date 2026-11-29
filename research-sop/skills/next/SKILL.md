@@ -2,8 +2,8 @@
 name: next
 description: >-
   Use in a project tracked in RESEARCH_STATUS.md whenever the researcher picks the work back up or
-  asks what to do: where things stand, what is next, what to do today, a progress brief for an
-  advisor, collaborator or editor, which open tasks the assistant can do alone, which skill to use
+  asks what to do: where things stand, what is next, what to do today, a progress brief or report
+  on the project for an advisor, collaborator, editor or funder, which open tasks the assistant can do alone, which skill to use
   now. Reads the status file and the SOP, reconciles them against what is on disk, does the next
   actions that need no decision and lists those that do. Also runs the Phase 1-4 modules: literature
   intake into Reference/, a preregistration, calibrating a labeler or instrument, the exhibit
@@ -79,7 +79,7 @@ in context; a bare name is a file under `units/`. Scripts are run as
 | Submission and revision (Phase 6) | the formatting check, the package, the upload, reviews received | invoke `is-academic-writer` (its Venue check, Submission package and Respond to reviews rows), then `/research-sop:gate` pre-submission before the upload | `<plugin>/scripts/check_status.py` |
 | Data paper (Track D) | a dataset-as-contribution project; the compliance table, the release | `<plugin>/rules/sop/track-d.md`; invoke `venue-review` calibrate mode on the venue's published data essays and `is-academic-writer` (its Track D data paper row) | |
 | Decision letter | a decision letter, in the project or in the conversation | invoke `is-academic-writer` first (its Decision letter row, which runs the triage the day the letter arrives), then `/research-sop:retro` | `<plugin>/scripts/check_status.py` |
-| Brief | "brief", "advisor meeting", "what do I tell <name>", 写个brief; a one-page brief for an advisor, collaborator, or editor, "write a brief" | `read-and-reconcile.md`, `brief.md` | |
+| Brief | "brief", "advisor meeting", "what do I tell <name>", 写个brief; a one-page brief for an advisor, collaborator, editor or funder, a progress report on the project, "write a brief" | `read-and-reconcile.md`, `brief.md` | |
 | Idea review | "idea review", "review the log", "what did I park"; the scheduled review date in researcher profile §Portfolio has passed | `idea-review.md` | |
 
 ## The report
