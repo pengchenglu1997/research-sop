@@ -3,10 +3,11 @@ name: is-academic-writer
 description: >-
   Use for any text about or drawn from the researcher's own paper, whether or not it is called
   writing: drafting, rewording, shortening or translating a section, abstract, caption or paragraph; a
-  cover letter, highlights, a press release, a post or thread, a lay or funder summary, a talk
-  abstract; whether wording claims too much; citations, figures, venue format and length; a graded
-  audit of a manuscript and its materials; replies to referees and editors; what to do after a
-  decision letter; the submission package. It checks numbers and claims against the materials before
+  cover letter to an editor, highlights, a press release, a post or thread, a lay or funder summary, a
+  talk abstract; whether wording claims too much; whether a finished draft's contribution is novel
+  enough; citations, figures, venue format and length; a graded audit of a manuscript and its
+  materials; replies to referees and editors; what to do after a decision letter; the submission
+  package. Not for job-application letters or other text that is not about a paper. It checks numbers and claims against the materials before
   it writes. Fields: IS, information science, computational social science, digital humanities,
   ML/NLP. Triggers: "help me write", "polish this", "rewrite this paragraph", "cut it to the page
   limit", "does this overclaim", "audit my draft", "check the manuscript", "reply to R2", "we got
