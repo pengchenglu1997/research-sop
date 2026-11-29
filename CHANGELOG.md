@@ -1,5 +1,23 @@
 # Changelog
 
+## Unreleased (branch s-activation)
+
+Activation, stage S2 of `docs/reviews/2026-11-27-architecture.md`, moved before S1 at the
+researcher's choice (2026-11-29). The cause: on requests that do not name their task, 0.18.0
+started the right skill in 59% of runs, and gate and retro in none
+(research-sop-bench `results/2026-11-29-v1-implicit-baseline-0.18.0.md`). Not yet measured.
+
+- **The SessionStart routes are a task index.** Each task is named the way a researcher asks for
+  it (a press release, "can we lock the analysis", "remember this next time"). The index says to
+  invoke the skill even when the request names none and the task could be done directly. Budget
+  raised to 4,000 characters (`tools/tests/test_agents.py`).
+- **The nine descriptions lead with when to use the skill, in task words; the "Not for" lists are
+  gone.** `sop` says it is the research process, not a statement of purpose. New trigger phrases
+  are added to their route rows (`tools/build_routes.py --check`).
+- **`is-academic-writer` has a route for writing from the paper for another audience** (a press
+  release, highlights, a post, a lay or funder summary, a talk abstract). It starts with hard rule
+  11's evidence pass.
+
 ## 0.18.0
 
 The three fixes `eval/round2/DIAGNOSIS.md` points to. Not yet tested: round two's materials were
