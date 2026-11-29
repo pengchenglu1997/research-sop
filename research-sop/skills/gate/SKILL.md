@@ -1,6 +1,14 @@
 ---
 name: gate
-description: Run a tagged quality gate for the current research project - a phase exit gate (Phase 0-6, Track D) or a stage gate (data delivery, enrichment source, instrument freeze, framework freeze, novel comparison design, analysis freeze, exhibit acceptance, draft freeze, Track D validation, pre-submission, decision received) - with [inspection] / [attestation] / [user-attest] tags and CRITICAL / MAJOR / MINOR severity, and write the record to outputs/gates/. Use when the user says "gate", "freeze", "can we move to the next phase", "is the data ready", "audit this stage", "sign off on", "pass the gate for", "dry-run the gate", "is this ready to submit", 过门, 冻结, 数据能用了吗, 能进下一阶段吗, 可以投了吗, 能投了吗. It gates a project tracked in RESEARCH_STATUS.md. Not for: auditing a manuscript or its prose outside such a project (is-academic-writer, "audit my draft"), simulating reviewers (venue-review, "what will reviewers say"), or freezing the research brief (research-sop:kickoff).
+description: >-
+  Use in a project tracked in RESEARCH_STATUS.md whenever the researcher asks whether a stage is
+  really finished or ready to move on: the data delivery is usable, the coding scheme or instrument is
+  ready, the design or analysis can be locked, a version can go to the advisor or be submitted, the
+  next phase can start. Runs the phase or stage gate with tagged checks ([inspection], [attestation],
+  [user-attest]) and CRITICAL / MAJOR / MINOR severity, and writes the record to outputs/gates/.
+  Triggers: "can we start the analysis", "is the data ready", "can we lock it", "is this the final
+  version", "is this ready to submit", "can we move to the next phase", "freeze", "gate", 数据能用了吗,
+  能开始分析了吗, 能进下一阶段吗, 可以投了吗, 过门, 冻结.
 argument-hint: "[phase N | stage name] [--dry-run]"
 ---
 
@@ -64,7 +72,7 @@ for the severity words; the Phase 0, 2, 5, 6 and Track D gates read the venue pr
 
 | Task | The user says | Units, in order | Scripts |
 |---|---|---|---|
-| Phase or stage gate | "gate", "freeze", "can we move to the next phase", "is the data ready", "audit this stage", "sign off on", "pass the gate for", 过门, 冻结, 数据能用了吗, 能进下一阶段吗 | `identify-gate.md`, `collect-and-check.md`; at a freeze gate (framework freeze, instrument freeze, analysis freeze = Phase 4 exit, draft freeze) `freeze-review.md`; then `verdict-and-record.md` | `check_install.py`, `<plugin>/scripts/check_status.py` |
+| Phase or stage gate | "gate", "freeze", "can we move to the next phase", "is the data ready", "audit this stage", "sign off on", "pass the gate for", 过门, 冻结, 数据能用了吗, 能进下一阶段吗, "can we start the analysis", "can we lock it", "is this the final version", 能开始分析了吗 | `identify-gate.md`, `collect-and-check.md`; at a freeze gate (framework freeze, instrument freeze, analysis freeze = Phase 4 exit, draft freeze) `freeze-review.md`; then `verdict-and-record.md` | `check_install.py`, `<plugin>/scripts/check_status.py` |
 | Dry run | "dry-run the gate", "preview", `--dry-run` | as the Phase or stage gate row; nothing is written but the open questions | |
 | Whole-project audit | "audit the whole project", `full` | as the Phase or stage gate row, every phase gate in order plus Track D, one record | `<plugin>/scripts/check_status.py` |
 | Pre-submission | "is this ready to submit", 可以投了吗, 能投了吗 | invoke `is-academic-writer` for its audit and venue check (its Audit or rev2 and Venue check rows), then `venue-review` desk, then panel (its Desk screen and Panel rows); then the Phase or stage gate row, the panel's findings among the evidence | `<plugin>/scripts/check_status.py` |

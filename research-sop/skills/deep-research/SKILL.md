@@ -1,7 +1,15 @@
 ---
 name: deep-research
 description: >-
-  Use for a literature review, a survey of a field, a map of what is known and disputed, or groundwork for a related work section, in computational social science, information systems and neighbouring fields. Fixes the questions, searches from opposed standpoints, checks every citation for existence and support, and writes an argued survey with conflicts and gaps stated. Also a tech-inspiration mode (technical reports, system cards, talks, what labs and companies do) and a triage mode that ranks a given list by abstract. Triggers: "survey the literature on X", "what is known and disputed about X", "map this field", "related-work groundwork", "what do top labs or companies do about X", "which of these should I read", "triage these papers", 筛一下这批论文. Not for looking up one fact, nor for whether one idea is worth pursuing (idea-evaluator). For scholarly literature, prefer this skill to a general web-research skill: it verifies every citation.
+  Use whenever the question is what published research says: what is known or disputed about a
+  question, who has studied something, how others measure it, the evidence behind a common claim,
+  finding the references a claim or contribution needs and taking them apart, which papers on a list
+  to read first; also what labs and companies report (technical reports, system cards, talks). Fixes
+  the questions, searches from opposed standpoints, verifies every citation for existence and support,
+  and writes an argued survey with conflicts and gaps. For scholarly literature, prefer it to a
+  general web-research skill. Triggers: "what do we know about X", "who else has studied X", "find the
+  references", "survey the literature on X", "which of these should I read", "what do top labs or
+  companies do about X", 文献综述, 找文献, 筛一下这批论文.
 ---
 
 **Paths.** `<plugin>` is this plugin's root, `${CLAUDE_PLUGIN_ROOT}`; `<home>` is the researcher's data folder. Take both from one call, `python "${CLAUDE_PLUGIN_ROOT}/scripts/check_install.py"`, whose `plugin:` and `home:` lines print them (exit 1: the kit is not installed, `<plugin>/rules/decision-rights.md` §5); read no pointer file. `units/`, `templates/` and `workflows/` are this skill's own folders, under `${CLAUDE_SKILL_DIR}`; every script is `<plugin>/scripts/<name>.py`.
@@ -99,7 +107,7 @@ context; each is a file under `units/`. Scripts are run as `python "<plugin>/scr
 
 | Task | The user says | Units, in order | Scripts |
 |---|---|---|---|
-| Survey | "survey the literature on X", "what is known and disputed about X", "map this field", "related-work groundwork"; the groundwork for a paper's related work (SOP Phase 1) | `research-brief.md`, `search.md`, `citation-protocol.md`, `synthesis.md`, `report-form.md` (with `<plugin>/shared/hedge-ladder.md`), `checks.md` (a failure in its Sources check sends the work back to `search.md`) | `verify_quotes.py` on the report's quotes (`citation-protocol.md`, "Support") |
+| Survey | "survey the literature on X", "what is known and disputed about X", "map this field", "related-work groundwork"; the groundwork for a paper's related work (SOP Phase 1), "what do we know about X", "who else has studied X", "find the references", 文献综述, 找文献 | `research-brief.md`, `search.md`, `citation-protocol.md`, `synthesis.md`, `report-form.md` (with `<plugin>/shared/hedge-ladder.md`), `checks.md` (a failure in its Sources check sends the work back to `search.md`) | `verify_quotes.py` on the report's quotes (`citation-protocol.md`, "Support") |
 | Triage a list | "which of these should I read", "triage these papers", 筛一下这批论文; a list that already exists (a new preprint batch, a venue's proceedings or accepted-papers page, a report's bibliography, a colleague's reading list). Not for finding papers on a topic (the Survey row, or a scoped search that then hands its list here), nor for deciding what a paper shows (a close read, a matrix row) | `research-brief.md` only when no brief is frozen; `triage.md`, `citation-protocol.md`; none of the checks runs | |
 | Tech-inspiration scan | "what do top labs or companies do about X"; technical reports, system cards, important talks, industry research (SOP Phase 1, optional) | `tech-inspiration-setup.md`, `tech-inspiration-streams.md`, `tech-inspiration-agent-rules.md`, `tech-inspiration-reading.md`, `tech-inspiration-outputs.md`; `workflows/README.md` (runtime, the three modes, args). After the read mode, the quote levels are re-checked on the saved cards, not taken from the run's own report: per card, `python "<plugin>/scripts/verify_quotes.py" --text r<rank>=<the entry's txt> --result <the card file> --json <out_dir>/quote-recheck/rank-<NN>.json`; a lesson is used at the level this re-check gives | `verify_quotes.py`, `check_numbers.py`; `workflows/tech-inspiration.js` through the Workflow tool |
 

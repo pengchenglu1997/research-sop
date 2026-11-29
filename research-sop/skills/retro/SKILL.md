@@ -1,6 +1,13 @@
 ---
 name: retro
-description: Retrospective that improves the SOP itself - after a milestone, gate, submission, decision letter, or a painful lesson, run a self-adversarial pass, extract what worked and what failed, then fold the lessons back into the shared research SOP with a changelog entry. This is the iteration engine of the SOP. Use when the user says "retro", "lesson learned", "add this to my SOP", "we should never do that again", 复盘, 教训, 记一下教训, 加进SOP, 改SOP, or after any gate verdict of FAIL. Every edit to the SOP goes through this skill; to only read it use research-sop:sop.
+description: >-
+  Use whenever the researcher wants a lesson kept so the way of working changes: something went wrong
+  (a desk rejection, lost weeks, a broken pipeline) or went right, "remember this next time", "so it
+  doesn't happen again", what should change in how we work or in the kit; also after a milestone, a
+  submission, a decision letter or a failed gate. Runs a self-adversarial pass, extracts what worked
+  and what failed, and folds the lessons into the research SOP with a changelog entry; every edit to
+  the SOP goes through it. Triggers: "retro", "lesson learned", "remember this for next time", "add
+  this to my SOP", "we should never do that again", 复盘, 教训, 记一下教训, 下次注意, 加进SOP, 改SOP.
 argument-hint: [milestone or lesson, optional]
 ---
 
@@ -51,7 +58,7 @@ context; each is a file under `units/`.
 
 | Task | The user says | Units, in order | Scripts |
 |---|---|---|---|
-| Retro | "retro", "lesson learned", "add this to my SOP", "we should never do that again", 复盘, 教训, 记一下教训, 加进SOP, 改SOP; after a milestone, gate, submission, decision letter or a painful lesson; after any gate verdict of FAIL | `read-and-reflect.md`, `grade-and-route-lessons.md` (with the collision check), `pilot-a-rule.md` (its pilots for each CRITICAL assistant-side lesson; its concession rules always), `change-the-sop.md`; with `<plugin>/rules/sop/README.md`, `<plugin>/rules/sop/cross-cutting.md`, the unit of each phase the lessons touch, `<plugin>/rules/severity-tags.md` and `<kit>/CONTRACT.md` §5 | `check_install.py`, `<kit>/tools/check_portability.py`, `<kit>/tools/check_rules.py`, `<kit>/tools/pilots/README.md`, `<kit>/tools/release.py` |
+| Retro | "retro", "lesson learned", "add this to my SOP", "we should never do that again", 复盘, 教训, 记一下教训, 加进SOP, 改SOP; after a milestone, gate, submission, decision letter or a painful lesson; after any gate verdict of FAIL, "remember this for next time", 下次注意 | `read-and-reflect.md`, `grade-and-route-lessons.md` (with the collision check), `pilot-a-rule.md` (its pilots for each CRITICAL assistant-side lesson; its concession rules always), `change-the-sop.md`; with `<plugin>/rules/sop/README.md`, `<plugin>/rules/sop/cross-cutting.md`, the unit of each phase the lessons touch, `<plugin>/rules/severity-tags.md` and `<kit>/CONTRACT.md` §5 | `check_install.py`, `<kit>/tools/check_portability.py`, `<kit>/tools/check_rules.py`, `<kit>/tools/pilots/README.md`, `<kit>/tools/release.py` |
 
 ## The report
 

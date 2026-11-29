@@ -1,6 +1,13 @@
 ---
 name: kickoff
-description: Instantiate the research SOP for a project - freezes the research brief (RQs, angle, reader, contribution type), records the idea-audit verdict as an early gate, checks capacity against the venue timeline, and creates RESEARCH_STATUS.md in the project directory. Use when the user starts a new research project, says "new paper", "let's start tracking this", 新项目, 新开一篇, 开始跟踪这个项目, or wants to bring an existing project under SOP tracking. When the idea itself is still in question, run idea-evaluator first; this skill starts the tracking. A project that already has RESEARCH_STATUS.md continues with research-sop:next.
+description: >-
+  Use when the researcher starts a new study or wants a project tracked: a new paper, a side project
+  turned into a proper study, a collaboration that needs its research questions and record set up.
+  Freezes the research brief (questions, angle, reader, contribution type), records the idea-audit
+  verdict as an early gate, checks capacity against the venue timeline, and creates
+  RESEARCH_STATUS.md. When the idea itself is in question, idea-evaluator runs first; a project that
+  already has RESEARCH_STATUS.md continues with next. Triggers: "new paper", "set this up so we can
+  track it", "let's start tracking this", "make this a proper study", 新项目, 新开一篇, 开始跟踪这个项目, 立项.
 argument-hint: [project-name]
 ---
 
@@ -69,7 +76,7 @@ context; each is a file under `units/`.
 
 | Task | The user says | Units, in order | Scripts |
 |---|---|---|---|
-| Kick off a project | "new paper", "let's start tracking this", 新项目, 新开一篇, 开始跟踪这个项目; an existing project brought under SOP tracking | `interview.md`, `map-and-distill.md`, which invokes `idea-evaluator` for the distillation (its Distill a topic row, with that skill's hard rules; the logged path ends kickoff here) and, for a venue without a topic-and-design pass, `venue-review` calibrate mode; then `brief-audit-capacity.md` (a CRITICAL flaw stops here until the researcher decides: decision-rights H1, D-BRIEF), `create-status-file.md`; with `<plugin>/rules/idea-audit.md`, `<plugin>/rules/spine-and-logic-chain.md` (its §0, the spine sketch), `<plugin>/rules/literature-protocol.md` (its §1, the venue fetch), the unit of the phase the project enters under `<plugin>/rules/sop/` (its checklist is copied), the venue profile if it exists; researcher profile §Portfolio, §Spine, §Own papers and §Methodological commitments, and the open questions (`python "<plugin>/scripts/check_status.py" --questions --project .`) | `check_install.py`, `<plugin>/scripts/check_status.py` |
+| Kick off a project | "new paper", "let's start tracking this", 新项目, 新开一篇, 开始跟踪这个项目; an existing project brought under SOP tracking, "set this up so we can track it", "make this a proper study", 立项 | `interview.md`, `map-and-distill.md`, which invokes `idea-evaluator` for the distillation (its Distill a topic row, with that skill's hard rules; the logged path ends kickoff here) and, for a venue without a topic-and-design pass, `venue-review` calibrate mode; then `brief-audit-capacity.md` (a CRITICAL flaw stops here until the researcher decides: decision-rights H1, D-BRIEF), `create-status-file.md`; with `<plugin>/rules/idea-audit.md`, `<plugin>/rules/spine-and-logic-chain.md` (its §0, the spine sketch), `<plugin>/rules/literature-protocol.md` (its §1, the venue fetch), the unit of the phase the project enters under `<plugin>/rules/sop/` (its checklist is copied), the venue profile if it exists; researcher profile §Portfolio, §Spine, §Own papers and §Methodological commitments, and the open questions (`python "<plugin>/scripts/check_status.py" --questions --project .`) | `check_install.py`, `<plugin>/scripts/check_status.py` |
 
 ## The report
 

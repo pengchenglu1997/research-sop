@@ -1,6 +1,10 @@
 ---
 name: sop
-description: View or consult the user's research SOP for IS / data-analysis / digital-humanities projects. Use when the user asks about their research process, what a phase's checklist contains, "what does my SOP say", 我的SOP, 流程清单, 第N阶段要做什么. Read-only reference - to change the SOP use research-sop:retro, to route or act on a live project use research-sop:next, and to formally pass a phase or stage use research-sop:gate.
+description: >-
+  Use to read the researcher's research SOP (the research process, not a statement of purpose): what
+  the process is, what a phase's checklist holds, what the SOP says about a step. Read-only; changing
+  the SOP is retro, acting on a live project is next. Triggers: "what does my SOP say", "what's in
+  phase N", 我的SOP, 流程清单, 第N阶段要做什么.
 ---
 
 **Paths.** `<plugin>` is this plugin's root, `${CLAUDE_PLUGIN_ROOT}`; `<home>` is the researcher's data folder. Take both from one call, `python "${CLAUDE_PLUGIN_ROOT}/scripts/check_install.py"`, whose `plugin:` and `home:` lines print them (exit 1: the kit is not installed, `<plugin>/rules/decision-rights.md` §5); read no pointer file. `units/`, `templates/` and `workflows/` are this skill's own folders, under `${CLAUDE_SKILL_DIR}`; every script is `<plugin>/scripts/<name>.py`.
@@ -51,7 +55,7 @@ Read the units of the matching row whole, in the order given.
 
 | Task | The user says | Units, in order | Scripts |
 |---|---|---|---|
-| Consult the SOP | "what does my SOP say", 我的SOP, 流程清单, 第N阶段要做什么; their research process, what a phase's checklist contains, which skill for X | `answer-from-the-sop.md`; with the unit the question names under `<plugin>/rules/sop/` (no specific question: `<plugin>/rules/sop/README.md`) | `check_install.py` |
+| Consult the SOP | "what does my SOP say", 我的SOP, 流程清单, 第N阶段要做什么; their research process, what a phase's checklist contains, which skill for X, "what's in phase N" | `answer-from-the-sop.md`; with the unit the question names under `<plugin>/rules/sop/` (no specific question: `<plugin>/rules/sop/README.md`) | `check_install.py` |
 
 ## The report
 
