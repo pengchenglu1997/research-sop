@@ -774,7 +774,7 @@ def resolve_refs(kit: Path, files, lint_as: dict[Path, str] | None = None) -> li
 # <kit> is bound only in the skills that edit the kit's source (a retro's diff, a calibration
 # study's amendments); every other skill reads the plugin and the research-home and nothing else.
 KIT_SKILLS = ("retro", "venue-review")
-_PATHS_TAIL = ("(exit 1: the kit is not installed, `<plugin>/rules/decision-rights.md` §5); read no pointer file. "
+_PATHS_TAIL = ("(exit 1: no research-home, and the skill runs standalone, `<plugin>/rules/decision-rights.md` §5); read no pointer file. "
                "`units/`, `templates/` and `workflows/` are this skill's own folders, under `${CLAUDE_SKILL_DIR}`; "
                "every script is `<plugin>/scripts/<name>.py`.")
 PATHS_LINE = ("**Paths.** `<plugin>` is this plugin's root, `${CLAUDE_PLUGIN_ROOT}`; `<home>` is the researcher's data "

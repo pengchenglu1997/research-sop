@@ -6,7 +6,7 @@ Job: The status file and recent outputs; the phase settled from the evidence; on
    project's copy of the SOP's) and the most recent files in `outputs/` (audit records,
    notes, drafts) since the last weekly-log entry. If the log is stale by more than two weeks, say so first; the file is
    behind reality and reconciliation is the main job of this run. Run the install check
-   (`<plugin>/rules/decision-rights.md` §5, "The kit is not installed"). The paper homes are read where
+   (`<plugin>/rules/decision-rights.md` §5, "No research-home"). The paper homes are read where
    `<plugin>/rules/paper-state.md` puts them. If the project's status file (the main checkout's, in that layout) has no `## Project profile` block (it predates the
    template in `<plugin>/shared/status-template.md`) or the block lacks fields, add
    the block, apply each field's default (decision-rights D-PROFILEFIELD; D-HOURS, D-ACCESS,

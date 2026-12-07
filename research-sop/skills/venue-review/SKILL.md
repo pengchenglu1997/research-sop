@@ -11,7 +11,7 @@ description: >-
   reviewer 2", "desk reject check", "calibrate <venue>", 模拟评审, 假装审稿人, 会不会被拒稿, 这篇投X合适吗, 校准venue.
 ---
 
-**Paths.** `<plugin>` is this plugin's root, `${CLAUDE_PLUGIN_ROOT}`; `<home>` is the researcher's data folder; `<kit>` is the kit's source checkout, which this skill edits. Take all three from one call, `python "${CLAUDE_PLUGIN_ROOT}/scripts/check_install.py"`, whose `plugin:`, `home:` and `kit:` lines print them (exit 1: the kit is not installed, `<plugin>/rules/decision-rights.md` §5); read no pointer file. `units/`, `templates/` and `workflows/` are this skill's own folders, under `${CLAUDE_SKILL_DIR}`; every script is `<plugin>/scripts/<name>.py`.
+**Paths.** `<plugin>` is this plugin's root, `${CLAUDE_PLUGIN_ROOT}`; `<home>` is the researcher's data folder; `<kit>` is the kit's source checkout, which this skill edits. Take all three from one call, `python "${CLAUDE_PLUGIN_ROOT}/scripts/check_install.py"`, whose `plugin:`, `home:` and `kit:` lines print them (exit 1: no research-home, and the skill runs standalone, `<plugin>/rules/decision-rights.md` §5); read no pointer file. `units/`, `templates/` and `workflows/` are this skill's own folders, under `${CLAUDE_SKILL_DIR}`; every script is `<plugin>/scripts/<name>.py`.
 
 <!-- release:begin -->
 **Release 0.19.0.** If the research kit block of the user CLAUDE.md names another release, tell the researcher once to restart Claude Code, then go on with the files on disk.

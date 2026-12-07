@@ -135,11 +135,25 @@ decision log.
 - **Red lines** (`<plugin>/rules/red-lines.md`): the step is not taken.
 - **A failed gate row**: the gate fails (A5); the fix is upstream (red line 5).
 - **A failed check of a script**: the step that consumes it does not run (S1–S4).
-- **The kit is not installed**: `python "<plugin>/scripts/check_install.py"` exits 1 (no
-  research-home pointer, no research-home, or no researcher profile in it). The skill says the
-  kit is not installed and to run the command the script prints, and creates none of the
-  missing files itself. The SOP and the skill catalogue ship with the plugin and stay
-  readable.
+- **No research-home: the skill runs standalone.** `python "<plugin>/scripts/check_install.py"`
+  exits 1 (no research-home pointer, no research-home, or no researcher profile in it). This
+  is not a stop. Every skill does its task from the request and the working folder alone:
+  - a fact a profile, the preferences file or a venue profile would hold is "not on file" and
+    takes its default of §4 (D-LANG, D-SPINE, D-COMMITMENTS, D-OWNPAPERS, D-HOURS, D-ACCESS,
+    D-UNCALIBRATED and the others); none is asked for before the work, and none is guessed;
+  - nothing is created in or written to a research-home; a record a skill would file there
+    (an idea-log entry, a lesson, a venue-profile value) is given in the reply, and written
+    to the working folder only when the researcher asks;
+  - a skill that works on a tracked project and finds no `RESEARCH_STATUS.md` still answers
+    from the files the request names: `gate` runs its rows as a dry run and writes no gate
+    record; `next` reports what the folder holds and what a first step would be; `kickoff`
+    creates `RESEARCH_STATUS.md` in the working folder, which is project data, with every
+    profile-dependent field `pending`; `retro` drafts the lesson and its rule change in the
+    reply and applies nothing;
+  - the report says once, in one line under "Decided without you", that the skill ran
+    standalone and which defaults stood in, and gives the command the script prints for
+    keeping profiles and records. That line is never the first line of the reply and never
+    a "Needs you" item.
 - **An outside policy forbids the step** (a venue's rule against giving a manuscript under
   review to a model, a source's terms): the step is not taken, and the outcome says which
   policy.

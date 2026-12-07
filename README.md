@@ -64,8 +64,10 @@ Needs the Claude Code CLI, Python 3.10+ and git. Two steps inside Claude Code, o
 /plugin install research-sop@research-sop
 ```
 
-Then create your data folder once. The plugin tells you the exact command the first time you
-use a skill (`check_install.py` prints it); it looks like this:
+Every skill works straight away, each on its own: with no data folder it runs standalone, on
+the kit's defaults, and writes nothing outside your working folder. To keep a profile,
+preferences, an idea log and venue profiles across projects, create the data folder once. The
+plugin prints the exact command when a skill runs without one; it looks like this:
 
 ```
 python <plugin folder>/scripts/init_home.py --dry-run     # shows what it would create

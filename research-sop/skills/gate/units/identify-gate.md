@@ -3,7 +3,7 @@
 Job: Which gate runs and how: phase exit or stage gate, dry run, retroactive and full modes, Phase 0 first at a late gate, the retrofit check, worktree homes and a missing project profile.
 
 1. **Identify the gate and its mode.** First the install check
-   (`<plugin>/rules/decision-rights.md` §5, "The kit is not installed"). The record's `Rulers:` line needs the plugin version (in
+   (`<plugin>/rules/decision-rights.md` §5, "No research-home"). The record's `Rulers:` line needs the plugin version (in
    `<plugin>/.claude-plugin/plugin.json`). Then, from the argument or context: a phase exit or a
    stage gate. The checkable rows live in the gate's own file under `<plugin>/rules/gates/`; they expand the
    SOP's exit criteria into verifiable form; when the two differ, `<plugin>/rules/gates/common.md`

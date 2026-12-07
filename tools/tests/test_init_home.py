@@ -32,8 +32,11 @@ class InitHomeTest(unittest.TestCase):
         self._tmp.cleanup()
 
     def test_a_fresh_machine_becomes_installed(self):
-        code, _ = check_install_main(self.home)
+        code, out = check_install_main(self.home)
         self.assertEqual(code, 1)
+        # without a research-home a skill runs standalone: the script says so and still prints the plugin root
+        self.assertTrue(out.startswith("standalone: "), out)
+        self.assertIn("\nplugin: ", out)
         code, out = run(["--home", str(self.home)])
         self.assertEqual(code, 0, out)
         rh = self.home / "research-home"
