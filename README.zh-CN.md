@@ -34,7 +34,7 @@ python research-sop/scripts/verify_quotes.py --text src=examples/demo/source.txt
 /plugin install research-sop@research-sop
 ```
 
-然后运行一次 `python <插件目录>/scripts/init_home.py`，它建立你的数据目录，只写一行指针，不改设置，也不改 `CLAUDE.md`。先加 `--dry-run` 可以
+每个技能装好就能单独用：没有数据目录时按默认值运行，不往工作目录以外写任何东西。想跨项目保留个人档案、偏好、想法记录和 venue 档案，再运行一次 `python <插件目录>/scripts/init_home.py`，它建立你的数据目录，只写一行指针，不改设置，也不改 `CLAUDE.md`。先加 `--dry-run` 可以
 看它会做什么。再运行 `pip install pymupdf pypdf` 装脚本用到的包。之后在项目里用 `/research-sop:kickoff` 立项，用 `/research-sop:next` 看下一步。
 
 可选：接 Zotero 和 Obsidian。插件不带 MCP 服务器；怎么连 Zotero、怎么建一个能用 Obsidian 打开的文献库，见 `docs/zotero-obsidian.md`。

@@ -1,5 +1,30 @@
 # Changelog
 
+## 0.20.0
+
+Each skill runs alone. Until now every skill first ran `check_install.py`, and without a
+research-home six of the nine stopped and told the researcher to install the kit. The stop is
+replaced by standalone use (`research-sop/rules/decision-rights.md` §5, "No research-home"): the
+defaults of its §4 stand in for the profile facts, nothing is written to a research-home, a
+project skill answers from the files the request names, and the report says once that it ran
+standalone. `check_install.py` still exits 1 there; it now prints `standalone: ...` and the
+`plugin:` line.
+
+Measured (research-sop-bench `results/2026-12-07-standalone-probe.md`; a probe, not a suite: the
+prompts name their skill, three runs per skill on Sonnet, read by the developer and not judged
+blind):
+- of the 18 replies of idea-evaluator, venue-review, kickoff, next, gate and retro, 14 opened with
+  a stop on 0.19.0 and 1 does after the change;
+- is-academic-writer, deep-research and sop did their task before and after.
+
+Not shown: that standalone output is as good as output with a research-home; implicit triggering
+without a home. Known gap: venue-review wrote its record to the working folder unasked in 2 of 3
+runs.
+
+Also measured on 0.19.0, unchanged by this release (research-sop-bench, long-task scenario
+L3-kickoff, three runs per condition, Sonnet judge): the plugin met 6 of 6 `must` points, the bare
+model 0.5 of 6 and the one-sentence reminder 0 of 6; 0.18.0 met 3 of 6. One development scenario.
+
 ## 0.19.0
 
 Activation, stage S2 of `docs/reviews/2026-11-27-architecture.md`, moved before S1 at the
