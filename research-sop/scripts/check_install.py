@@ -9,9 +9,10 @@ session takes its paths from them instead of reading the pointer files:
   home: <the research-home>
   kit: <the kit's source checkout, from ~/.claude/kit-root, or "none">
   plugin: <this plugin's root, the folder this script ships in>
-Not installed, it prints one line:
-  not installed: <what is missing>; run python <this plugin>/scripts/init_home.py
-The rule it serves is <plugin>/rules/decision-rights.md §5 ("The kit is not installed").
+Not installed, it prints two lines, and a skill then runs standalone:
+  standalone: <what is missing>; no profile, preferences or records are on file. To keep them: python <this plugin>/scripts/init_home.py
+  plugin: <this plugin's root>
+The rule it serves is <plugin>/rules/decision-rights.md §5 ("No research-home").
 
 Usage: python check_install.py [--home DIR]   (DIR stands in for the user's home directory)
 Exit 0 when installed, 1 when not.
@@ -62,7 +63,9 @@ def main(argv: list[str] | None = None) -> int:
         pass
     missing, home = problem(args.home)
     if missing:
-        print(f"not installed: {missing}; run python \"{PLUGIN_ROOT.as_posix()}/scripts/init_home.py\"")
+        print(f"standalone: {missing}; no profile, preferences or records are on file. "
+              f"To keep them: python \"{PLUGIN_ROOT.as_posix()}/scripts/init_home.py\"")
+        print(f"plugin: {PLUGIN_ROOT.as_posix()}")
         return 1
     _, kit = _pointer(args.home, "kit-root")
     print("installed")

@@ -32,7 +32,7 @@ Paths in the skills are written from `<plugin>` (this folder as installed) and `
 | `is-academic-writer` | Writes, audits and defends paper prose, from blank page to camera-ready. |
 | `venue-review` | Simulates a venue's peer review; calibrates a venue. |
 
-Where each fact and record lives is `rules/data-homes.md`; a fact no file holds, a stop or a question follows `rules/decision-rights.md`, and a missing install is its §5, "The kit is not installed". Third-party modules some skills can read are not shipped (`vendor/README.md`).
+Where each fact and record lives is `rules/data-homes.md`; a fact no file holds, a stop or a question follows `rules/decision-rights.md`, and work without a research-home is its §5, "No research-home". Third-party modules some skills can read are not shipped (`vendor/README.md`).
 
 ## Install and enable
 

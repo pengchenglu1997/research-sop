@@ -6,7 +6,7 @@ Job: What is read, the gate rows ahead of the SOP settled, the three self-advers
    `RESEARCH_STATUS.md` when present (decision log, gate log, weekly log), the latest gate records in
    `outputs/gates/`, and any backtest, decision-triage or closure record in
    `outputs/reviews/` that names this retro as its destination. Run the install check
-   (`<plugin>/rules/decision-rights.md` §5, "The kit is not installed").
+   (`<plugin>/rules/decision-rights.md` §5, "No research-home").
 2. **Settle rows ahead of the SOP.** List the rows of the gate files `<plugin>/rules/gates/` marked
    [advisory], and any row with no SOP item behind it, and settle each as `common.md` §1 there says (an
    adoption is one pointer item or clause in the right phase, keeping its severity).

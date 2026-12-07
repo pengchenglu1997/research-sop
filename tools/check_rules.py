@@ -12,7 +12,7 @@ citation does not count. RUN = 10 was chosen against the tree of 2026-11-23 with
 every shared run of 10 or more words was read, and each was a restatement, which was removed
 at its source (a red line repeated in behaviour-rules, an insight-card rule repeated in SOP
 Phase 5, a spine field repeated in two gate rows, among others); the longest shared run left
-is 9 words, a citation that quotes a section title ("the kit is not installed"). The shortest
+is 9 words, a citation that quotes a section title ("no research-home"). The shortest
 home passage is 37 words, so every registered rule pasted into another file is caught
 (tools/tests/test_check_rules.py runs both bounds). A restatement in fewer than RUN identical
 words, or in other words, passes: the check catches copies, not paraphrases.
