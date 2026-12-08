@@ -1,5 +1,39 @@
 # Changelog
 
+## 0.20.2
+
+Seven lines added to the writer skill's router (`skills/is-academic-writer/SKILL.md`, after the
+polish exception): the materials are every file in the folder, not a sample of them. The session
+lists the folder, opens each file whole before writing (the codebook, the instrument and its
+consent text, every held reference, every quoted source, every data file, each log from its first
+line), and names in its reply any file it left unopened and why.
+
+Where it came from: the held-out run of 2026-12-08 (research-sop-bench
+`docs/heldout-run-plan-2026-12-08.md`, results in `results/2026-12-08-heldout-behaviour/`). On
+writing from a manuscript the kit was not ahead of a one-sentence reminder to check the materials:
+18 runs and 144 hard defects per condition, the reminder raised 97 and carried 13 into the text,
+release 0.20.1 raised 88.5 and carried 23. The run logs gave the reason: once the files that
+show a defect were open, every condition raised it about four times in five; the conditions
+differed in how much of the folder they opened (reminder 61% of files, 0.20.1 50%).
+
+This edit did not pass its gate, and is released on the researcher's decision. Its record
+(`materials/dev/round5/DESIGN.md`, `results/2026-12-07-improvement-trial-writer-skill.md`):
+- Gate, development selection split (4 manuscripts, 12 runs, 96 hard defects, Sonnet; score is
+  defects raised minus defects carried, over 96): unchanged kit, two sets, 86 raised and 2 carried
+  (+0.875), 76 and 4 (+0.750); pass mark above +0.9375. With the edit: 90 and 1 (+0.927),
+  rejected. A second set: 91 and 1 (+0.938); the mean of the two, +0.932, is below the mark, so
+  "not confirmed". Both sets are above both sets of the unchanged kit.
+- The former held-out manuscripts, run again with the edit after the held-out result was known
+  (a diagnostic, not a held-out result): 122 raised and 7 carried (+0.799) against 88.5 and 23
+  (+0.455); files opened 96% against 50%; 2 false alarms against 0.
+- Cost: about twice the tool calls per run (33.8 against 17.7) and longer runs (81 s against 52 s
+  there; timings are rough, the batches ran at different loads). A variant that also asked for
+  the reads to be sent together did not lower either, and was not taken.
+
+Not shown: any gain on material the edit has not been run on; the manuscripts above are all now
+seen, and a new held-out set is needed for that claim. Any other model. The defects in the former
+held-out manuscripts are realised much like those of the development set.
+
 ## 0.20.1
 
 One rule added to the idea skill's distill path (`skills/idea-evaluator/units/distill-path.md`,

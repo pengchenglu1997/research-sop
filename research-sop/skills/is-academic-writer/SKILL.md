@@ -133,6 +133,13 @@ guessed and never taken from another project's memory.
     cite. Tell the researcher first what does not hold, and do not carry it into the
     deliverable. An audit of this draft already on record serves, with its open items. Rule 1's
     polish exception still holds for an excerpt that comes without materials.
+    The materials are every file in the folder, not a sample of them: list the folder, then
+    open each file whole before writing, the codebook, the instrument and its consent text,
+    every held reference, every quoted source and every data file, and each log from its first
+    line, since a log's header records how the job was set up and its tail only whether it
+    ended. A file read by its name, its first lines or its last lines has not been checked.
+    In the reply, name any file left unopened and why, so the researcher sees what was not
+    checked.
 
 ## Scope settle (once, quietly)
 
