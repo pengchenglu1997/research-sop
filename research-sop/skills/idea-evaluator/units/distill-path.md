@@ -12,6 +12,15 @@ and say why each angle that looks obvious was dropped. With no researcher profil
 holds only the template, this is also D-LOGGEDPATH's first-project case. Nothing is written to the
 idea log unless the researcher asks.
 
+**Fewer than asked, never a filler.** Before writing the list, reread each candidate's
+stake rows and your own notes on it. A candidate you have marked as failing a check is not
+a contribution: a stake row MISSING or a design check that is not a plain yes, a premise it
+cannot stand without that is unverified, F9, or a novelty that is the tool, pipeline,
+measure or a method routine in another field. Put it under the dropped angles with its
+reason, or inside the method of a contribution it serves. If fewer candidates survive than
+the number asked for, propose only those, and say in one line that the materials support
+no more and what would add one. Calling a candidate "the weakest" does not license it.
+
 Read the priority ladder (with its valid-until date), the open execution windows and the
 next scheduled idea review from researcher profile §Portfolio. A fact no file holds follows
 `<plugin>/rules/decision-rights.md` §3: an expired or absent ladder is D-LADDER; an

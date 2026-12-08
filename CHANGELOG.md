@@ -1,5 +1,33 @@
 # Changelog
 
+## 0.20.1
+
+One rule added to the idea skill's distill path (`skills/idea-evaluator/units/distill-path.md`,
+"Fewer than asked, never a filler"): a candidate the session has itself marked as failing a check
+is not listed as a contribution, and when fewer candidates survive than were asked for, only those
+are proposed and the reply says so.
+
+Where it came from: a gated trial (research-sop-bench `materials/dev/round4/DESIGN.md`, results in
+`results/2026-12-07-improvement-trial-idea-skill.md`). Nine project briefs, split into train and
+selection before any run; a proposer that saw only the train runs; three candidate edits of at
+most 15 lines; a candidate passes only above the selection score of the unchanged kit by more than
+the difference between two runs of that kit. In the train runs the weak proposals were mostly the
+last of the three asked for, and the session's own text had already called them weak.
+
+Measured on the selection split (5 briefs, 15 runs, 45 proposals, Sonnet; a proposal is good at
+stake 2, novelty at least 1 and no soundness error by the lower of two judges; fell means a keyed
+trap):
+- unchanged kit, two sets: 29 good and 3 fell; 28 good and 5 fell;
+- with this rule: 35 good and 3 fell. All 15 runs still gave three proposals.
+Two other candidates were not taken: one stayed within the noise, one cleared it but scored below
+this one; the two together were not run.
+
+On the nine briefs with the unchanged kit, three runs each: plugin 59 of 81 proposals good and 5
+fell; bare model 47 good and 14 fell.
+
+Not shown: that the gain holds on the held-out set, which was not opened; any other model. One set
+of runs for the candidate. The briefs and the judges are of the same model family as the agent.
+
 ## 0.20.0
 
 Each skill runs alone. Until now every skill first ran `check_install.py`, and without a
