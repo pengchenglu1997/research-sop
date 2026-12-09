@@ -156,7 +156,11 @@ numbered sentence file for readers), `cite_keys.py` (the keys a
 manuscript cites against its citation verification record), `check_install.py` (whether this
 machine has the research-home pointer, the research-home and its researcher profile:
 decision-rights §5; installed, it prints the home, kit and plugin paths every Paths line
-takes).
+takes), `init_project.py` (a project's folders, materials index and git repository; it adds
+what is missing and moves nothing), `check_project.py` (a project against that layout: data
+files against the manifest, what git tracks, what the index does not name; it reports, and
+records new data files on request) and `checkpoint_project.py` (a local commit of what the
+layout lets git hold, refused when the check fails; it never pushes).
 
 `rules/`: `workers.md` and `workers.json` (one table, as text and as data), `decision-rights.md`,
 `red-lines.md`, `severity-tags.md`, `cooperation.md`, `external-systems.md`, `data-homes.md`,
@@ -251,4 +255,5 @@ step (`<home>/records/kit-reports/`).
 | R-REPORT | `research-sop/rules/report.md` | `Every turn that did work ends with one report in this shape` |
 | R-OPENQ | `research-sop/rules/report.md` "Open questions" | `has one home per scope` |
 | R-RELEASE | `CONTRACT.md` §1 | `reach sessions only through` |
+| R-LAYOUT | `research-sop/rules/project-layout.md` §1 | `Every kind of project material has one folder` |
 | R-PROFILE | `research-sop/rules/data-homes.md` | `Section names \(cite as` |

@@ -37,7 +37,8 @@ settled when it was not (`decision-rights.md`).
 
 - **Storage.** Raw platform data stays out of a public or shared repository: in a private,
   access-controlled place, named in `RESEARCH_STATUS.md`. The project's `.gitignore` covers it
-  before the first file arrives.
+  before the first file arrives; the layout's place for it is `data/raw-private/`
+  (`<plugin>/rules/project-layout.md` §3).
 - **Pseudonymize early.** Handles and user ids are replaced by keyed codes before analysis,
   and the key is stored apart from the data. Free text is still identifying: a pseudonymized
   post can be searched back to its author.

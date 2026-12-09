@@ -18,6 +18,13 @@ Job: RESEARCH_STATUS.md from the template with the profile, checklist, gate log 
    `<plugin>/rules/reference-library.md` §5, seeded with the rows of researcher profile §Own
    papers that share data or a question with this study and with the collaborators' work
    named in the interview.
-2. **Check the open questions parse.** Run `python "<plugin>/scripts/check_status.py" --questions --project .` on the
+2. **Give the project its layout.** Run `python "<plugin>/scripts/init_project.py" --project .`: it creates the
+   folders, the materials index and the git repository of `<plugin>/rules/project-layout.md`, adds only what is
+   missing and moves nothing. Write a line in `MATERIALS.md` for each item the interview brought in, and a row for
+   each folder the project already has that the index does not name.
+3. **Check the open questions parse.** Run `python "<plugin>/scripts/check_status.py" --questions --project .` on the
    written file. A `bad date` row is corrected now: its "Needed by" cell takes a date (YYYY-MM-DD) or "none". If the
    script could not run, the report says so.
+4. **Checkpoint.** When the preferences file says commits are made at checkpoints, run
+   `python "<plugin>/scripts/checkpoint_project.py" --project . --message "kickoff: <project>"`; otherwise the
+   report lists what is uncommitted (`<plugin>/rules/project-layout.md` §4).

@@ -22,7 +22,10 @@ Job: The silent integrity check, the verdict computed from the rows with the gov
    on, then order the rest by execution sequence, marking each as worth doing under any
    outcome or as dependent on a decision. More than about three CRITICALs in one gate means
    the phase is not the unit of failure — say what is.
-3. **Write the record** to `outputs/gates/YYYY-MM-DD_<gate-name>.md` (template in
+3. **Check the project's layout.** Run `python "<plugin>/scripts/check_project.py" --project .` when the project has a
+   `MATERIALS.md`. Its findings go into the record: a changed or missing data file under "Artifact notes", keyed by
+   the file; the rest under "Also noted". They are not graded (`<plugin>/rules/project-layout.md` §5).
+4. **Write the record** to `outputs/gates/YYYY-MM-DD_<gate-name>.md` (template in
    `<plugin>/rules/gates/common.md` §3, including the "Also noted" slot for state observed
    outside the rows: stale status file, secrets in tree, no version control). Append a row
    to the Gate log in `RESEARCH_STATUS.md`, adding the section if the file predates it
@@ -32,3 +35,7 @@ Job: The silent integrity check, the verdict computed from the rows with the gov
    `<home>/open-questions.md` when there is no status file), each row as
    `<plugin>/rules/report.md`, "Open questions" says, even by a dry run. A question that lives only inside
    a record the status file does not reference has not been asked: in a dry run, three such questions were still unanswered when the next gate ran two days later.
+5. **Checkpoint.** After the record and the status file are written, and not in a dry run: when the preferences file
+   says commits are made at checkpoints, run `python "<plugin>/scripts/checkpoint_project.py" --project . --message
+   "gate: <gate-name>, <verdict>"`; otherwise the report lists what is uncommitted
+   (`<plugin>/rules/project-layout.md` §4).

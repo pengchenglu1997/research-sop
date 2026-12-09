@@ -80,7 +80,7 @@ profiles and records; a git repository; never overwritten) and writes one pointe
 Python helpers the scripts use with `pip install pymupdf pypdf`. Then, in a research project:
 
 ```
-/research-sop:kickoff        # freeze a brief, record the idea audit, create RESEARCH_STATUS.md
+/research-sop:kickoff        # freeze a brief, record the idea audit, create RESEARCH_STATUS.md and the project's folders
 /research-sop:next           # where am I, what needs no decision from me, what does
 ```
 

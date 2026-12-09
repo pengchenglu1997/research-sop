@@ -100,6 +100,7 @@ happens to run on:
 | several papers of one project (calibration across drafts, a portfolio decision) | the project's main checkout, `outputs/` |
 | a rule change (the SOP, a gate row, a rule's home) | one entry in `<home>/records/sop-changelog.md`, with the date and the plugin version that ships it |
 | a workflow run's arguments | `<home>/records/workflow-args/<skill>/` |
+| a project's materials (notes, instruments, data, code, logs, drafts) | the folder `<plugin>/rules/project-layout.md` §1 gives that kind, named in the project's `MATERIALS.md` |
 | one paper (its reviews, decision, audits, panels) | that paper's home folder: its worktree, or its paper folder, under `outputs/` |
 
 A record that cannot be written to its home is written where the session is, for example

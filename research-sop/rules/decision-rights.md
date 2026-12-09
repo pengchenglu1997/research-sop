@@ -85,7 +85,7 @@ decision log.
 
 | Id | Question (what is missing or undecided) | Default, stated as a rule | Class |
 |---|---|---|---|
-| D-COMMIT | whether to commit or push | not done; the report lists what is uncommitted | H9 |
+| D-COMMIT | whether to commit or push | not done; the report lists what is uncommitted. A line in the preferences file that asks for commits at checkpoints is the researcher's word for those local commits (`<plugin>/rules/project-layout.md` §4), and for no push | H9 |
 | D-RELEASE | releasing the kit | not released: the change is committed only on the researcher's word (D-COMMIT) and released only on the researcher's word; that word covers the version commit `tools/release.py` makes. Nothing is pushed | H9 |
 | D-LANG | the language of chat, records and prose | the preferences file; absent a line there, chat in the language the researcher writes in, records and prose in English | A1 |
 | D-LADDER | the priority ladder is past its valid-until date, or absent | treat it as expired at the date already on file: nothing is cut or ranked by it, rank-dependent grades read "unranked", and later dated statements in the profile apply as written | H6 |

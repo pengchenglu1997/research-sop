@@ -96,7 +96,7 @@ class RunLengthOnTheRealTree(unittest.TestCase):
         self.assertEqual(p.returncode, 0, p.stdout)
 
     def test_every_rule_pasted_elsewhere_is_caught(self):
-        self.assertEqual(len(self.rows), 39)
+        self.assertEqual(len(self.rows), 40)
         files = [(rel, cr.paragraphs(rel, f)) for rel, f in cr.scanned_files(KIT, {})]
         self.assertEqual(cr.problems(KIT, self.rows, files), [])
         with tempfile.TemporaryDirectory() as d:
