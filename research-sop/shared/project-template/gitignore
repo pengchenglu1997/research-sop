@@ -1,0 +1,17 @@
+# Data as collected stays out of git; data/MANIFEST.tsv lists it with sizes and checksums.
+data/raw/
+data/raw-private/
+# Material that names people or must not leave this machine.
+materials/private/
+# Secrets and local settings.
+.env
+.env.*
+*.key
+*.pem
+.claude/settings.local.json
+# Editor, system and interpreter leftovers.
+.DS_Store
+Thumbs.db
+__pycache__/
+*.pyc
+.ipynb_checkpoints/

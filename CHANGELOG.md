@@ -1,5 +1,44 @@
 # Changelog
 
+## 0.21.0
+
+A research project gets a fixed layout, a materials index and version control
+(`research-sop/rules/project-layout.md`). Asked for by the researcher on 2026-12-08: a study
+gathers material for months, and until now only the kit's own records had a home (`outputs/`,
+`Reference/`).
+
+- **Layout.** One folder per kind of material: `materials/` (notes, clippings, working drafts),
+  `protocol/` (instruments, codebooks, prompts, consent), `data/raw/`, `data/raw-private/`,
+  `data/derived/`, `code/`, `logs/`, `paper/`, beside the existing `Reference/` and `outputs/`.
+  `MATERIALS.md` is the index: a row per folder, a dated line per item added.
+- **`scripts/init_project.py`** creates the folders, the index, a `.gitignore` and a git
+  repository. It adds what is missing and moves, renames and overwrites nothing; a folder already
+  inside a repository is not made a second one. Kickoff runs it.
+- **`scripts/check_project.py`** reports, and fails on: a file under `data/raw/` or
+  `data/raw-private/` that differs from `data/MANIFEST.tsv` (size and SHA-256) or has gone; a
+  file git tracks that must stay out; a tracked file over 50 MB. It notes what the index does not
+  name. The gate skill runs it and carries the findings in the record, ungraded.
+- **`scripts/checkpoint_project.py`** records new data files in the manifest and makes a local
+  commit of what git may hold. It refuses when the check fails and never pushes.
+- **When a checkpoint is made.** At kickoff and after each gate record, and only when the
+  preferences file asks for commits at checkpoints. The default is unchanged: commits when asked
+  (decision-rights D-COMMIT, which now names that preference line as the researcher's word for
+  these local commits).
+
+What it follows. Public project templates and guides were read first; they agree on keeping data
+as collected apart and unedited, on keeping code, data and outputs apart, and on keeping data
+mostly out of git. None of those read covers a preregistration, instruments and restricted
+platform data together. These readings are a search agent's report of the pages it opened; its
+quotations were not checked by script, so no source is cited here as saying a particular thing.
+
+Checked: 12 unit tests of the three scripts (creation, a second run, existing files kept, no
+nested repository, the manifest catching a change and a removal, ignored data left out of the
+commit, refusal on changed data); one trial on a scratch project by hand; the kit's lint, rule
+check and test suite.
+
+Not checked: whether a session at kickoff or at a gate does run these steps as the units now say;
+no run of either skill was made with the change. Projects that exist already are not migrated.
+
 ## 0.20.2
 
 Seven lines added to the writer skill's router (`skills/is-academic-writer/SKILL.md`, after the
