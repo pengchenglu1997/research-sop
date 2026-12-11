@@ -204,6 +204,41 @@ def check_artifacts(project: Path, rows: list[Row], findings: list[Finding]) -> 
                                     "a changed artifact needs a new index row"))
 
 
+# ---- T3: index row -> data ---------------------------------------------------------------
+
+RAW_FOLDERS = tuple(f"{d}/" for d in check_project.MANIFESTED)   # the folders the manifest lists
+
+
+def check_data(project: Path, rows: list[Row], findings: list[Finding]) -> None:
+    if not any("data" in r.cells for r in rows):
+        return
+    manifest = check_project.read_manifest(project)
+    for r in rows:
+        cell = r.cells.get("data", "")
+        rel, sha8 = split_at(cell)
+        if not rel.startswith("data/"):
+            findings.append(Finding("NOTE", "T3", r.fid, f"the Data version cell '{cell}' names no file under data/; not checked"))
+            continue
+        f = project / rel
+        if rel.startswith(RAW_FOLDERS):
+            entry = manifest.get(rel)
+            if entry is None:
+                findings.append(Finding("FAIL", "T3", r.fid, f"{rel} is not listed in {check_project.MANIFEST}"))
+                continue
+            if not f.is_file():
+                findings.append(Finding("FAIL", "T3", r.fid, f"{rel} is listed in {check_project.MANIFEST} but gone"))
+                continue
+            if check_project.sha256(f) != entry[1]:
+                findings.append(Finding("FAIL", "T3", r.fid,
+                                        f"{rel} differs from its {check_project.MANIFEST} entry; data as collected is never edited"))
+                continue
+        elif not f.is_file():
+            findings.append(Finding("FAIL", "T3", r.fid, f"{rel} does not exist"))
+            continue
+        if sha8 and not check_project.sha256(f).startswith(sha8.lower()):
+            findings.append(Finding("FAIL", "T3", r.fid, f"{rel} no longer has the checksum @{sha8} the row names"))
+
+
 # ---- output ------------------------------------------------------------------------------
 
 def render(findings: list[Finding], rows: int, list_notes: bool) -> str:
@@ -232,6 +267,7 @@ def check(project: Path, index: Path) -> tuple[list[Finding], int]:
         return findings, 0
     check_scripts(project, rows, findings)
     check_artifacts(project, rows, findings)
+    check_data(project, rows, findings)
     return findings, len(rows)
 
 
