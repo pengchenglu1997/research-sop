@@ -29,6 +29,7 @@ import json
 import re
 import sys
 from dataclasses import asdict, dataclass
+from datetime import date
 from pathlib import Path
 
 sys.dont_write_bytecode = True
@@ -205,6 +206,28 @@ def check_artifacts(project: Path, rows: list[Row], findings: list[Finding]) -> 
                                     "a changed artifact needs a new index row"))
 
 
+def record_artifacts(project: Path, rows: list[Row]) -> list[str]:
+    """--record: a ledger entry for each row whose artifact exists and has none. An existing
+    entry is never touched, so a changed artifact still fails afterwards. Returns the lines added."""
+    ledger = read_ledger(project)
+    added, seen = [], set(ledger)
+    today = date.today().isoformat()
+    for r in rows:
+        rel = rel_path(r.cells.get("artifact", ""))
+        f = project / rel
+        if not rel or rel in seen or not f.is_file():
+            continue
+        seen.add(rel)
+        added.append(f"{rel}\t{f.stat().st_size}\t{check_project.sha256(f)}\t{today}\t{r.fid}\n")
+    if added:
+        path = project / LEDGER
+        old = path.read_text(encoding="utf-8") if path.is_file() else LEDGER_HEADER
+        if old and not old.endswith("\n"):
+            old += "\n"
+        path.write_text(old + "".join(added), encoding="utf-8", newline="\n")
+    return added
+
+
 # ---- T3: index row -> data ---------------------------------------------------------------
 
 RAW_FOLDERS = tuple(f"{d}/" for d in check_project.MANIFESTED)   # the folders the manifest lists
@@ -330,7 +353,7 @@ def render(findings: list[Finding], rows: int, list_notes: bool) -> str:
 
 # ---- main --------------------------------------------------------------------------------
 
-def check(project: Path, index: Path) -> tuple[list[Finding], int]:
+def check(project: Path, index: Path, record: bool = False) -> tuple[list[Finding], int]:
     findings: list[Finding] = []
     if not index.is_file():
         findings.append(Finding("NOTE", "index", INDEX, "no results index yet; nothing to follow"))
@@ -338,6 +361,10 @@ def check(project: Path, index: Path) -> tuple[list[Finding], int]:
     rows = read_index(index, findings)
     if rows is None:
         return findings, 0
+    if record:
+        for line in record_artifacts(project, rows):
+            rel, *_, fid = line.rstrip("\n").split("\t")
+            print(f"RECORD  T2  {fid}  {rel} added to {LEDGER}")
     check_scripts(project, rows, findings)
     check_artifacts(project, rows, findings)
     check_data(project, rows, findings)
@@ -351,6 +378,8 @@ def main(argv: list[str] | None = None) -> int:
     ap.add_argument("--project", default=".", help="the project folder (default: the current folder)")
     ap.add_argument("--index", help=f"the results index (default: <project>/{INDEX})")
     ap.add_argument("--notes", action="store_true", help="list every NOTE, not only their count")
+    ap.add_argument("--record", action="store_true",
+                    help=f"add {LEDGER} entries for artifacts that have none (never overwrites one)")
     ap.add_argument("--json", help="write every finding to this file")
     a = ap.parse_args(argv)
     project = Path(a.project).resolve()
@@ -358,7 +387,7 @@ def main(argv: list[str] | None = None) -> int:
         print(f"check_trace: {project} is not a project (no {PROJECT_MARK})")
         return 2
     index = Path(a.index).resolve() if a.index else project / INDEX
-    findings, rows = check(project, index)
+    findings, rows = check(project, index, record=a.record)
     print(render(findings, rows, a.notes))
     if a.json:
         Path(a.json).write_text(json.dumps({"findings": [asdict(f) for f in findings], "rows": rows},
