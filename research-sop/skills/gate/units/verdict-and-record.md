@@ -25,6 +25,10 @@ Job: The silent integrity check, the verdict computed from the rows with the gov
 3. **Check the project's layout.** Run `python "<plugin>/scripts/check_project.py" --project .` when the project has a
    `MATERIALS.md`. Its findings go into the record: a changed or missing data file under "Artifact notes", keyed by
    the file; the rest under "Also noted". They are not graded (`<plugin>/rules/project-layout.md` §5).
+   When the project has `outputs/results_index.md`, also run
+   `python "<plugin>/scripts/check_trace.py" --project .`: each FAIL goes under "Artifact notes", keyed by its
+   finding id or file, and the count of NOTEs under "Also noted". They are not graded either until a gate row names
+   them.
 4. **Write the record** to `outputs/gates/YYYY-MM-DD_<gate-name>.md` (template in
    `<plugin>/rules/gates/common.md` §3, including the "Also noted" slot for state observed
    outside the rows: stale status file, secrets in tree, no version control). Append a row

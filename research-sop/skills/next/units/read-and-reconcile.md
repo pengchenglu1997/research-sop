@@ -39,3 +39,9 @@ Job: The status file and recent outputs; the phase settled from the evidence; on
      question goes to "Needs you" (D-PROFILEFIELD).
    - `untracked` means the home is not committed, so a worktree cleanup would lose it.
      Say so in the report; the commit is the researcher's word (decision-rights H9, D-COMMIT).
+
+   **Results trace.** When `outputs/results_index.md` exists, run
+   `python "<plugin>/scripts/check_trace.py" --project .`. Each FAIL is named in the report's Outcome with its
+   finding id or file: a row whose script, artifact or data no longer matches is not drafted from until the
+   researcher has seen it (decision-rights §5, a failed check of a script). Give the NOTEs as a count; list
+   them (`--notes`) only when asked.
