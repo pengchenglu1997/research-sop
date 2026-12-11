@@ -101,7 +101,7 @@ class TraceFixture(unittest.TestCase):
         return {r["Date"] for r in table(self.p / "RESEARCH_STATUS.md", after="## Decision log")}
 
     def plan_ids(self):
-        text = (self.p / "outputs/preregistration.md").read_text(encoding="utf-8")
+        text = (self.p / "outputs/preregistration_v1.md").read_text(encoding="utf-8")
         return {ln.split(":")[0] for ln in text.splitlines() if ln[:1] in "AR" and ln[1:2].isdigit()}
 
     # tests --------------------------------------------------------------------------------

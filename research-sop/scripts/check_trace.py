@@ -26,6 +26,7 @@ from __future__ import annotations
 
 import argparse
 import json
+import re
 import sys
 from dataclasses import asdict, dataclass
 from pathlib import Path
@@ -239,6 +240,78 @@ def check_data(project: Path, rows: list[Row], findings: list[Finding]) -> None:
             findings.append(Finding("FAIL", "T3", r.fid, f"{rel} no longer has the checksum @{sha8} the row names"))
 
 
+# ---- L: results-log fields (Origin, Run by) ----------------------------------------------
+
+PLAN_ITEM = re.compile(r"^[AR]\d+$")
+PLAN_LINE = re.compile(r"(?m)^\s*(?:[-*]\s*)?\**([AR]\d+)\**\s*[:.)]")
+DECISION = re.compile(r"^decision\s+(\d{4}-\d{2}-\d{2})$", re.I)
+
+
+def plan_items(project: Path) -> set[str] | None:
+    """Ids of the preregistered analyses (A1..., R1...) in every outputs/preregistration_v*.md,
+    amendments included. None when there is no preregistration."""
+    files = sorted((project / "outputs").glob("preregistration_v*.md"))
+    if not files:
+        return None
+    return {m.group(1) for f in files for m in PLAN_LINE.finditer(f.read_text(encoding="utf-8", errors="replace"))}
+
+
+def decision_dates(project: Path) -> set[str] | None:
+    f = project / STATUS
+    if not f.is_file():
+        return None
+    table = read_table(f, after="## Decision log")
+    if table is None:
+        return set()
+    header, rows = table
+    j = column(header, "date")
+    return {r[j] for r in rows} if j is not None else set()
+
+
+def check_log(project: Path, findings: list[Finding]) -> None:
+    f = project / LOG
+    if not f.is_file():
+        findings.append(Finding("NOTE", "L", LOG, "no results log; the runs behind the index cannot be followed"))
+        return
+    table = read_table(f)
+    if table is None:
+        findings.append(Finding("NOTE", "L", LOG, "no Markdown table in the results log"))
+        return
+    header, rows = table
+    j_origin, j_run_by, j_date = column(header, "origin"), column(header, "run by"), column(header, "date")
+    for name, j in (("Origin", j_origin), ("Run by", j_run_by)):
+        if j is None:
+            findings.append(Finding("NOTE", "L", LOG, f"the results log has no '{name}' column (gauntlet-form section 2b)"))
+    items, dates = plan_items(project), decision_dates(project)
+    for cells in rows:
+        where = f"the row of {cells[j_date] if j_date is not None else '?'}"
+        if j_run_by is not None and not cells[j_run_by]:
+            findings.append(Finding("NOTE", "L", LOG, f"{where}: Run by is empty"))
+        if j_origin is None:
+            continue
+        origin = cells[j_origin]
+        if not origin:
+            findings.append(Finding("NOTE", "L", LOG, f"{where}: Origin is empty"))
+            continue
+        for part in (p.strip() for p in origin.split(";") if p.strip()):
+            m = DECISION.match(part)
+            if part.lower() == "surfaced":
+                continue
+            if m:
+                if dates is None:
+                    findings.append(Finding("NOTE", "L", LOG, f"{where}: Origin names decision {m.group(1)}, but there is no {STATUS}"))
+                elif m.group(1) not in dates:
+                    findings.append(Finding("FAIL", "L", LOG, f"{where}: Origin names decision {m.group(1)}; the decision log has no line of that date"))
+            elif PLAN_ITEM.match(part):
+                if items is None:
+                    findings.append(Finding("NOTE", "L", LOG, f"{where}: Origin names {part}, but there is no outputs/preregistration_v*.md"))
+                elif part not in items:
+                    findings.append(Finding("FAIL", "L", LOG, f"{where}: Origin names {part}; the preregistration has no such item"))
+            else:
+                findings.append(Finding("NOTE", "L", LOG,
+                                        f"{where}: Origin part '{part}' is not a plan item, 'decision <date>' or 'surfaced'"))
+
+
 # ---- output ------------------------------------------------------------------------------
 
 def render(findings: list[Finding], rows: int, list_notes: bool) -> str:
@@ -268,6 +341,8 @@ def check(project: Path, index: Path) -> tuple[list[Finding], int]:
     check_scripts(project, rows, findings)
     check_artifacts(project, rows, findings)
     check_data(project, rows, findings)
+    if rows:
+        check_log(project, findings)
     return findings, len(rows)
 
 

@@ -164,7 +164,7 @@ def build_clean(project: Path) -> dict[str, str]:
     write(project, "outputs/table2.csv", TABLE2)
     clean_sha8 = check_project.sha256(project / "data/derived/clean.csv")[:8]
     write(project, "RESEARCH_STATUS.md", STATUS)
-    write(project, "outputs/preregistration.md", PREREG)
+    write(project, "outputs/preregistration_v1.md", PREREG)   # the name rules/preregistration.md gives
     write(project, "outputs/results_index.md", index_text(c1, clean_sha8))
     write(project, "outputs/results_log.md", log_text(c1, clean_sha8))
     write(project, "outputs/brief_2026-12-10.md", BRIEF)
@@ -228,7 +228,7 @@ def plant(project: Path, name: str, commits: dict[str, str]) -> None:
     elif name == "superseded_row_broken":
         pass  # F0's script code/old.py never existed: the clean fixture already holds this case
     elif name == "prereg_item_unreported":
-        _replace(project, "outputs/preregistration.md", "R1: drop the last unit of group b\n",
+        _replace(project, "outputs/preregistration_v1.md", "R1: drop the last unit of group b\n",
                  "R1: drop the last unit of group b\nR2: a placebo outcome (the id column)\n")
     elif name == "brief_unpointed":
         _replace(project, "outputs/brief_2026-12-10.md", "- Decision needed:",
