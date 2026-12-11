@@ -124,6 +124,43 @@ def read_index(path: Path, findings: list[Finding]) -> list[Row] | None:
     return out
 
 
+# ---- T1: index row -> script -------------------------------------------------------------
+
+def split_at(cell: str) -> tuple[str, str]:
+    """'path@version' -> (path, version); a cell without '@' gives an empty version."""
+    path, at, version = cell.strip().strip("`").rpartition("@")
+    if not at:
+        return cell.strip().strip("`").replace("\\", "/"), ""
+    return path.strip().replace("\\", "/"), version.strip()
+
+
+def check_scripts(project: Path, rows: list[Row], findings: list[Finding]) -> None:
+    if not any("script" in r.cells for r in rows):
+        return
+    code, _ = check_project.git(project, "rev-parse", "--is-inside-work-tree")
+    if code != 0:
+        findings.append(Finding("NOTE", "T1", INDEX, "the project is not a git repository; no script version can be followed"))
+        return
+    for r in rows:
+        cell = r.cells.get("script", "")
+        path, version = split_at(cell)
+        if not path or not version:
+            findings.append(Finding("NOTE", "T1", r.fid, f"the Script cell '{cell}' is not path@commit; not checked"))
+            continue
+        if check_project.git(project, "rev-parse", "--verify", "--quiet", f"{version}^{{commit}}")[0] != 0:
+            findings.append(Finding("FAIL", "T1", r.fid, f"{version} (Script cell) is not a commit of this repository"))
+            continue
+        if check_project.git(project, "cat-file", "-e", f"{version}:{path}")[0] != 0:
+            tracked = check_project.git(project, "ls-files", "--error-unmatch", "--", path)[0] == 0
+            where = "is in git, but not at commit" if tracked else "is not in git, at commit"
+            findings.append(Finding("FAIL", "T1", r.fid, f"{path} {where} {version}"))
+            continue
+        # against the working tree, so an uncommitted edit counts as a change too
+        if check_project.git(project, "diff", "--quiet", version, "--", path)[0] != 0:
+            findings.append(Finding("NOTE", "T1", r.fid,
+                                    f"{path} has changed since {version}; the row may not be reproducible from the current script"))
+
+
 # ---- output ------------------------------------------------------------------------------
 
 def render(findings: list[Finding], rows: int, list_notes: bool) -> str:
@@ -150,6 +187,7 @@ def check(project: Path, index: Path) -> tuple[list[Finding], int]:
     rows = read_index(index, findings)
     if rows is None:
         return findings, 0
+    check_scripts(project, rows, findings)
     return findings, len(rows)
 
 
