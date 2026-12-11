@@ -161,6 +161,49 @@ def check_scripts(project: Path, rows: list[Row], findings: list[Finding]) -> No
                                     f"{path} has changed since {version}; the row may not be reproducible from the current script"))
 
 
+# ---- T2: index row -> artifact -----------------------------------------------------------
+
+def read_ledger(project: Path) -> dict[str, list[str]]:
+    """outputs/ARTIFACTS.tsv: path -> [path, bytes, sha256, recorded, finding id]."""
+    f = project / LEDGER
+    if not f.is_file():
+        return {}
+    entries = {}
+    for line in f.read_text(encoding="utf-8").splitlines()[1:]:
+        parts = line.split("\t")
+        if len(parts) >= 3 and parts[0]:
+            entries[parts[0]] = parts
+    return entries
+
+
+def rel_path(cell: str) -> str:
+    return cell.strip().strip("`").replace("\\", "/")
+
+
+def check_artifacts(project: Path, rows: list[Row], findings: list[Finding]) -> None:
+    if not any("artifact" in r.cells for r in rows):
+        return
+    ledger = read_ledger(project)
+    for r in rows:
+        rel = rel_path(r.cells.get("artifact", ""))
+        if not rel:
+            findings.append(Finding("NOTE", "T2", r.fid, "the Artifact cell names no file; not checked"))
+            continue
+        f = project / rel
+        if not f.is_file():
+            findings.append(Finding("FAIL", "T2", r.fid, f"{rel} does not exist"))
+            continue
+        entry = ledger.get(rel)
+        if entry is None:
+            findings.append(Finding("NOTE", "T2", r.fid,
+                                    f"{rel} has no entry in {LEDGER}; --record adds one, so a later change shows"))
+            continue
+        if check_project.sha256(f) != entry[2]:
+            findings.append(Finding("FAIL", "T2", r.fid,
+                                    f"{rel} differs from its {LEDGER} entry of {entry[3] if len(entry) > 3 else 'an earlier date'}; "
+                                    "a changed artifact needs a new index row"))
+
+
 # ---- output ------------------------------------------------------------------------------
 
 def render(findings: list[Finding], rows: int, list_notes: bool) -> str:
@@ -188,6 +231,7 @@ def check(project: Path, index: Path) -> tuple[list[Finding], int]:
     if rows is None:
         return findings, 0
     check_scripts(project, rows, findings)
+    check_artifacts(project, rows, findings)
     return findings, len(rows)
 
 
