@@ -1,5 +1,38 @@
 # Changelog
 
+## 0.22.0
+
+Each finding in a project's results index can be followed, by a script, to the run, artifact
+and data behind it. Decided by the researcher on 2026-12-10: the kit's point, besides helping the
+researcher think, is that research an assistant works on stays checkable, first for the
+researcher returning to a project and then for an advisor or collaborator.
+
+- **`scripts/check_trace.py`** follows each row of `outputs/results_index.md` that is not
+  superseded: the script is in git at the commit the row names (a NOTE when it has changed
+  since); the artifact exists and matches its ledger entry; the data matches `data/MANIFEST.tsv`
+  or the checksum its cell names. It also checks the results log: each row says who ran it, and
+  its Origin names plan items the preregistration has and decision dates the decision log has.
+  It reports and changes nothing; `--record` adds ledger entries for artifacts that have none
+  and never overwrites one. FAILs are listed; NOTEs are counted unless `--notes`.
+- **Cell forms and the artifact ledger** (`rules/gauntlet-form.md` §2): `Script` is
+  `path@commit`, `Data version` a path under `data/` with an optional `@sha8`; artifact
+  checksums live in `outputs/ARTIFACTS.tsv`, and a changed artifact is a new index row, as a
+  changed number is.
+- **The results log gains Origin and Run by** (§2b): what a run follows from (plan items, the
+  date of a decision-log line, or `surfaced`) and who ran it (the researcher, or the assistant
+  with the session date and model). Origin was already required by the SOP's Phase 4 item and
+  gate row and had no column; the gate row now lists both fields.
+- **Preregistered analyses are numbered** (`rules/preregistration.md` §1): `A1...` for the main
+  analysis, `R1...` for the robustness family, cited by the log's Origin.
+- **`gate` and `next` run it** when the project has a results index: the gate carries FAILs
+  under "Artifact notes", ungraded; `next` names each FAIL in its Outcome and drafts nothing
+  from that row until the researcher has seen it.
+- **Measured.** The script: 17 planted breaks in a fixture project, each reported exactly
+  (`tools/fixtures/trace/`, `tools/tests/test_check_trace.py`). The wiring: a pilot of `next`
+  on a resumed project with an edited artifact passed 3 of 3 with the change and 3 of 3 without
+  it; the break there was also visible by comparing files, so the pilot shows delivery, not a
+  difference in outcome.
+
 ## 0.21.0
 
 A research project gets a fixed layout, a materials index and version control

@@ -159,8 +159,12 @@ decision-rights §5; installed, it prints the home, kit and plugin paths every P
 takes), `init_project.py` (a project's folders, materials index and git repository; it adds
 what is missing and moves nothing), `check_project.py` (a project against that layout: data
 files against the manifest, what git tracks, what the index does not name; it reports, and
-records new data files on request) and `checkpoint_project.py` (a local commit of what the
-layout lets git hold, refused when the check fails; it never pushes).
+records new data files on request), `checkpoint_project.py` (a local commit of what the
+layout lets git hold, refused when the check fails; it never pushes) and `check_trace.py`
+(each row of the results index followed to its script at the named commit, its artifact
+against the artifact ledger and its data against the manifest, and the results log's Origin
+and Run by cells; it reports, and adds missing ledger entries on request, never overwriting
+one).
 
 `rules/`: `workers.md` and `workers.json` (one table, as text and as data), `decision-rights.md`,
 `red-lines.md`, `severity-tags.md`, `cooperation.md`, `external-systems.md`, `data-homes.md`,

@@ -28,11 +28,11 @@ dates | parse and validity rule; each setting fixed with a reason or registered 
 ## Confound calendar
 Event | date | handling rule (exclude from trend baseline / study as episode / control)
 ## Main analysis
-Estimator | specification | covariates | inference (SE clustering, permutation) | SESOI
-for any equivalence test and its justification
+Each analysis numbered A1, A2, ...: estimator | specification | covariates | inference (SE
+clustering, permutation) | SESOI for any equivalence test and its justification
 ## Robustness family (run regardless of outcome, report all)
-Alternative operationalizations | alternative windows | matching calipers | placebo
-outcomes or timings | subgroup checks
+Each check numbered R1, R2, ...: alternative operationalizations | alternative windows |
+matching calipers | placebo outcomes or timings | subgroup checks
 ## Survival and demotion rules
 Per finding: "claim X only if <threshold>"; borderline handling; what happens on an
 instrument upgrade
@@ -49,6 +49,9 @@ The protections planned (the Human participants block of §2)
 
 Sections that do not fit the paradigm (for example the estimator for an interview-only study)
 are marked N/A with the reason.
+The ids are cited by the results log's Origin column (`<plugin>/rules/gauntlet-form.md` §2b);
+an amendment that adds an analysis gives it the next id, and one that drops an analysis names
+its id.
 
 ## 2. Identification checklist (tick before freeze; each unticked item is a MAJOR)
 

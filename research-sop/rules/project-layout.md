@@ -24,7 +24,7 @@ first file arrives.
 | `data/derived/` | data a script makes from `data/raw/` | yes, when small |
 | `code/` | collection, cleaning and analysis scripts | yes |
 | `logs/` | run logs | yes |
-| `outputs/` | the kit's records and the study's results: gates, reviews, the preregistration, the results index, figures | yes |
+| `outputs/` | the kit's records and the study's results: gates, reviews, the preregistration, the results index and log, the artifact ledger `ARTIFACTS.tsv`, figures | yes |
 | `paper/` | the manuscript and its submission files | yes |
 
 Data as collected is never edited: a correction is a script in `code/` that writes to
