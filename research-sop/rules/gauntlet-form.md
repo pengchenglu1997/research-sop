@@ -80,6 +80,14 @@ record path is filled when it exists; a number changes only through a new row wi
 new date and the old row marked superseded; the draft-freeze gate checks that every number
 in the manuscript has a row with Status FINDING and the same value.
 
+Cell forms, so that `<plugin>/scripts/check_trace.py` can follow each row: `Script` is
+`<path from the project root>@<git commit>`; `Artifact` is a path; `Data version` is a path
+under `data/`, with `@<first eight characters of its SHA-256>` when the file is rewritten in
+place. A cell in another form is reported once as not checked. Each artifact's checksum is kept
+in `outputs/ARTIFACTS.tsv` (path, bytes, SHA-256, date recorded, finding id), which the script
+fills with `--record`. An entry is never overwritten: a changed artifact is a new index row,
+as a changed number is.
+
 ## 2b. Results log, one per project
 
 The index holds findings; the log holds every run. A run that was discarded, failed, or
@@ -88,8 +96,14 @@ what was tried (`preregistration.md` §5, the change record). `outputs/results_l
 `.jsonl`), one row per run, added by the person who runs the script when the run ends:
 
 ```
-| Date | Script (path@version) | Data version | Specification (one line) | Key numbers | Status | Index row | Interpretation |
+| Date | Script (path@version) | Data version | Specification (one line) | Origin | Run by | Key numbers | Status | Index row | Interpretation |
 ```
+
+Origin is what the run follows from: the plan items it carries out (`A1`, `R2`:
+`preregistration.md` §1), the date of the decision-log line its specification rests on, or
+`surfaced` for a pattern the plan did not name, combined when more than one holds
+(`A1; decision 2026-11-03`). Run by is `researcher`, or `assistant`, with the session date and
+the model that ran it. Cells use the forms of §2.
 
 Status is one of kept (it became or updated an index row), discarded (with the reason),
 failed (crashed or a check failed) or superseded (by a later row, named). A row is never
