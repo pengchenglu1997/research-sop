@@ -1,19 +1,32 @@
-# research-sop
+# Research-SOP
 
-**可审计的 AI 辅助研究，面向计算社会科学。** AI 起草，脚本检查，你来决定。
+**面向计算社会科学，从选题讨论到投稿前交付。** [English](README.md) · [Skill 入口](research-sop/skills/research-sop/SKILL.md) · [可运行示例](examples/connected/README.md)
 
-[English](README.md)
+你可以从一个话题、一份数据、一篇旧稿或一条审稿意见开始。既能只讨论一个判断，也能要求 AI 持续完成研究设计、数据分析、论文写作、修改和本地投稿包准备。最终由作者决定是否投稿。
 
-![两个脚本抓出预先埋好的缺陷](docs/img/demo.gif)
+> 我有一份图书推荐日志，想分析用户画像。先判断数据能支持什么，再写成论文，比较两个会议的投稿方向。把还没有证据的部分单独列出来。
 
-这是一个 Claude Code 插件：九个研究技能、一套写明的规则，以及二十多个小脚本。脚本只检查它能检查的东西：引文和原文是否一致、
-统计量能不能对上、稿子里的数字和结果文件是否一致。
+## 使用本地新版
 
-## 为什么做这个
+Codex 可以使用 [research-sop/skills/research-sop](research-sop/skills/research-sop/) 目录，也可以在源码仓库运行以下命令，生成含核查工具的独立包。
 
-蛋白质结构可以和晶体对照，立场标签、模拟受访者或“用户在做什么”通常没有这样的真值。Baumann 等人复现了 21 项已发表研究的
-37 个标注任务，即使用最先进的模型，也有约 31% 的假设得出错误结论（arXiv:2509.08825，预印本）。所以助手不只要快，还要说明每个论断
-是拿什么核对的；没有可核对的，就停下来。
+```
+python tools/pack_skill.py research-sop.zip
+```
+
+将压缩包内的 research-sop 文件夹解压到选定的技能目录，保留已有版本。入口名为 `$research-sop`。Claude 使用当前版本的插件目录，入口为 `/research-sop:research-sop`。市场安装的版本可能滞后。本地记录与交付工具需要 Python 3.10 或更高版本，PDF 读取和扫描依赖见 `tools/requirements.txt`。研究判断、写作及分析还需要相应模型、数据权限与运行环境。
+
+| 视图 | 用途 |
+|---|---|
+| 今天 | 恢复进度，定位变动的证据、受影响的段落与待解决问题 |
+| 问题 | 从具体场景发展理论，比较解释，确定适用边界 |
+| 研究 | 形成设计，执行分析，记录结果与局限 |
+| 论文 | 生成和修改整稿，管理候选会议、Track、审阅意见与交付物 |
+| 资料库 | 复用核验过的来源、方法、测量工具和当届投稿规则 |
+
+暂时不选会也可以继续写作。每篇论文可有多个候选方向。详见[交付流程](research-sop/skills/research-sop/references/production.md)、[研究记录](research-sop/skills/research-sop/references/workspace.md)和[投稿前检查](research-sop/skills/research-sop/references/publication.md)。
+
+旧项目保留原有记录，可按需显式调用旧命令。以下评测结果来自历史版本，不能代表新版的科研表现。
 
 ## 两分钟试用（不需要 Claude）
 
@@ -25,7 +38,7 @@ python research-sop/scripts/check_stats.py examples/demo/draft.md
 python research-sop/scripts/verify_quotes.py --text src=examples/demo/source.txt --quotes examples/demo/quotes.json --all
 ```
 
-## 安装
+## 市场安装与旧版可选配置
 
 需要 Claude Code、Python 3.10 以上和 git。在 Claude Code 里：
 
@@ -34,7 +47,7 @@ python research-sop/scripts/verify_quotes.py --text src=examples/demo/source.txt
 /plugin install research-sop@research-sop
 ```
 
-每个技能装好就能单独用：没有数据目录时按默认值运行，不往工作目录以外写任何东西。想跨项目保留个人档案、偏好、想法记录和 venue 档案，再运行一次 `python <插件目录>/scripts/init_home.py`，它建立你的数据目录，只写一行指针，不改设置，也不改 `CLAUDE.md`。先加 `--dry-run` 可以
+以下配置供旧版兼容命令使用。想跨项目保留个人档案、偏好、想法记录和会议档案，可运行一次 `python <插件目录>/scripts/init_home.py`，它建立你的数据目录，只写一行指针，不改设置，也不改 `CLAUDE.md`。先加 `--dry-run` 可以
 看它会做什么。再运行 `pip install pymupdf pypdf` 装脚本用到的包。之后在项目里用 `/research-sop:kickoff` 立项，用 `/research-sop:next` 看下一步。
 
 可选：接 Zotero 和 Obsidian。插件不带 MCP 服务器；怎么连 Zotero、怎么建一个能用 Obsidian 打开的文献库，见 `docs/zotero-obsidian.md`。
@@ -57,7 +70,7 @@ claude plugin marketplace remove research-sop
 
 卸载不动你的数据：`research-home` 文件夹、建过的文献库，以及指针文件 `~/.claude/research-home` 和 `~/.claude/library-root`，要删请自己删。运行过 `tools/install.py` 的，要手动从 `~/.claude/settings.json` 删掉它加的 hook，从 `~/.claude/CLAUDE.md` 删掉它加的两段，或者用它在旁边留的备份（`settings.json.pre-kit-<日期>`、`CLAUDE.md.bak-kit-install`）还原。
 
-## 九个技能
+## 九个旧版兼容命令
 
 | 技能 | 什么时候用 |
 |---|---|

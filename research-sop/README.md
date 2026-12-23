@@ -1,6 +1,6 @@
 # research-sop
 
-A Claude Code plugin that turns a research process into an iterable SOP for computational social science and neighbouring fields, and carries the writing, review, literature and idea skills that process routes to. The repository's `README.md`, one folder up, is the place to start.
+Start with [research-sop](skills/research-sop/SKILL.md) for computational social science in Codex or Claude. The same entry connects a discussion, data, studies, paper production, revision and a local pre-submission handoff. Its scripts resolve locally. The nine older commands remain available explicitly for prior projects.
 
 ## Layout
 
@@ -11,14 +11,14 @@ research-sop/
 ├── README.md
 ├── rules/                        # what must hold: red-lines.md, decision-rights.md, workers.md, writing.md, gates/ (one file per gate and a common part), the data homes, the external systems; sop/ is the SOP, one unit per phase
 ├── shared/                       # procedures, reference material and templates that more than one skill reads
-├── scripts/                      # every script a session runs
-├── skills/                       # nine skills, each routing only to its own units, rules/, shared/ and scripts/
+├── scripts/                      # verification tools and older helpers
+├── skills/                       # research-sop/ plus nine compatibility commands
 └── vendor/                       # a note: third-party modules are not shipped
 ```
 
-Paths in the skills are written from `<plugin>` (this folder as installed) and `<home>` (the researcher's data folder); the two skills that edit the kit's source checkout (retro, and venue-review's calibrate mode) also bind a token for it. Each `SKILL.md` binds them in its `Paths` line, from one call of `scripts/check_install.py`.
+Paths in the nine compatibility skills are written from `<plugin>` (this folder as installed) and `<home>` (the researcher's data folder); the two skills that edit the kit's source checkout (retro, and venue-review's calibrate mode) also bind a token for it. Each `SKILL.md` binds them in its `Paths` line, from one call of `scripts/check_install.py`.
 
-## Skills
+## Compatibility commands
 
 | Skill | What it does |
 |---|---|

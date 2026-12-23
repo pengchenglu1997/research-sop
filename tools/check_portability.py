@@ -788,13 +788,15 @@ PATHS_LINE_KIT = ("**Paths.** `<plugin>` is this plugin's root, `${CLAUDE_PLUGIN
 
 def paths_line_violations(kit: Path) -> list[Violation]:
     """A SKILL.md of the plugin without its Paths line, word for word (rule paths_line): the
-    kit-editing skills carry PATHS_LINE_KIT, every other skill PATHS_LINE."""
+    portable entry binds local paths, kit editors carry PATHS_LINE_KIT and other legacy skills PATHS_LINE."""
     out = []
     for f in sorted((kit / PLUGIN / "skills").glob("*/SKILL.md")):
         want = PATHS_LINE_KIT if f.parent.name in KIT_SKILLS else PATHS_LINE
+        if f.parent.name == "research-sop":
+            want = "**Paths.** Resolve references and scripts from the directory containing this SKILL.md. Resolve study files from the researcher's workspace."
         if want not in f.read_text(encoding="utf-8", errors="replace").splitlines():
             out.append(Violation(f.relative_to(kit).as_posix(), 0, "paths_line",
-                                 "the Paths line is missing or reworded (PATHS_LINE, PATHS_LINE_KIT in "
+                                 "the Paths line is missing or reworded (paths_line_violations in "
                                  "tools/check_portability.py)"))
     return out
 

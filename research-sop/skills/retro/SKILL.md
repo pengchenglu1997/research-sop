@@ -1,5 +1,6 @@
 ---
 name: retro
+disable-model-invocation: true
 description: >-
   Use whenever the researcher wants a lesson kept so the way of working changes: something went wrong
   (a desk rejection, lost weeks, a broken pipeline) or went right, "remember this next time", "so it
@@ -14,7 +15,7 @@ argument-hint: [milestone or lesson, optional]
 **Paths.** `<plugin>` is this plugin's root, `${CLAUDE_PLUGIN_ROOT}`; `<home>` is the researcher's data folder; `<kit>` is the kit's source checkout, which this skill edits. Take all three from one call, `python "${CLAUDE_PLUGIN_ROOT}/scripts/check_install.py"`, whose `plugin:`, `home:` and `kit:` lines print them (exit 1: no research-home, and the skill runs standalone, `<plugin>/rules/decision-rights.md` §5); read no pointer file. `units/`, `templates/` and `workflows/` are this skill's own folders, under `${CLAUDE_SKILL_DIR}`; every script is `<plugin>/scripts/<name>.py`.
 
 <!-- release:begin -->
-**Release 0.22.0.** If the research kit block of the user CLAUDE.md names another release, tell the researcher once to restart Claude Code, then go on with the files on disk.
+**Release 0.30.0.** If the research kit block of the user CLAUDE.md names another release, tell the researcher once to restart Claude Code, then go on with the files on disk.
 <!-- release:end -->
 
 # Retrospective → SOP update

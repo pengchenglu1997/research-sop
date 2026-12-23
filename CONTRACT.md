@@ -6,13 +6,19 @@ the tool names and the one home of each rule. Nothing a session needs at run tim
 kit's rules (`tools/check_portability.py`, rule `kit_token`). Change a name here first, then
 everywhere it is used, then run `python tools/check_portability.py`.
 
+## Current product boundary
+
+Starting with 0.30 the primary entry is `research-sop/skills/research-sop/SKILL.md`. Its five views share one set of references and two local helpers. This skill resolves its own directory without host variables, is independent of user-level pointers and is included in the plugin and the standalone archive. Use `python tools/pack_skill.py fresh.zip` to export the latter from the working tree. The skill has no units directory or generated report. Validate it with the portability checks and `tools/tests/test_research_sop.py`, including extraction and CLI execution.
+
+The nine original routers and their rules, gates, worker conventions, generated report, pointer bindings and project layouts below describe the compatibility system. Keep their assets usable by explicit request. Their phase order, calibration and project setup do not govern the new default. The hook and the manifest select the new entry. The plugin version remains authoritative. A local build does not update an installed copy.
+
 ## 1. Layout and runtime paths
 
 Three roots, one kind of thing in each. The kit reads the two data roots; neither holds rules.
 
 | Root | Token in text | What it holds | Found through | Tracked |
 |---|---|---|---|---|
-| the plugin | `<plugin>` | rules and code: `rules/` (what must hold: the red lines, decision rights, workers, the writing rules, the data homes, the external systems, the gates under `rules/gates/` (a common part and one file per gate), the SOP units under `rules/sop/`), `shared/` (procedures, reference material and templates that more than one skill reads), `skills/<skill>/` (the nine skills), `scripts/` (every script a session runs), `vendor/` (a note: third-party modules are optional and not shipped; `vendor/README.md`) | `${CLAUDE_PLUGIN_ROOT}` in a SKILL.md, and the `plugin:` line of `scripts/check_install.py` | in the kit, as `research-sop/` |
+| the plugin | `<plugin>` | rules and code: `rules/` (what must hold: the red lines, decision rights, workers, the writing rules, the data homes, the external systems, the gates under `rules/gates/` (a common part and one file per gate), the SOP units under `rules/sop/`), `shared/` (procedures, reference material and templates that more than one skill reads), `skills/<skill>/` (the main skill and nine compatibility commands), `scripts/` (shared tools), `vendor/` (a note: third-party modules are optional and not shipped; `vendor/README.md`) | `${CLAUDE_PLUGIN_ROOT}` in a SKILL.md, and the `plugin:` line of `scripts/check_install.py` | in the kit, as `research-sop/` |
 | research-home | `<home>` | one researcher's state and data: `researcher.md`, `preferences.md`, `idea-log.md`, `inspiration-index.md`, `open-questions.md`, `venues/`, `records/`, `private/` | one line in `~/.claude/research-home`, which a session takes from the `home:` line of `scripts/check_install.py` | its own git repository; `private/` untracked but for its README |
 | the kit | `<kit>` | the source checkout: `research-sop/` (the plugin's source), `user-skills/` (user-level skills, below; none today), `tools/`, this file, `README.md`, `.claude-plugin/marketplace.json` | one line in `~/.claude/kit-root` (the `kit:` line of `scripts/check_install.py`); bound only in the skills that edit the kit's source, retro and venue-review | yes |
 | the literature library | (none) | the researcher's cross-project library (a git repository and Obsidian vault; its `_system/CONTRACT.md` is the one file the kit knows of it). Optional: absent means no library on this machine (`<plugin>/rules/reference-library.md` §6d) | one line in `~/.claude/library-root` | its own repository |

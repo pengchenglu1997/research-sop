@@ -1,33 +1,34 @@
-# research-sop
+# Research-SOP
 
-**Auditable AI-assisted research for computational social science.**
-AI drafts. Scripts check. You decide.
+**Computational social science from an initial question to a pre-submission package.** [中文说明](README.zh-CN.md) · [Skill entry](research-sop/skills/research-sop/SKILL.md) · [Runnable example](examples/connected/README.md)
 
-[中文说明](README.zh-CN.md)
+Start with an idea, a file, a paper or a reviewer comment. Ask a focused question or commission the entire paper. The assistant writes editable prose and code, checks its claims against evidence, revises the draft and prepares local files for the author's decision. No submission is performed.
 
-![Two scripts catching planted defects](docs/img/demo.gif)
+> I have book recommendation logs. Can we infer a stable reader profile? Analyze what the records support, draft the paper and compare two venues. Keep unresolved assumptions visible.
 
-![claude code plugin](https://img.shields.io/badge/Claude%20Code-plugin-orange) ![status: 0.x, single-lab](https://img.shields.io/badge/status-0.x%20single--lab-lightgrey)
+## Start from source
 
-A Claude Code plugin of nine research skills, a written rule set they all obey, and 20+ small
-scripts that check what a script *can* check: quotes against their source text, reported
-statistics against their own numbers, every number in a draft against the results file.
-Built for work where the measuring instrument is a language model or a platform record, and
-where there is no ground truth to fall back on.
+For Codex, use the folder [research-sop/skills/research-sop](research-sop/skills/research-sop/) or build a standalone copy with the verification tools included.
 
-## Why this exists
+```
+python tools/pack_skill.py research-sop.zip
+```
 
-Computational social science has no AlphaFold. A protein structure can be checked against a
-crystal; a stance label, a simulated respondent or a claim about "what users do" usually
-cannot. Two preprints show the gap: replicating 37 annotation tasks from
-21 published studies, Baumann et al. found wrong conclusions in about 31% of hypotheses even
-with state-of-the-art models (arXiv:2509.08825, abstract); and on General Social Survey items,
-participants' two-week test-retest agreement was 79.5%, against 72.8% for the best simulation of
-them (Park et al., arXiv:2411.10109v4, abstract).
+Extract the single research-sop folder into your chosen skills directory without replacing existing work. The skill name is `$research-sop`. For Claude use the plugin folder from this revision and the command `/research-sop:research-sop`. A marketplace installation can still point to a previous release. Python 3.10+ runs the local record and delivery helpers. PDF extraction and scanning use the packages in `tools/requirements.txt`. A model, appropriate data access and project-specific analysis or rendering tools are needed for the corresponding work.
 
-So an AI research assistant for this field cannot just be faster. It has to show, for each
-claim, what it was checked against, and stop when nothing was. This repository is that
-discipline written down as rules a model must follow and scripts that do not trust the model.
+| View | What it connects |
+|---|---|
+| Today | Latest decisions, changed artifacts, affected passages and open questions |
+| Questions | Theory, rivals, scope, consequences and predictions |
+| Studies | Protocols, original data, executed analyses, results and limitations |
+| Papers | Draft versions, linked inferences, reviews, candidate venues and track requirements |
+| Library | Verified sources, methods, instruments and official venue facts |
+
+Choose a target whenever it helps. Leave it blank to continue research and drafting. The [production guide](research-sop/skills/research-sop/references/production.md) covers deliverables. The [workspace guide](research-sop/skills/research-sop/references/workspace.md) explains optional records. The [handoff guide](research-sop/skills/research-sop/references/publication.md) distinguishes a working package from a reviewed candidate. The helpers check files and links. The researcher evaluates scientific judgments and approves the final version.
+
+Existing projects keep their original records. Use the older commands explicitly to continue their agreed procedures. The evaluation results later on this page describe those earlier releases. They do not measure the current architecture.
+
+## Verification tools
 
 ## Try it in two minutes (no Claude session needed)
 
@@ -55,7 +56,7 @@ Both exit non-zero, so they work as CI gates on a manuscript repository. A relat
 `check_stats.py --grim 3.50 25`, tells you whether a mean of 3.50 from 25 one-item responses
 is even attainable (it is not: the nearest attainable means are 3.48 and 3.52).
 
-## Install as a Claude Code plugin
+## Marketplace and optional compatibility setup
 
 Needs the Claude Code CLI, Python 3.10+ and git. Two steps inside Claude Code, one in a shell:
 
@@ -64,8 +65,7 @@ Needs the Claude Code CLI, Python 3.10+ and git. Two steps inside Claude Code, o
 /plugin install research-sop@research-sop
 ```
 
-Every skill works straight away, each on its own: with no data folder it runs standalone, on
-the kit's defaults, and writes nothing outside your working folder. To keep a profile,
+The following optional setup supports the older commands. To keep a profile,
 preferences, an idea log and venue profiles across projects, create the data folder once. The
 plugin prints the exact command when a skill runs without one; it looks like this:
 
@@ -119,7 +119,7 @@ yourself if you want them gone. If you ran `tools/install.py`, remove its hook f
 `~/.claude/settings.json` and its two blocks from `~/.claude/CLAUDE.md` by hand, or restore the
 backups it made next to them (`settings.json.pre-kit-<date>`, `CLAUDE.md.bak-kit-install`).
 
-## What is in it
+## Explicit compatibility commands
 
 | Skill | Use it when |
 |---|---|
@@ -138,7 +138,7 @@ unopened paper's title as evidence), `rules/decision-rights.md` (what the assist
 alone and when it must stop for you), and `rules/workers.md` (which job goes to a script, a
 small model, or a large one, and why).
 
-## For computational social science
+## Specialist assets in the full plugin
 
 | Your situation | What the kit gives you |
 |---|---|

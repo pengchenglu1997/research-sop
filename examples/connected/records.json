@@ -1,0 +1,165 @@
+{
+  "base": 0,
+  "reason": "Link a synthetic teaching case. No real data or submission.",
+  "records": {
+    "Q1": {
+      "kind": "question",
+      "text": "When do readers use social cues?",
+      "stakes": "Designers deciding which cues to show."
+    },
+    "Q2": {
+      "kind": "question",
+      "text": "Can this support a stable reader profile?",
+      "stakes": "Readers may receive unwanted personalization."
+    },
+    "S1": {
+      "kind": "study",
+      "text": "Synthetic platform logs",
+      "uses": [
+        "Q1",
+        "Q2"
+      ],
+      "unit": "impression",
+      "design": "Observational exposure records"
+    },
+    "S2": {
+      "kind": "study",
+      "text": "Independent synthetic trial",
+      "uses": [
+        "Q1"
+      ],
+      "unit": "reader",
+      "design": "Assume valid random assignment, one eligible book per reader."
+    },
+    "E1": {
+      "kind": "evidence",
+      "text": "Different save rates by cue display",
+      "uses": [
+        "S1"
+      ],
+      "locator": "logs.csv, both groups",
+      "files": [
+        "logs.csv"
+      ]
+    },
+    "E2": {
+      "kind": "evidence",
+      "text": "Estimated average effect in the illustration",
+      "uses": [
+        "S2"
+      ],
+      "locator": "trial.csv, both arms. Recomputed in result.md.",
+      "files": [
+        "trial.csv",
+        "estimate.py",
+        "result.md"
+      ]
+    },
+    "C1": {
+      "kind": "claim",
+      "text": "Saving varies by cue display.",
+      "uses": [
+        "Q1"
+      ],
+      "scope": "Observed eligible impressions",
+      "origin": "Observed pattern"
+    },
+    "C2": {
+      "kind": "claim",
+      "text": "Displaying a cue increases saves.",
+      "uses": [
+        "Q1"
+      ],
+      "scope": "Eligible readers in the simulated trial",
+      "origin": "Teaching hypothesis"
+    },
+    "C3": {
+      "kind": "claim",
+      "text": "Readers display stable individual responses.",
+      "uses": [
+        "Q2"
+      ],
+      "scope": "Later sessions",
+      "origin": "Proposed extension"
+    },
+    "I1": {
+      "kind": "inference",
+      "text": "Association",
+      "uses": [
+        "C1",
+        "E1"
+      ],
+      "status": "supported",
+      "basis": "Both event denominators available.",
+      "rival": "Ranking may explain the difference.",
+      "next": "Check exposure completeness."
+    },
+    "I2": {
+      "kind": "inference",
+      "text": "Local display effect",
+      "uses": [
+        "C2",
+        "E2"
+      ],
+      "status": "supported",
+      "basis": "Conditional on the simulated randomization and independent observations. See result.md for uncertainty.",
+      "rival": "Attention could explain the behavior.",
+      "next": "Compare an equally salient badge."
+    },
+    "I3": {
+      "kind": "inference",
+      "text": "No repeat observations",
+      "uses": [
+        "C3",
+        "E2"
+      ],
+      "status": "untested",
+      "basis": "One observation per reader.",
+      "rival": "Transient context.",
+      "next": "Test later-session predictive gain."
+    },
+    "P1": {
+      "kind": "paper",
+      "text": "A simulated behavior study",
+      "uses": [
+        "I1",
+        "I2"
+      ],
+      "passages": {
+        "I1": "Background",
+        "I2": "Results and discussion"
+      },
+      "files": [
+        "note.md"
+      ]
+    },
+    "P2": {
+      "kind": "paper",
+      "text": "Profile feasibility",
+      "uses": [
+        "I3"
+      ],
+      "passages": {
+        "I3": "Open question"
+      }
+    },
+    "T1": {
+      "kind": "target",
+      "text": "Candidate for orientation only",
+      "paper": "P1",
+      "venue": "ICWSM",
+      "edition": null,
+      "track": null,
+      "publication_option": null
+    },
+    "T2": {
+      "kind": "target",
+      "text": "Candidate for orientation only",
+      "paper": "P1",
+      "venue": "FAccT",
+      "edition": null,
+      "focus_areas": [],
+      "publication_option": null
+    }
+  }
+}

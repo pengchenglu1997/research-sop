@@ -1,0 +1,16 @@
+{
+  "paper": "P1",
+  "base": 1,
+  "target": null,
+  "files": {
+    "manuscript": [
+      "note.md"
+    ],
+    "private": [
+      "estimate.py",
+      "trial.csv"
+    ]
+  },
+  "checks": {},
+  "reviewed": {}
+}

@@ -1,5 +1,6 @@
 ---
 name: idea-evaluator
+disable-model-invocation: true
 description: >-
   Use before a draft exists whenever the question is whether a research idea, direction, dataset or
   project is worth a paper: is it worth doing, what could we study with this data, what could the
@@ -15,7 +16,7 @@ description: >-
 **Paths.** `<plugin>` is this plugin's root, `${CLAUDE_PLUGIN_ROOT}`; `<home>` is the researcher's data folder. Take both from one call, `python "${CLAUDE_PLUGIN_ROOT}/scripts/check_install.py"`, whose `plugin:` and `home:` lines print them (exit 1: no research-home, and the skill runs standalone, `<plugin>/rules/decision-rights.md` §5); read no pointer file. `units/`, `templates/` and `workflows/` are this skill's own folders, under `${CLAUDE_SKILL_DIR}`; every script is `<plugin>/scripts/<name>.py`.
 
 <!-- release:begin -->
-**Release 0.22.0.** If the research kit block of the user CLAUDE.md names another release, tell the researcher once to restart Claude Code, then go on with the files on disk.
+**Release 0.30.0.** If the research kit block of the user CLAUDE.md names another release, tell the researcher once to restart Claude Code, then go on with the files on disk.
 <!-- release:end -->
 
 # Idea Evaluator

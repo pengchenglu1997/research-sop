@@ -1,5 +1,13 @@
 # Changelog
 
+## 0.30.0 · working tree
+
+- One portable research-sop skill handles natural-language research requests through local pre-submission delivery. The earlier nine commands remain explicit compatibility routes.
+- Five views connect questions, studies, inferences, manuscripts and reusable sources. Evidence revisions flag dependent passages, while target candidates belong to individual papers.
+- The optional workspace and delivery helpers preserve versions, compose source files, compare revisions and separate working files, form copy and private review records. No automatic submission.
+- A standalone ZIP builder includes existing quote, arithmetic, reference and disclosure checks. The connected synthetic example exercises the new path.
+- Working drafts can precede author approval. Prior project agreements and final author responsibility remain in effect. The research history distinguishes discovery from prediction.
+
 ## 0.22.0
 
 Each finding in a project's results index can be followed, by a script, to the run, artifact
